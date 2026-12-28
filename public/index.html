@@ -139,7 +139,7 @@ $('track').scrollLeft=0;mark();
 $('jump').innerHTML=S.map(s=>`<a href="#${esc(s.id)}">${esc(s.nav)}</a>`).join('');
 $('date').textContent=E.date;$('w').textContent=E.word.w;$('say').textContent=E.word.say;$('mean').textContent=E.word.mean;
 const c=E.chess;$('chess').hidden=!c;
-$('chess').innerHTML=c?`<div class="in"${c.img?'':' style="display:block"'}>${c.img?`<figure><img src="${esc(c.img.src)}" alt="${esc(c.img.alt)}" style="object-position:${esc(c.img.pos||'50% 50%')}"><figcaption>${esc(c.img.cap)}</figcaption></figure>`:''}<div><p class="mono">Chess deck: did you know?</p><h2>${esc(c.h)}</h2>${c.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>`:'';
+$('chess').innerHTML=c?`<div class="in"${c.img?'':' style="display:block"'}>${c.img?`<figure><img src="${esc(c.img.src)}" alt="${esc(c.img.alt)}" style="object-position:${esc(c.img.pos||'50% 50%')}"><figcaption>${esc(c.img.cap)}</figcaption></figure>`:''}<div><p class="mono">Fun chess fact</p><h2>${esc(c.h)}</h2>${c.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>`:'';
 $('stories').innerHTML=S.map((s,i)=>`<article class="site" id="${esc(s.id)}" style="--g:${pl(i)}"><div class="ball"></div><div class="in">
 <header class="hd"><p class="mono">${esc(s.sec.replace(': ',', '))}</p><h2>${esc(s.h)}</h2></header>
 <figure>${s.img?`<img src="${esc(s.img.src)}" alt="${esc(s.img.alt)}" style="object-position:${esc(s.img.pos||'50% 50%')}"><figcaption>${esc(s.img.cap)}</figcaption>`:'<div class="nopic"><div class="ball"></div></div>'}</figure>

@@ -11,7 +11,7 @@ Use `public/editions/2026-12-28.json` as the model for structure, length and rea
 | `id` | Date in Central time, `YYYY-MM-DD`, same as the file name |
 | `date` | "Monday, December 28, 2026" |
 | `word` | `w` the word, `say` how to say it, `mean` what it means. Take it from one of the day's stories |
-| `chess` | The daily chess "Did you know?": `h` headline, `p` 2-3 short paragraphs, and `img` (same keys as a story's; leave out if none is suitable) |
+| `chess` | The daily "Fun chess fact": `h` headline, `p` 2-3 short paragraphs, and `img` (same keys as a story's; leave out if none is suitable) |
 | `lead` | The 5 most important stories of the day, as story ids, most important first. `bignews` always leads. They slide in the carousel at the top |
 | `stories` | Exactly 8, in this order: `science`, `bignews`, `world`, `austin`, `tech`, `animals`, `sports`, `moto` |
 | `sources` | `[label, url]` for every source used |
@@ -36,7 +36,7 @@ Kids should know the most important things happening in the world, softened, wit
 - The quiz question is about something constructive, never casualties or weapons.
 - Never stories about sexual crimes, suicide or crimes against children. Take the next most important one.
 
-## Chess: did you know?
+## Fun chess fact
 
 One true, surprising chess fact a day: a player, a famous game, an event, a record, a piece or a rule. Mix them up and never repeat one from an earlier issue. Use chess news when something big just happened. Two sources, both listed in `sources`. Explain chess words. Players may be named, but the photo shows a board, pieces or a place, not a recognizable person.
 
