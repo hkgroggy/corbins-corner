@@ -56,14 +56,13 @@ h1{font-size:clamp(40px,7vw,60px)}.top p{margin:0;color:var(--dim)}
 .ctl svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.5}
 .seg{display:flex;gap:8px;flex:0 1 330px}.ctl .seg button{flex:1;min-width:0;background:none!important;border:0}.seg i{display:block;width:100%;height:5px;background:#f1ece055;overflow:hidden}.seg button:hover i{background:#f1ece0aa}
 .seg [aria-current] i{background:var(--ochre)}
-.jump{background:var(--deck)}.jump .in{display:flex;flex-wrap:wrap;gap:4px 26px;padding-block:8px}
-.jump a{color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;min-height:44px;display:flex;align-items:center;gap:8px;border-bottom:3px solid transparent}.jump a:hover{border-color:var(--ochre)}
-.jump a::before{content:"";width:10px;height:10px;border:2px solid var(--line)}.jump .done::before{background:var(--ochre);border-color:var(--ochre)}
-@media(max-width:800px){.slide{height:auto}.slide .pic{position:relative;width:100%;height:230px}.slide .pic::after{background:linear-gradient(0deg,#0a1118,transparent 40%)}.slide .in{height:auto;padding-top:6px;padding-bottom:86px}.slide h2{font-size:36px}.jump .in{gap:0 20px}.jump a{font-size:16px}}
+.jump{background:var(--deck);border-bottom:1px solid var(--line)}.jump .in{display:flex;justify-content:space-between;gap:0 22px;overflow-x:auto;scrollbar-width:none}.jump .in::-webkit-scrollbar{display:none}
+.jump a{flex:none;color:var(--ink);text-decoration:none;font:600 23px/1 "Saira Condensed","Arial Narrow",sans-serif;min-height:54px;display:flex;align-items:center;border-block:3px solid transparent}.jump a:hover{color:var(--ochre);border-bottom-color:var(--ochre)}.jump a:focus-visible{outline-offset:-4px}
+@media(max-width:800px){.slide{height:auto}.slide .pic{position:relative;width:100%;height:230px}.slide .pic::after{background:linear-gradient(0deg,#0a1118,transparent 40%)}.slide .in{height:auto;padding-top:6px;padding-bottom:86px}.slide h2{font-size:36px}}
 </style>
+<nav class="jump" aria-label="All sections"><div class="in" id="jump"></div></nav>
 <section class="hero" id="hero" aria-roledescription="carousel" aria-label="Top stories today"><div class="track" id="track"></div>
 <div class="ctl"><div class="in"><button id="prev" aria-label="Previous story"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button id="next" aria-label="Next story"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button><div class="seg" id="seg"></div><button id="play" aria-label="Pause the slideshow"></button></div></div></section>
-<nav class="jump" aria-label="All sections"><div class="in" id="jump"></div></nav>
 
 <style>
 .word{background:var(--bone);color:var(--dark)}.word .in{padding-block:26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 44px;align-items:center}
