@@ -69,7 +69,7 @@ h1{font-size:clamp(40px,7vw,60px)}.top p{margin:0;color:var(--dim)}
 .word b{display:block;font:600 clamp(38px,6vw,56px)/1 "Saira Condensed","Arial Narrow",sans-serif}.word p{margin:0}
 @media(max-width:760px){.word .in{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="word"><div class="in"><div><p class="mono">Translator: word of the day</p><b id="w"></b><p id="say"></p></div><p id="mean"></p></div></section>
+<section class="word"><div class="in"><div><p class="mono">Word of the day</p><b id="w"></b><p id="say"></p></div><p id="mean"></p></div></section>
 
 <style>
 .chess{border-bottom:1px solid var(--line)}.chess::before{content:"";display:block;height:24px;background:repeating-conic-gradient(var(--bone) 0 25%,var(--dark) 0 50%) 0 0/24px 24px}
@@ -144,8 +144,8 @@ $('stories').innerHTML=S.map((s,i)=>`<article class="site" id="${esc(s.id)}" sty
 <header class="hd"><p class="mono">${esc(s.sec.replace(': ',', '))}</p><h2>${esc(s.h)}</h2></header>
 <figure>${s.img?`<img src="${esc(s.img.src)}" alt="${esc(s.img.alt)}" style="object-position:${esc(s.img.pos||'50% 50%')}"><figcaption>${esc(s.img.cap)}</figcaption>`:'<div class="nopic"><div class="ball"></div></div>'}</figure>
 <div class="txt"><div>${s.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div><dl>${s.scan.map(([v,l])=>`<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>
-<div class="fact"><div class="stripe" style="padding:0"></div><div><h3>Discovery</h3><p>${esc(s.fact)}</p></div></div>
-<div class="quiz" data-s="${esc(s.id)}"><h3>Survey question</h3><p>${esc(s.q)}</p>${s.a.map((a,j)=>`<button data-i="${j}">${esc(a)}</button>`).join('')}<output></output></div></div></article>`).join('');
+<div class="fact"><div class="stripe" style="padding:0"></div><div><h3>Fun fact</h3><p>${esc(s.fact)}</p></div></div>
+<div class="quiz" data-s="${esc(s.id)}"><h3>Quiz</h3><p>${esc(s.q)}</p>${s.a.map((a,j)=>`<button data-i="${j}">${esc(a)}</button>`).join('')}<output></output></div></div></article>`).join('');
 $('src').innerHTML=E.sources.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
 $('ph').innerHTML=[...(c?[c]:[]),...S].filter(s=>s.img).map(s=>`<li><a href="${esc(s.img.url)}">${esc(s.h)}</a>: ${esc(s.img.by)}</li>`).join('');
 key='corner-quiz-'+E.id;got={};
