@@ -24,7 +24,7 @@ Run locally: `npx serve public` (opening the file directly won't work, because t
 
 ## How it goes live
 
-1. **GitHub and Vercel.** Public repo. Vercel project with no framework and no build, serving `public/`. Every push to `main` deploys. Free `vercel.app` address, no custom domain for now, no login for readers.
+1. **GitHub and Vercel.** Public repo. Vercel project with no framework and no build, serving `public/`. Every push to `main` deploys. Live at https://corbins-corner.vercel.app, no custom domain for now, no login for readers.
 2. **Daily issues.** A scheduled Claude task writes each issue and commits it to `main` before 7:00 a.m. Central. It adds one file in `public/editions/`, updates `public/editions/index.json`, and adds photos to `public/img/`. It changes nothing else. There is no news generator and no API key in this repo.
 3. **If Vercel won't deploy those commits** because of who the author is, use a deploy hook called from a GitHub Action, with the URL stored as a secret.
 
