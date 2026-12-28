@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Corbin's Corner</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="claude:search" content="Corbin's Corner, a daily newspaper for kids styled like the computer of a spaceship. A sliding carousel shows the top stories of the day: real news from the world, Austin, tech, science, animals and sports in plain words, with a photo, quick scan numbers, a discovery fact and a quiz, plus a daily chess fact. Past issues can be opened by date. Right answers raise the reader's rank from Cadet 1 to Captain 3 over many days.">
+<meta name="claude:search" content="Corbin's Corner, a daily newspaper for kids styled like the computer of a spaceship. A sliding carousel shows the top stories of the day: real news from the world, Austin, tech, science, animals and sports in plain words, with a photo, quick scan numbers, a discovery fact and a quiz, plus a daily chess fact and a scout spotlight. Past issues can be opened by date. Right answers raise the reader's rank from Cadet 1 to Captain 3 over many days.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=B612+Mono&family=Saira+Condensed:wght@600&display=swap">
 <style>
@@ -82,6 +82,8 @@ h1{font-size:clamp(40px,7vw,60px)}.top p{margin:0;color:var(--dim)}
 .chess{border-bottom:1px solid var(--line)}.chess::before{content:"";display:block;height:24px;background:repeating-conic-gradient(var(--bone) 0 25%,var(--dark) 0 50%) 0 0/24px 24px}
 .chess .in{padding-block:36px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:26px 44px;align-items:center}
 .chess .mono{margin:0 0 8px;color:var(--ochre)}.chess h2{margin-bottom:16px}.chess p:last-child{margin-bottom:0}
+.scout{background:var(--bone);color:var(--dark);border:0}.scout::before{height:10px;background:linear-gradient(90deg,#1f4e8c 0 50%,#f2c230 50%)}
+.scout .in{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.scout figure{order:1}.scout .mono{color:#1f4e8c;font-weight:700}
 @media(max-width:800px){.chess .in{grid-template-columns:minmax(0,1fr)}.chess figure{order:1}}
 </style>
 <section class="chess" id="chess" hidden></section>
@@ -147,16 +149,17 @@ $('seg').innerHTML=top.map((s,i)=>`<button data-go="${i}" aria-label="Story ${i+
 $('track').scrollLeft=0;mark();
 $('jump').innerHTML=MENU.map(([t,...ids])=>[t,ids.find(d=>S.some(s=>s.id===d))]).filter(m=>m[1]).map(([t,d])=>`<a href="#${d}">${t}</a>`).join('');
 $('date').textContent=E.date;$('w').textContent=E.word.w;$('say').textContent=E.word.say;$('mean').textContent=E.word.mean;
-const c=E.chess;$('chess').hidden=!c;
-$('chess').innerHTML=c?`<div class="in"${c.img?'':' style="display:block"'}>${c.img?`<figure><img src="${esc(c.img.src)}" alt="${esc(c.img.alt)}" style="object-position:${esc(c.img.pos||'50% 50%')}"><figcaption>${esc(c.img.cap)}</figcaption></figure>`:''}<div><p class="mono">Fun chess fact</p><h2>${esc(c.h)}</h2>${c.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>`:'';
+const c=E.chess,sc=E.scout,spot=(c,label)=>`<div class="in"${c.img?'':' style="display:block"'}>${c.img?`<figure><img src="${esc(c.img.src)}" alt="${esc(c.img.alt)}" style="object-position:${esc(c.img.pos||'50% 50%')}"><figcaption>${esc(c.img.cap)}</figcaption></figure>`:''}<div><p class="mono">${label}</p><h2>${esc(c.h)}</h2>${c.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>`;
+$('chess').hidden=!c;$('chess').innerHTML=c?spot(c,'Fun chess fact'):'';
 $('stories').innerHTML=S.map((s,i)=>`<article class="site" id="${esc(s.id)}" style="--g:${pl(i)}"><div class="ball"></div><div class="in">
 <header class="hd"><p class="mono">${esc(s.sec.replace(': ',', '))}</p><h2>${esc(s.h)}</h2></header>
 <figure>${s.img?`<img src="${esc(s.img.src)}" alt="${esc(s.img.alt)}" style="object-position:${esc(s.img.pos||'50% 50%')}"><figcaption>${esc(s.img.cap)}</figcaption>`:'<div class="nopic"><div class="ball"></div></div>'}</figure>
 <div class="txt"><div>${s.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div><dl>${s.scan.map(([v,l])=>`<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>
 <div class="fact"><div class="stripe" style="padding:0"></div><div><h3>Fun fact</h3><p>${esc(s.fact)}</p></div></div>
 <div class="quiz" data-s="${esc(s.id)}"><h3>Quiz</h3><p>${esc(s.q)}</p>${s.a.map((a,j)=>`<button data-i="${j}">${esc(a)}</button>`).join('')}<output></output></div></div></article>`).join('');
+if(sc)$('austin').insertAdjacentHTML('afterend',`<section class="chess scout" id="scout">${spot(sc,'Scout spotlight')}</section>`);
 $('src').innerHTML=E.sources.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
-$('ph').innerHTML=[...(c?[c]:[]),...S].filter(s=>s.img).map(s=>`<li><a href="${esc(s.img.url)}">${esc(s.h)}</a>: ${esc(s.img.by)}</li>`).join('');
+$('ph').innerHTML=[c,sc,...S].filter(Boolean).filter(s=>s.img).map(s=>`<li><a href="${esc(s.img.url)}">${esc(s.h)}</a>: ${esc(s.img.by)}</li>`).join('');
 key='corner-quiz-'+E.id;got={};
 try{got=JSON.parse(localStorage.getItem(key))||{}}catch{}
 

@@ -22,6 +22,22 @@
    "url": "https://commons.wikimedia.org/wiki/File:Iss069e031967.jpg"
   }
  },
+ "scout": {
+  "h": "The Eagle Scout who walked on the Moon",
+  "p": [
+   "Before Neil Armstrong was an astronaut, he was a Scout. There was no troop in his town at first. When one started in 1941, he joined right away.",
+   "He kept at it for years. In 1947 he became an Eagle Scout, the highest rank a Scout can earn. In 1969 he became the first person ever to walk on the Moon.",
+   "He didn't forget his fellow Scouts, either. On the way to the Moon, he said hello over the radio to Scouts at a giant campout, called a jamboree, in Idaho. He even carried a World Scout Badge to the Moon and back!"
+  ],
+  "img": {
+   "src": "img/2026-12-28-scout.jpg",
+   "cap": "A boot print left on the Moon in 1969 during Apollo 11, Armstrong's mission. This one was made by his crewmate, Buzz Aldrin.",
+   "alt": "A single boot print with ridges pressed into gray Moon dust",
+   "pos": "50% 50%",
+   "by": "NASA, public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg"
+  }
+ },
  "lead": [
   "bignews",
   "science",
@@ -428,6 +444,14 @@
   [
    "Wikipedia: Soyuz 9",
    "https://en.wikipedia.org/wiki/Soyuz_9"
+  ],
+  [
+   "World Scouting: Neil Armstrong",
+   "https://www.scout.org/node/1720"
+  ],
+  [
+   "On Scouting: facts about Eagle Scout Neil Armstrong",
+   "https://onscouting.org/2018/10/10/10-scouting-facts-you-probably-didnt-know-about-eagle-scout-neil-armstrong/"
   ]
  ]
 }

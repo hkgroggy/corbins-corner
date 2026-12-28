@@ -12,6 +12,7 @@ Use `public/editions/2026-12-28.json` as the model for structure, length and rea
 | `date` | "Monday, December 28, 2026" |
 | `word` | `w` the word, `say` how to say it, `mean` what it means. Take it from one of the day's stories |
 | `chess` | The daily "Fun chess fact": `h` headline, `p` 2-3 short paragraphs, and `img` (same keys as a story's; leave out if none is suitable) |
+| `scout` | The "Scout spotlight": same shape as `chess`. **Optional.** Leave the key out completely on days without a true, sourced story; the section then doesn't show |
 | `lead` | The 5 most important stories of the day, as story ids, most important first. `bignews` always leads. They slide in the carousel at the top |
 | `stories` | Exactly 8, in this order: `bignews`, `science`, `world`, `austin`, `tech`, `animals`, `sports`, `moto` |
 | `sources` | `[label, url]` for every source used |
@@ -40,6 +41,17 @@ Kids should know the most important things happening in the world, softened, wit
 
 One true, surprising chess fact a day: a player, a famous game, an event, a record, a piece or a rule. Mix them up and never repeat one from an earlier issue. Use chess news when something big just happened. Two sources, both listed in `sources`. Explain chess words. Players may be named, but the photo shows a board, pieces or a place, not a recognizable person.
 
+## Scout spotlight
+
+A true story about something great a scout did. Cub Scouts and Scouts BSA (Boy Scouts) come first.
+
+- Two kinds, mixed over time: scouts doing good in their community now (Eagle projects, rescues, food drives, trail building), and people who were scouts, above all Eagle Scouts, who went on to do great things (explorers, scientists, inventors, athletes, helpers).
+- Look in the news of the past week or two first, then in history.
+- **Never make one up, stretch one, or guess that someone was a scout.** Both the scouting part and the achievement must be in a reliable source you opened; for people from the past, two sources. List them in `sources`. If nothing holds up, skip the day. Skipping is fine.
+- Never repeat a person or project from an earlier issue.
+- Keep it to what they did. No politicians or anyone mainly known for politics, and no controversy.
+- For anyone under 18: first name only, no school, no address, no photo of them. Show the project, a trail, a tent or a badge instead.
+
 ## Facts
 
 - Big News: two independent, reliable sources that agree on every fact (AP, Reuters, BBC, NPR and similar).
@@ -63,6 +75,7 @@ One true, surprising chess fact a day: a player, a famous game, an event, a reco
 ## Checklist before publishing
 
 - [ ] JSON parses, 8 stories, right ids and order, 5 different ids in `lead`, one new chess fact
+- [ ] Scout spotlight is real, sourced and new, or left out
 - [ ] Every `k` points to the right answer
 - [ ] Every `img.src` exists, with credit
 - [ ] Links work
