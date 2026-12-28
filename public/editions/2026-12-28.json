@@ -31,50 +31,7 @@
  ],
  "stories": [
   {
-   "id": "science",
-   "sec": "Science",
-   "h": "Astronauts swap a broken pump in space",
-   "p": [
-    "Two astronauts floated outside the International Space Station on Sunday to fix its cooling system. The job took 6 hours and 9 minutes.",
-    "Anil Menon from NASA and Joshua Kutryk from Canada took out a broken pump and bolted in a spare. The pump pushes cooling liquid through pipes, which keeps the station's computers and machines from getting too hot.",
-    "They first tried on Christmas Eve, but a clamp got stuck. On Sunday they got it loose! The new pump isn't running yet. One more spacewalk, on Tuesday or later, should finish the job."
-   ],
-   "fact": "The space station zooms around Earth about 16 times a day. The astronauts on board can see about 16 sunrises every day!",
-   "q": "Why does the space station need the pump?",
-   "a": [
-    "To make air to breathe",
-    "To steer around space rocks",
-    "To keep its machines cool"
-   ],
-   "k": 2,
-   "why": "The pump moves cooling liquid around so the machines don't overheat.",
-   "img": {
-    "src": "img/science.jpg",
-    "cap": "The space station's robot arm, high above Texas. It gives spacewalkers a lift.",
-    "alt": "Canadarm2, the space station's long white robot arm, above clouds and blue ocean",
-    "pos": "50% 50%",
-    "by": "NASA",
-    "url": "https://images.nasa.gov/details/iss069e090130"
-   },
-   "nav": "Science",
-   "scan": [
-    [
-     "6h 9m",
-     "spent outside"
-    ],
-    [
-     "260 miles",
-     "above Earth"
-    ],
-    [
-     "16",
-     "trips around Earth a day"
-    ]
-   ]
-  },
-  {
    "id": "bignews",
-   "nav": "Big News",
    "sec": "Big News: Cuba",
    "h": "The U.S. military strikes a shipyard in Cuba",
    "p": [
@@ -116,6 +73,47 @@
    }
   },
   {
+   "id": "science",
+   "sec": "Science",
+   "h": "Astronauts swap a broken pump in space",
+   "p": [
+    "Two astronauts floated outside the International Space Station on Sunday to fix its cooling system. The job took 6 hours and 9 minutes.",
+    "Anil Menon from NASA and Joshua Kutryk from Canada took out a broken pump and bolted in a spare. The pump pushes cooling liquid through pipes, which keeps the station's computers and machines from getting too hot.",
+    "They first tried on Christmas Eve, but a clamp got stuck. On Sunday they got it loose! The new pump isn't running yet. One more spacewalk, on Tuesday or later, should finish the job."
+   ],
+   "fact": "The space station zooms around Earth about 16 times a day. The astronauts on board can see about 16 sunrises every day!",
+   "q": "Why does the space station need the pump?",
+   "a": [
+    "To make air to breathe",
+    "To steer around space rocks",
+    "To keep its machines cool"
+   ],
+   "k": 2,
+   "why": "The pump moves cooling liquid around so the machines don't overheat.",
+   "img": {
+    "src": "img/science.jpg",
+    "cap": "The space station's robot arm, high above Texas. It gives spacewalkers a lift.",
+    "alt": "Canadarm2, the space station's long white robot arm, above clouds and blue ocean",
+    "pos": "50% 50%",
+    "by": "NASA",
+    "url": "https://images.nasa.gov/details/iss069e090130"
+   },
+   "scan": [
+    [
+     "6h 9m",
+     "spent outside"
+    ],
+    [
+     "260 miles",
+     "above Earth"
+    ],
+    [
+     "16",
+     "trips around Earth a day"
+    ]
+   ]
+  },
+  {
    "id": "world",
    "sec": "World: Egypt",
    "h": "A prince's hidden tomb is found after 3,200 years",
@@ -141,7 +139,6 @@
     "by": "Leon petrosyan, CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Pyramid_in_Saqqara_2.jpg"
    },
-   "nav": "World",
    "scan": [
     [
      "3,200",
@@ -159,7 +156,7 @@
   },
   {
    "id": "austin",
-   "sec": "Austin",
+   "sec": "Local: Austin",
    "h": "Freezing Monday, then a warm New Year",
    "p": [
     "Grab a coat! Monday morning could drop to freezing or below in much of the Austin area. By the afternoon, it should be back in the 60s.",
@@ -183,7 +180,6 @@
     "by": "Ryan Friesen, CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Downtown_Austin,_Texas_from_the_Colorado_River,_October_2022.jpg"
    },
-   "nav": "Austin",
    "scan": [
     [
      "Freezing",
@@ -225,7 +221,6 @@
     "by": "電車(新幹線)でゴー！, CC0",
     "url": "https://commons.wikimedia.org/wiki/File:Food_delivery_robot_in_TAKANAWA_GATEWAY_CITY_Gateway_Park.jpg"
    },
-   "nav": "Tech",
    "scan": [
     [
      "4",
@@ -267,7 +262,6 @@
     "by": "MostlyDross, CC BY 2.0",
     "url": "https://commons.wikimedia.org/wiki/File:Micronesian_Kingfisher_1644.jpg"
    },
-   "nav": "Animals",
    "scan": [
     [
      "5",
@@ -309,7 +303,6 @@
     "by": "Chris Olszewski, CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:2023_United_Cup,_Queensland_Tennis_Centre,_Brisbane,_2023,_03.jpg"
    },
-   "nav": "Tennis",
    "scan": [
     [
      "18",
@@ -351,7 +344,6 @@
     "by": "Seth Whales, CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:2022_FIM_Supercross_World_Championship_-_British_GP_(3).jpg"
    },
-   "nav": "Supercross",
    "scan": [
     [
      "17",

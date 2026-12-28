@@ -13,14 +13,14 @@ Use `public/editions/2026-12-28.json` as the model for structure, length and rea
 | `word` | `w` the word, `say` how to say it, `mean` what it means. Take it from one of the day's stories |
 | `chess` | The daily "Fun chess fact": `h` headline, `p` 2-3 short paragraphs, and `img` (same keys as a story's; leave out if none is suitable) |
 | `lead` | The 5 most important stories of the day, as story ids, most important first. `bignews` always leads. They slide in the carousel at the top |
-| `stories` | Exactly 8, in this order: `science`, `bignews`, `world`, `austin`, `tech`, `animals`, `sports`, `moto` |
+| `stories` | Exactly 8, in this order: `bignews`, `science`, `world`, `austin`, `tech`, `animals`, `sports`, `moto` |
 | `sources` | `[label, url]` for every source used |
 
-Each story: `id`, `nav` (menu label, 10 characters or fewer), `sec` ("World: Egypt"), `h` headline, `p` 3-4 short paragraphs, `scan` exactly 3 `[short value, label]` pairs, `fact`, `q` quiz question, `a` 3 choices, `k` index of the right one (vary it), `why`, and `img` with `src`, `cap`, `alt`, `pos`, `by` (author and license), `url` (the photo's page). Leave out `img` if there is no suitable photo.
+Each story: `id`, `sec` ("World: Egypt", "Local: Austin", "Sports: Tennis", "Sports: Supercross"), `h` headline, `p` 3-4 short paragraphs, `scan` exactly 3 `[short value, label]` pairs, `fact`, `q` quiz question, `a` 3 choices, `k` index of the right one (vary it), `why`, and `img` with `src`, `cap`, `alt`, `pos`, `by` (author and license), `url` (the photo's page). Leave out `img` if there is no suitable photo.
 
 ## Stories
 
-- Sections: science or space; big news; a world story that isn't heavy; Austin; tech; animals or nature; tennis; supercross or motocross. Sports are only tennis and supercross/motocross.
+- Sections: science or space; big news; a world story that isn't heavy; Austin; tech; animals or nature; tennis; supercross or motocross. Sports are only tennis and supercross/motocross, together under Sports in the menu. Tennis (`sports`) comes first and gets the stronger story; supercross or motocross (`moto`) follows. If a sports story goes in `lead`, pick tennis unless the supercross news is clearly bigger.
 - Prefer the last 24-48 hours. If nothing is new, use the past week or an upcoming event, and say when. Don't repeat the previous issue.
 - Write for a bright 9-year-old: short sentences, plain words, hard words explained, warm but not babyish. Original wording only, never copied from articles.
 

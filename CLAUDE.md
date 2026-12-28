@@ -17,7 +17,8 @@ docs/daily-issue.md            Editorial rules and the issue format. Follow exac
 - The page loads `editions/index.json`, opens the newest issue, and shows "Past issues" (Older / date list / Newer) once there are two or more issues. `?date=YYYY-MM-DD` opens a past issue.
 - Publishing an issue = add its JSON and photos, and add its date to `index.json`.
 - Quiz answers are kept in the browser's localStorage per issue. No accounts, no tracking. Keep it that way.
-- Rank comes from right answers in the open issue: 0-2 Cadet, 3-4 Navigator, 5+ Pilot, all right Captain. The header shows one progress line with all four ranks marked on it and a tick for each quiz answer, plus a quiet "How to rank up" link. No countdown text.
+- Rank builds across days: 15 ranks (Cadet 1-4, Navigator 1-4, Pilot 1-4, Captain 1-3), set by the total of first-try right answers over all issues (`R` in the script). Each question counts once; practice runs don't. It is saved in the browser's localStorage under `corner-first-tries`: never rename that key or the story ids, or readers lose their rank. The header shows a small, subtle meter with a tick per rank and a quiet "How to rank up" link. Keep it small.
+- The menu and story order are fixed in `index.html` (`MENU`, `ORDER`): Big News, Science, World, Local, Tech, Animals, Sports (tennis, then supercross).
 - A story with no `img` shows a colored globe instead of a photo.
 
 Run locally: `npx serve public` (opening the file directly won't work, because the page fetches JSON).
