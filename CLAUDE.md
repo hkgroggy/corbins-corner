@@ -18,6 +18,7 @@ docs/daily-issue.md            Editorial rules and the issue format. Follow exac
 - Publishing an issue = add its JSON and photos, and add its date to `index.json`.
 - Quiz answers are kept in the browser's localStorage per issue. No accounts, no tracking. Keep it that way.
 - Rank builds across days: 15 ranks (Cadet 1-4, Navigator 1-4, Pilot 1-4, Captain 1-3), set by the total of first-try right answers over all issues (`R` in the script). Each question counts once; practice runs don't. It is saved in the browser's localStorage under `corner-first-tries`: never rename that key or the story ids, or readers lose their rank. The header shows a small, subtle meter with a tick per rank and a quiet "How to rank up" link. Keep it small.
+- Every rank-up plays a celebration (`party`): a rocket, confetti and the new rank. It's calmer when the visitor's device asks for reduced motion. `?preview=rankup` or `?preview=level` plays it without changing a rank.
 - The menu and story order are fixed in `index.html` (`MENU`, `ORDER`): Big News, Science, World, Local, Tech, Animals, Sports (tennis, then supercross).
 - `chess` and `scout` are extra sections, not stories: no quiz, no menu link. `scout` is optional and the page hides it when the key is missing.
 - A story with no `img` shows a colored globe instead of a photo.
