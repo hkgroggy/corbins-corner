@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Corbin's Corner</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="claude:search" content="Corbin's Corner, a daily newspaper for kids styled like the computer of a spaceship. Pick a planet on the star map to land on a story: real news from the world, Austin, tech, science, animals and sports in plain words, with a photo, quick scan numbers, a discovery fact and a quiz, plus a daily chess fact. A ship's log opens past days. Right answers raise the reader's rank from Cadet to Captain.">
+<meta name="claude:search" content="Corbin's Corner, a daily newspaper for kids styled like the computer of a spaceship. A sliding carousel shows the top stories of the day: real news from the world, Austin, tech, science, animals and sports in plain words, with a photo, quick scan numbers, a discovery fact and a quiz, plus a daily chess fact. A ship's log opens past days. Right answers raise the reader's rank from Cadet to Captain.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=B612+Mono&family=Saira+Condensed:wght@600&display=swap">
 <style>
@@ -26,32 +26,47 @@ p{margin:0 0 .8em;max-width:62ch}a{color:var(--sky)}
 <style>
 .top{display:flex;flex-wrap:wrap;gap:6px 32px;align-items:end;justify-content:space-between;padding-block:18px 14px}
 h1{font-size:clamp(40px,7vw,60px)}.top p{margin:0;color:var(--dim)}
-.rank{border:1px solid var(--line);padding:8px 14px;display:grid;grid-template-columns:auto 130px;gap:0 16px;align-items:center}
-.rank b{color:var(--ochre)}.bar{height:10px;background:#2a3b47}.bar i{display:block;height:100%;width:0;background:var(--ochre);transition:width .5s}
+.rank{border:1px solid var(--line);padding:10px 14px 12px;width:min(100%,372px)}
+.rank .r1{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.rank b{color:var(--ochre);font-size:17px}
+.rank button{font:inherit;color:var(--sky);background:none;border:0;padding:6px 0 6px 10px;margin:-6px 0;text-decoration:underline;cursor:pointer}
+.bar{display:flex;gap:4px;margin:8px 0}.bar i{flex:1;height:10px;background:#2a3b47}.bar i.on{background:var(--ochre)}.bar i.up{box-shadow:inset 0 0 0 2px var(--ochre)}.bar i.up.on{box-shadow:none}
+.top .rank p{color:var(--ink);font-size:14px}
+.ladder{background:var(--deck);border-top:1px solid var(--line)}.ladder .in{padding-block:20px 22px}.ladder ol{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ladder li{border:1px solid var(--line);padding:12px 16px}.ladder li b{display:block;font:600 26px/1.1 "Saira Condensed","Arial Narrow",sans-serif}.ladder li.me{background:var(--ochre);border-color:var(--ochre);color:var(--dark)}.ladder p{margin:0;max-width:75ch}
+@media(max-width:600px){.ladder ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .log:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-bottom:14px}.log label{font-weight:700;margin-right:6px}
 .log button,.log select{font:inherit;font-size:16px;min-height:44px;background:var(--deck);color:var(--ink);border:1px solid var(--line);padding:6px 14px;cursor:pointer}
 .log button:disabled{opacity:.4;cursor:default}
 </style>
 <header><div class="in top"><div><h1>Corbin's Corner</h1><p id="date"></p></div>
-<div class="rank mono" aria-live="polite"><span>Rank: <b id="rk">Cadet</b></span><div class="bar"><i id="rb"></i><i id="rb"></i></div></div></div>
+<div class="rank mono"><div class="r1"><span>Your rank: <b id="rk">Cadet</b></span><button id="how" aria-expanded="false" aria-controls="ladder">How to rank up</button></div><div class="bar" id="rb" aria-hidden="true"></div><p id="nx" aria-live="polite"></p></div></div>
+<div class="ladder" id="ladder" hidden><div class="in"><ol id="rungs"></ol><p>Each story has one quiz question. Every right answer lights up a bar, and enough bars earn you a new rank. A new issue comes every morning with new quizzes, and everyone starts again as a Cadet. Can you make Captain every day?</p></div></div>
 <div class="in log" id="log" hidden><label for="day">Ship's log</label><button id="older">Older</button><select id="day"></select><button id="newer">Newer</button></div><div class="stripe"></div></header>
 
 <style>
-.map{position:relative;height:clamp(430px,62vh,580px);overflow:hidden;background:radial-gradient(circle at 78% 20%,#2b3d5a 0,transparent 42%),radial-gradient(circle at 45% 100%,#3d2a35 0,transparent 45%),#0a1118}
-.map>svg{position:absolute;inset:0;width:100%;height:100%}
-.sun{position:absolute;left:-130px;top:50%;width:200px;height:200px;margin-top:-100px;border-radius:50%;background:radial-gradient(circle,#fff6d8 40%,#ffcf6b 66%,#f0683a);box-shadow:0 0 90px 30px #f0a03a88}
-.map>p{position:absolute;left:max(clamp(16px,4vw,48px),calc((100vw - 1240px)/2 + 48px));top:16px;margin:0;font:600 26px/1.1 "Saira Condensed","Arial Narrow",sans-serif}
-.pl{position:absolute;transform:translate(-50%,-50%);width:0;height:0;color:var(--ink);text-decoration:none}
-.ball{border-radius:50%;background:var(--g);box-shadow:inset -.5em -.4em 1.1em #000a,inset .15em .15em .5em #fff5}
-.pl .ball{position:absolute;width:var(--s);height:var(--s);left:calc(var(--s)/-2);top:calc(var(--s)/-2);font-size:calc(var(--s)*.4);transition:transform .2s}
-.pl:hover .ball{transform:scale(1.14)}
-.pl::before{content:"";position:absolute;--r:calc(var(--s) + 18px);width:var(--r);height:var(--r);left:calc(var(--r)/-2);top:calc(var(--r)/-2);border-radius:50%;border:2px dashed #ffffff55}
-.pl.done::before{border:3px solid var(--ochre)}
-.pl span{position:absolute;top:calc(var(--s)/2 + 14px);left:-60px;width:120px;text-align:center;font-weight:700;font-size:17px;line-height:1.2}
-.pl small{display:block;font-weight:400;font-size:13px;color:var(--ochre)}
-@media(max-width:600px){.pl{--s:var(--m)!important}.pl span{font-size:13px;left:-42px;width:84px}.sun{left:-165px}}
+.hero{position:relative;overflow:hidden;background-color:#0a1118;border-bottom:1px solid var(--line)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}.track::-webkit-scrollbar{display:none}
+.slide{position:relative;flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;height:clamp(460px,64vh,600px)}
+.slide .pic{position:absolute;inset:0 0 0 auto;width:min(66%,1060px);background:var(--g)}
+.slide .pic img{width:100%;height:100%;aspect-ratio:auto}
+.slide .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a1118 0,#0a1118d9 14%,transparent 48%),linear-gradient(0deg,#0a1118cc,transparent 30%)}
+.slide .in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-bottom:76px}
+.slide .mono{margin:0 0 12px;color:var(--ochre)}.slide h2{font-size:clamp(38px,5.4vw,68px);max-width:12.5em;text-shadow:0 2px 18px #0a1118}
+.slide .lead{margin:16px 0 22px;max-width:27em;text-shadow:0 1px 8px #0a1118}
+.go{display:inline-block;background:var(--ochre);color:var(--dark);font-weight:700;text-decoration:none;padding:12px 24px;min-height:48px}.go:hover{background:var(--bone)}
+.ctl{position:absolute;inset:auto 0 0;pointer-events:none}.ctl .in{display:flex;align-items:center;gap:10px;padding-block:14px}.ctl .in>*{pointer-events:auto}
+.ctl button{font:inherit;color:var(--ink);background:#0d161ee6;border:1px solid var(--line);min-width:48px;height:48px;padding:0;cursor:pointer;display:grid;place-items:center}.ctl button:hover{background:var(--bone);color:var(--dark)}
+.ctl svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.5}
+.seg{display:flex;gap:8px;flex:0 1 330px}.ctl .seg button{flex:1;min-width:0;background:none!important;border:0}.seg i{display:block;width:100%;height:5px;background:#f1ece055;overflow:hidden}.seg button:hover i{background:#f1ece0aa}
+.seg [aria-current] i{background:var(--ochre)}
+.jump{background:var(--deck)}.jump .in{display:flex;flex-wrap:wrap;gap:4px 26px;padding-block:8px}
+.jump a{color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;min-height:44px;display:flex;align-items:center;gap:8px;border-bottom:3px solid transparent}.jump a:hover{border-color:var(--ochre)}
+.jump a::before{content:"";width:10px;height:10px;border:2px solid var(--line)}.jump .done::before{background:var(--ochre);border-color:var(--ochre)}
+@media(max-width:800px){.slide{height:auto}.slide .pic{position:relative;width:100%;height:230px}.slide .pic::after{background:linear-gradient(0deg,#0a1118,transparent 40%)}.slide .in{height:auto;padding-top:6px;padding-bottom:86px}.slide h2{font-size:36px}.jump .in{gap:0 20px}.jump a{font-size:16px}}
 </style>
-<nav class="map" id="map" aria-label="Star map: pick a story"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" id="orb"></svg><div class="sun"></div><p>Pick a planet to land on</p></nav>
+<section class="hero" id="hero" aria-roledescription="carousel" aria-label="Top stories today"><div class="track" id="track"></div>
+<div class="ctl"><div class="in"><button id="prev" aria-label="Previous story"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button id="next" aria-label="Next story"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button><div class="seg" id="seg"></div><button id="play" aria-label="Pause the slideshow"></button></div></div></section>
+<nav class="jump" aria-label="All sections"><div class="in" id="jump"></div></nav>
 
 <style>
 .word{background:var(--bone);color:var(--dark)}.word .in{padding-block:26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 44px;align-items:center}
@@ -110,27 +125,27 @@ const $=i=>document.getElementById(i);
 const load=async f=>{const x=await fetch('editions/'+f+'.json',{cache:'no-cache'});if(!x.ok)throw Error(x.status);return x.json()};
 let E,S,N,key,got={},days=[];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-// planets: x%, y%, size, phone size, surface
-const P=[[15,58,58,36,'radial-gradient(circle at 30% 30%,#fff,#a9bccb 45%,#5b7386)'],
-[27,30,80,44,'linear-gradient(160deg,#fff3d6 8%,#e9c56b 34%,#f6e3a8 48%,#c08f35 72%,#7a5418)'],
-[39,70,76,44,'linear-gradient(165deg,#f3cf8d 12%,#d99a4c 30%,#efc07a 42%,#b86a2f 62%,#7d4320)'],
-[50,32,80,44,'linear-gradient(155deg,#dff3fb 10%,#4fa3cf 32%,#6fbf8b 50%,#2f7fb0 66%,#1c4f7a)'],
-[61,71,56,36,'linear-gradient(150deg,#d9c9f5,#8d74c9 50%,#4a3a86)'],
-[70,26,78,42,'linear-gradient(160deg,#c9eda3 8%,#5fae5b 35%,#2f8f86 55%,#1f5a4c)'],
-[80,68,64,38,'linear-gradient(160deg,#f7f7a8,#cfd94a 45%,#7f9a24)'],
-[89,38,72,40,'linear-gradient(155deg,#ffb48a 8%,#e2592f 34%,#f08a55 48%,#9c2f1c 72%,#5c1b14)']];
+// one colour wash per section
+const P=['radial-gradient(circle at 30% 30%,#fff,#a9bccb 45%,#5b7386)',
+'linear-gradient(160deg,#fff3d6 8%,#e9c56b 34%,#f6e3a8 48%,#c08f35 72%,#7a5418)',
+'linear-gradient(165deg,#f3cf8d 12%,#d99a4c 30%,#efc07a 42%,#b86a2f 62%,#7d4320)',
+'linear-gradient(155deg,#dff3fb 10%,#4fa3cf 32%,#6fbf8b 50%,#2f7fb0 66%,#1c4f7a)',
+'linear-gradient(150deg,#d9c9f5,#8d74c9 50%,#4a3a86)',
+'linear-gradient(160deg,#c9eda3 8%,#5fae5b 35%,#2f8f86 55%,#1f5a4c)',
+'linear-gradient(160deg,#f7f7a8,#cfd94a 45%,#7f9a24)',
+'linear-gradient(155deg,#ffb48a 8%,#e2592f 34%,#f08a55 48%,#9c2f1c 72%,#5c1b14)'];
 const pl=i=>P[i%P.length];
-let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
-$('map').style.backgroundImage=Array.from({length:70},()=>{const r=rnd()*1.3+.5;return `radial-gradient(circle at ${(rnd()*100).toFixed(1)}% ${(rnd()*100).toFixed(1)}%,#fff ${r.toFixed(1)}px,transparent ${(r+.7).toFixed(1)}px)`}).join()+','+getComputedStyle($('map')).backgroundImage;
 const render=()=>{
-$('orb').innerHTML=S.map((s,i)=>{const [x,y]=pl(i),a=Math.sqrt(x*x+((y-50)/1.25)**2);return `<ellipse cx="0" cy="50" rx="${a}" ry="${a*1.25}" fill="none" stroke="#6d8596" stroke-width="1.2" opacity=".6" vector-effect="non-scaling-stroke"/>`}).join('');
-document.querySelectorAll('.pl').forEach(e=>e.remove());
-$('map').insertAdjacentHTML('beforeend',S.map((s,i)=>{const [x,y,z,m,g]=pl(i);return `<a class="pl" href="#${esc(s.id)}" style="left:${x}%;top:${y}%;--s:${z}px;--m:${m}px;--g:${g}"><div class="ball"></div><span>${esc(s.nav)}<small></small></span></a>`}).join(''));
+const top=(E.lead||['bignews','world','science','tech','austin']).map(id=>S.find(s=>s.id===id)).filter(Boolean);
+$('track').innerHTML=top.map((s,i)=>`<article class="slide" role="group" aria-roledescription="slide" aria-label="${i+1} of ${top.length}" style="--g:${pl(S.indexOf(s))}"><div class="pic">${s.img?`<img src="${esc(s.img.src)}" alt="${esc(s.img.alt)}" style="object-position:${esc(s.img.pos||'50% 50%')}">`:''}</div><div class="in"><p class="mono">${esc(s.sec.replace(': ',', '))}</p><h2>${esc(s.h)}</h2><p class="lead">${esc(s.p[0])}</p><a class="go" href="#${esc(s.id)}">Read the story</a></div></article>`).join('');
+$('seg').innerHTML=top.map((s,i)=>`<button data-go="${i}" aria-label="Story ${i+1}: ${esc(s.h)}"><i></i></button>`).join('');
+$('track').scrollLeft=0;mark();
+$('jump').innerHTML=S.map(s=>`<a href="#${esc(s.id)}">${esc(s.nav)}</a>`).join('');
 $('date').textContent=E.date;$('w').textContent=E.word.w;$('say').textContent=E.word.say;$('mean').textContent=E.word.mean;
 const c=E.chess;$('chess').hidden=!c;
 $('chess').innerHTML=c?`<div class="in"${c.img?'':' style="display:block"'}>${c.img?`<figure><img src="${esc(c.img.src)}" alt="${esc(c.img.alt)}" style="object-position:${esc(c.img.pos||'50% 50%')}"><figcaption>${esc(c.img.cap)}</figcaption></figure>`:''}<div><p class="mono">Chess deck: did you know?</p><h2>${esc(c.h)}</h2>${c.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>`:'';
-$('stories').innerHTML=S.map((s,i)=>`<article class="site" id="${esc(s.id)}" style="--g:${pl(i)[4]}"><div class="ball"></div><div class="in">
-<header class="hd"><p class="mono">Now landing: ${esc(s.sec.replace(': ',', '))}</p><h2>${esc(s.h)}</h2></header>
+$('stories').innerHTML=S.map((s,i)=>`<article class="site" id="${esc(s.id)}" style="--g:${pl(i)}"><div class="ball"></div><div class="in">
+<header class="hd"><p class="mono">${esc(s.sec.replace(': ',', '))}</p><h2>${esc(s.h)}</h2></header>
 <figure>${s.img?`<img src="${esc(s.img.src)}" alt="${esc(s.img.alt)}" style="object-position:${esc(s.img.pos||'50% 50%')}"><figcaption>${esc(s.img.cap)}</figcaption>`:'<div class="nopic"><div class="ball"></div></div>'}</figure>
 <div class="txt"><div>${s.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div><dl>${s.scan.map(([v,l])=>`<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>
 <div class="fact"><div class="stripe" style="padding:0"></div><div><h3>Discovery</h3><p>${esc(s.fact)}</p></div></div>
@@ -141,26 +156,51 @@ key='corner-quiz-'+E.id;got={};
 try{got=JSON.parse(localStorage.getItem(key))||{}}catch{}
 
 };
-const rank=n=>n>=N?'Captain':n>=5?'Pilot':n>=3?'Navigator':'Cadet';
+const at=()=>Math.round($('track').scrollLeft/$('track').clientWidth);
+const mark=()=>{const i=at();[...$('seg').children].forEach((b,j)=>j===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));[...$('track').children].forEach((x,j)=>x.inert=j!==i)};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const slide=i=>{const t=$('track'),n=t.children.length;t.scrollTo({left:(i+n)%n*t.clientWidth,behavior:calm?'auto':'smooth'})};
+let playing=!calm,hold=false;
+const icon=()=>{$('play').innerHTML=`<svg viewBox="0 0 24 24"><path d="${playing?'M8 5v14M16 5v14':'M8 5l11 7-11 7z'}"/></svg>`;$('play').setAttribute('aria-label',playing?'Pause the slideshow':'Play the slideshow')};
+const stop=()=>{playing=false;icon()};
+const R=()=>[['Cadet',0],['Navigator',3],['Pilot',5],['Captain',N]];
+const rank=n=>R().filter(x=>n>=x[1]).pop()[0];
+const ask=(n,left)=>{const u=R().find(x=>x[1]>n);if(!u)return 'Top rank! Every answer right.';const k=u[1]-n;return k>left?`Try the quizzes again to reach ${u[0]}.`:`${k} more right ${k===1?'answer':'answers'} to reach ${u[0]}.`};
+let last=null;
 const show=()=>{
-  let n=0,done=0;
+  let n=0,done=0,tell;
   S.forEach((s,i)=>{
-    const box=document.querySelector(`.quiz[data-s="${s.id}"]`),g=got[s.id],on=g!==undefined,dot=document.querySelectorAll('.pl')[i];
+    const box=document.querySelector(`.quiz[data-s="${s.id}"]`),g=got[s.id],on=g!==undefined,dot=$('jump').children[i];
     if(on){done++;if(g===s.k)n++}
-    dot.classList.toggle('done',on);dot.querySelector('small').textContent=on?'Surveyed':'';
+    dot.classList.toggle('done',on);on?dot.setAttribute('aria-label',s.nav+', quiz done'):dot.removeAttribute('aria-label');
     box.querySelectorAll('button').forEach((b,j)=>{b.disabled=on;b.className=on?(j===s.k?'yes':j===g?'no':''):''});
-    box.querySelector('output').textContent=on?(g===s.k?'You got it! ':'Good try! ')+s.why:'';
+    box.querySelector('output').textContent=on?(g===s.k?'You got it! ':'Good try! ')+s.why:'';if(last===s.id)tell=box.querySelector('output');
   });
-  $('n').textContent=`${n} / ${N}`;$('rk').textContent=rank(n);$('rb').style.width=n/N*100+'%';
-  $('msg').textContent=done<N?`Your rank is ${rank(n)}. ${N-done} ${N-done===1?'planet':'planets'} left to survey!`:n===N?'Every planet surveyed with a perfect score. Welcome aboard, Captain!':`Every planet surveyed! You finished as ${rank(n)}. Get all ${N} right to become Captain.`;
+  $('n').textContent=`${n} / ${N}`;$('rk').textContent=rank(n);const line=ask(n,N-done),won=tell&&got[last]===S.find(s=>s.id===last).k&&R().some(x=>x[1]===n);
+  $('nx').textContent=line;$('rb').innerHTML=S.map((_,i)=>`<i class="${i<n?'on ':''}${R().some(x=>x[1]===i+1)?'up':''}"></i>`).join('');
+  $('rungs').innerHTML=R().map(([t,c])=>`<li class="${t===rank(n)?'me':''}"><b>${t}</b>${c===0?'Where everyone starts':c===N?`All ${N} right`:`${c} right answers`}${t===rank(n)?' (you!)':''}</li>`).join('');
+  if(tell){const b=document.createElement('b');b.textContent=' '+(won?`Promoted to ${rank(n)}! `:'')+line;tell.append(b)}
+
+  $('msg').textContent=done<N?`Your rank is ${rank(n)}. ${N-done} ${N-done===1?'quiz':'quizzes'} to go!`:n===N?'Every quiz done with a perfect score. Welcome aboard, Captain!':`Every quiz done! You finished as ${rank(n)}. Get all ${N} right to become Captain.`;
   $('again').hidden=!done;
 };
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(got))}catch{}show()};
-document.addEventListener('click',e=>{const b=e.target.closest('.quiz button');if(b){got[b.closest('.quiz').dataset.s]=+b.dataset.i;save()}});
-$('again').onclick=()=>{got={};save();$('map').scrollIntoView()};
+document.addEventListener('click',e=>{const b=e.target.closest('.quiz button');if(b){last=b.closest('.quiz').dataset.s;got[last]=+b.dataset.i;save()}});
+$('how').onclick=()=>{const o=$('ladder').hidden;$('ladder').hidden=!o;$('how').setAttribute('aria-expanded',o)};
+icon();let tick;
+$('track').addEventListener('scroll',()=>{clearTimeout(tick);tick=setTimeout(mark,90)});
+addEventListener('resize',()=>{const i=[...$('seg').children].findIndex(b=>b.hasAttribute('aria-current'));$('track').scrollTo({left:Math.max(i,0)*$('track').clientWidth,behavior:'instant'})});
+$('prev').onclick=()=>{stop();slide(at()-1)};$('next').onclick=()=>{stop();slide(at()+1)};
+$('seg').onclick=e=>{const b=e.target.closest('button');if(b){stop();slide(+b.dataset.go)}};
+$('play').onclick=()=>{playing=!playing;icon()};
+$('track').addEventListener('pointerdown',stop);$('track').addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY))stop()},{passive:true});
+$('hero').addEventListener('mouseenter',()=>hold=true);$('hero').addEventListener('mouseleave',()=>hold=false);
+$('hero').addEventListener('focusin',()=>hold=true);$('hero').addEventListener('focusout',()=>hold=false);
+setInterval(()=>{if(playing&&!hold&&!document.hidden&&scrollY<innerHeight/2)slide(at()+1)},8000);
+$('again').onclick=()=>{got={};last=null;save();$('jump').scrollIntoView()};
 const open=async d=>{
   try{E=await load(d)}catch{$('date').textContent="These stories didn't load. Please try again.";return false}
-  S=E.stories;N=S.length;render();show();
+  S=E.stories;N=S.length;last=null;render();show();
   const i=days.indexOf(d);$('day').value=d;$('older').disabled=i>=days.length-1;$('newer').disabled=i<=0;
   return true;
 };
