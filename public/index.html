@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Corbin's Corner</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="claude:search" content="Corbin's Corner, a daily newspaper for kids styled like the computer of a spaceship. A sliding carousel shows the top stories of the day: real news from the world, Austin, tech, science, animals and sports in plain words, with a photo, quick scan numbers, a discovery fact and a quiz, plus a daily chess fact. A ship's log opens past days. Right answers raise the reader's rank from Cadet to Captain.">
+<meta name="claude:search" content="Corbin's Corner, a daily newspaper for kids styled like the computer of a spaceship. A sliding carousel shows the top stories of the day: real news from the world, Austin, tech, science, animals and sports in plain words, with a photo, quick scan numbers, a discovery fact and a quiz, plus a daily chess fact. Past issues can be opened by date. Right answers raise the reader's rank from Cadet to Captain.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=B612+Mono&family=Saira+Condensed:wght@600&display=swap">
 <style>
@@ -38,7 +38,7 @@ h1{font-size:clamp(40px,7vw,60px)}.top p{margin:0;color:var(--dim)}
 <header><div class="in top"><div><h1>Corbin's Corner</h1><p id="date"></p></div>
 <div class="rank"><span aria-live="polite">Your rank: <b id="rk">Cadet</b></span><button id="how" aria-expanded="false" aria-controls="ladder">How to rank up</button></div></div>
 <div class="ladder" id="ladder" hidden><div class="in"><ol id="rungs"></ol><p>Answer the quiz question at the end of each story. The more you get right, the higher you rank. New quizzes every morning!</p></div></div>
-<div class="in log" id="log" hidden><label for="day">Ship's log</label><button id="older">Older</button><select id="day"></select><button id="newer">Newer</button></div><div class="stripe"></div></header>
+<div class="in log" id="log" hidden><label for="day">Past issues</label><button id="older">Older</button><select id="day"></select><button id="newer">Newer</button></div><div class="stripe"></div></header>
 
 <style>
 .hero{position:relative;overflow:hidden;background-color:#0a1118;border-bottom:1px solid var(--line)}
