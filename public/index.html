@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Corbin's Corner</title>
+<meta name="claude:search" content="Corbin's Corner, a daily newspaper for kids styled like the computer of a spaceship. Pick a planet on the star map to land on a story: real news from the world, Austin, tech, science, animals and sports in plain words, with a photo, quick scan numbers, a discovery fact and a quiz, plus a daily chess fact. A ship's log opens past days. Right answers raise the reader's rank from Cadet to Captain.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=B612+Mono&family=Saira+Condensed:wght@600&display=swap">
+<style>
+/* Retro space-program instruments: ink hull, bone plates, sky / ochre / flare stripes. One night palette. */
+:root{color-scheme:dark;--hull:#0d161e;--deck:#15222c;--line:#4b6272;--ink:#f1ece0;--dim:#b4c0c7;--bone:#ebe5d6;--dark:#13202a;--sky:#7cc0e4;--ochre:#eab54a;--flare:#f0683a}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;background:var(--hull)}
+body{margin:0;background:var(--hull);color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:24px}
+p{margin:0 0 .8em;max-width:62ch}a{color:var(--sky)}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+.mono{font-family:"B612 Mono",Consolas,monospace;font-size:14px;line-height:1.45}
+.stripe{height:12px;background:linear-gradient(var(--sky) 0 4px,var(--ochre) 4px 8px,var(--flare) 8px)}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;flex-wrap:wrap;gap:6px 32px;align-items:end;justify-content:space-between;padding-block:18px 14px}
+h1{font-size:clamp(40px,7vw,60px)}.top p{margin:0;color:var(--dim)}
+.rank{border:1px solid var(--line);padding:8px 14px;display:grid;grid-template-columns:auto 130px;gap:0 16px;align-items:center}
+.rank b{color:var(--ochre)}.bar{height:10px;background:#2a3b47}.bar i{display:block;height:100%;width:0;background:var(--ochre);transition:width .5s}
+.log:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-bottom:14px}.log label{font-weight:700;margin-right:6px}
+.log button,.log select{font:inherit;font-size:16px;min-height:44px;background:var(--deck);color:var(--ink);border:1px solid var(--line);padding:6px 14px;cursor:pointer}
+.log button:disabled{opacity:.4;cursor:default}
+</style>
+<header><div class="in top"><div><h1>Corbin's Corner</h1><p id="date"></p></div>
+<div class="rank mono" aria-live="polite"><span>Rank: <b id="rk">Cadet</b></span><div class="bar"><i id="rb"></i><i id="rb"></i></div></div></div>
+<div class="in log" id="log" hidden><label for="day">Ship's log</label><button id="older">Older</button><select id="day"></select><button id="newer">Newer</button></div><div class="stripe"></div></header>
+
+<style>
+.map{position:relative;height:clamp(430px,62vh,580px);overflow:hidden;background:radial-gradient(circle at 78% 20%,#2b3d5a 0,transparent 42%),radial-gradient(circle at 45% 100%,#3d2a35 0,transparent 45%),#0a1118}
+.map>svg{position:absolute;inset:0;width:100%;height:100%}
+.sun{position:absolute;left:-130px;top:50%;width:200px;height:200px;margin-top:-100px;border-radius:50%;background:radial-gradient(circle,#fff6d8 40%,#ffcf6b 66%,#f0683a);box-shadow:0 0 90px 30px #f0a03a88}
+.map>p{position:absolute;left:max(clamp(16px,4vw,48px),calc((100vw - 1240px)/2 + 48px));top:16px;margin:0;font:600 26px/1.1 "Saira Condensed","Arial Narrow",sans-serif}
+.pl{position:absolute;transform:translate(-50%,-50%);width:0;height:0;color:var(--ink);text-decoration:none}
+.ball{border-radius:50%;background:var(--g);box-shadow:inset -.5em -.4em 1.1em #000a,inset .15em .15em .5em #fff5}
+.pl .ball{position:absolute;width:var(--s);height:var(--s);left:calc(var(--s)/-2);top:calc(var(--s)/-2);font-size:calc(var(--s)*.4);transition:transform .2s}
+.pl:hover .ball{transform:scale(1.14)}
+.pl::before{content:"";position:absolute;--r:calc(var(--s) + 18px);width:var(--r);height:var(--r);left:calc(var(--r)/-2);top:calc(var(--r)/-2);border-radius:50%;border:2px dashed #ffffff55}
+.pl.done::before{border:3px solid var(--ochre)}
+.pl span{position:absolute;top:calc(var(--s)/2 + 14px);left:-60px;width:120px;text-align:center;font-weight:700;font-size:17px;line-height:1.2}
+.pl small{display:block;font-weight:400;font-size:13px;color:var(--ochre)}
+@media(max-width:600px){.pl{--s:var(--m)!important}.pl span{font-size:13px;left:-42px;width:84px}.sun{left:-165px}}
+</style>
+<nav class="map" id="map" aria-label="Star map: pick a story"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" id="orb"></svg><div class="sun"></div><p>Pick a planet to land on</p></nav>
+
+<style>
+.word{background:var(--bone);color:var(--dark)}.word .in{padding-block:26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 44px;align-items:center}
+.word b{display:block;font:600 clamp(38px,6vw,56px)/1 "Saira Condensed","Arial Narrow",sans-serif}.word p{margin:0}
+@media(max-width:760px){.word .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="word"><div class="in"><div><p class="mono">Translator: word of the day</p><b id="w"></b><p id="say"></p></div><p id="mean"></p></div></section>
+
+<style>
+.chess{border-bottom:1px solid var(--line)}.chess::before{content:"";display:block;height:24px;background:repeating-conic-gradient(var(--bone) 0 25%,var(--dark) 0 50%) 0 0/24px 24px}
+.chess .in{padding-block:36px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:26px 44px;align-items:center}
+.chess .mono{margin:0 0 8px;color:var(--ochre)}.chess h2{margin-bottom:16px}.chess p:last-child{margin-bottom:0}
+@media(max-width:800px){.chess .in{grid-template-columns:minmax(0,1fr)}.chess figure{order:1}}
+</style>
+<section class="chess" id="chess" hidden></section>
+
+<style>
+.site{position:relative;overflow:hidden;padding-block:44px 52px;border-top:1px solid var(--line)}
+.site:nth-child(odd){background:var(--deck)}
+.site>.ball{position:absolute;width:360px;height:360px;right:-110px;top:-190px;font-size:110px}
+.site .in{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 44px}
+.hd{grid-column:1/-1;padding-right:220px}.hd p{margin:0 0 8px;color:var(--ochre)}
+figure{margin:0;border:1px solid var(--line);padding:10px;background:#0a1118;position:relative}
+figure::before,figure::after{content:"";position:absolute;width:34px;height:34px;border:4px solid var(--ochre)}
+figure::before{left:-3px;top:-3px;border-width:4px 0 0 4px}figure::after{right:-3px;bottom:-3px;border-width:0 4px 4px 0}
+img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.nopic{aspect-ratio:4/3;display:grid;place-items:center}.nopic .ball{width:46%;aspect-ratio:1;font-size:70px}figcaption{font-size:15px;line-height:1.4;color:var(--dim);padding:10px 4px 2px}
+.site:nth-child(even) figure{order:0}.site:nth-child(even) .txt{order:-1}.site:nth-child(even) .hd{order:-2}
+.txt{display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line)}
+dl div{padding:12px 10px 12px 14px;border-left:3px solid var(--sky)}dl div:nth-child(2){border-color:var(--ochre)}dl div:nth-child(3){border-color:var(--flare)}
+dt{font-size:14px;line-height:1.25;color:var(--dim)}dd{margin:0 0 2px;font:600 clamp(24px,3vw,34px)/1.05 "Saira Condensed","Arial Narrow",sans-serif}
+dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.fact{background:var(--bone);color:var(--dark);align-self:start}.fact div{padding:16px 20px 18px}.fact p{margin:6px 0 0}
+.quiz p{font-weight:700;margin:4px 0 10px}
+.quiz button{display:block;width:100%;text-align:left;font:inherit;line-height:1.35;color:inherit;background:#0a1118;border:1px solid var(--line);border-left:6px solid var(--sky);padding:11px 16px;margin-bottom:8px;min-height:50px;cursor:pointer}
+.quiz button:hover:enabled{background:var(--bone);color:var(--dark)}.quiz button:disabled{cursor:default}
+.quiz .yes{background:#a8ebbf;color:#0c3318;border-color:#a8ebbf;font-weight:700}.quiz .no{background:#5a2a22;border-color:var(--flare)}
+.quiz output{display:block;min-height:1.6em}
+@media(max-width:800px){.site .in{grid-template-columns:minmax(0,1fr)}.site:nth-child(even) .txt{order:0}.hd{padding-right:70px}.site>.ball{width:180px;height:180px;right:-75px;top:-85px;font-size:55px}}
+</style>
+<main id="stories"></main>
+
+<style>
+.score{background:var(--ochre);color:var(--dark)}.score .in{padding-block:34px;display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center}
+.score b{font:600 76px/1 "Saira Condensed","Arial Narrow",sans-serif}.score p{margin:0;flex:1 1 260px}
+.score button,.back{font:inherit;font-weight:700;background:var(--dark);color:#fff;border:0;padding:10px 22px;min-height:48px;cursor:pointer}
+footer{padding-block:32px 44px;font-size:15px}footer ul{padding-left:20px;margin:8px 0 24px}footer li{margin-bottom:4px}
+</style>
+<div class="stripe"></div>
+<section class="score"><div class="in"><b id="n"></b><p id="msg"></p><button id="again">Try the quizzes again</button></div></section>
+<footer><div class="in"><h3>For grown-ups</h3><p>Every story is rewritten from the news reports below.</p><ul id="src"></ul><h3>Photo credits</h3><p>Photos are real but not all from today's events. Cropped to fit.</p><ul id="ph"></ul></div></footer>
+
+<script>
+(async()=>{
+const $=i=>document.getElementById(i);
+const load=async f=>{const x=await fetch('editions/'+f+'.json',{cache:'no-cache'});if(!x.ok)throw Error(x.status);return x.json()};
+let E,S,N,key,got={},days=[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// planets: x%, y%, size, phone size, surface
+const P=[[15,58,58,36,'radial-gradient(circle at 30% 30%,#fff,#a9bccb 45%,#5b7386)'],
+[27,30,80,44,'linear-gradient(160deg,#fff3d6 8%,#e9c56b 34%,#f6e3a8 48%,#c08f35 72%,#7a5418)'],
+[39,70,76,44,'linear-gradient(165deg,#f3cf8d 12%,#d99a4c 30%,#efc07a 42%,#b86a2f 62%,#7d4320)'],
+[50,32,80,44,'linear-gradient(155deg,#dff3fb 10%,#4fa3cf 32%,#6fbf8b 50%,#2f7fb0 66%,#1c4f7a)'],
+[61,71,56,36,'linear-gradient(150deg,#d9c9f5,#8d74c9 50%,#4a3a86)'],
+[70,26,78,42,'linear-gradient(160deg,#c9eda3 8%,#5fae5b 35%,#2f8f86 55%,#1f5a4c)'],
+[80,68,64,38,'linear-gradient(160deg,#f7f7a8,#cfd94a 45%,#7f9a24)'],
+[89,38,72,40,'linear-gradient(155deg,#ffb48a 8%,#e2592f 34%,#f08a55 48%,#9c2f1c 72%,#5c1b14)']];
+const pl=i=>P[i%P.length];
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+$('map').style.backgroundImage=Array.from({length:70},()=>{const r=rnd()*1.3+.5;return `radial-gradient(circle at ${(rnd()*100).toFixed(1)}% ${(rnd()*100).toFixed(1)}%,#fff ${r.toFixed(1)}px,transparent ${(r+.7).toFixed(1)}px)`}).join()+','+getComputedStyle($('map')).backgroundImage;
+const render=()=>{
+$('orb').innerHTML=S.map((s,i)=>{const [x,y]=pl(i),a=Math.sqrt(x*x+((y-50)/1.25)**2);return `<ellipse cx="0" cy="50" rx="${a}" ry="${a*1.25}" fill="none" stroke="#6d8596" stroke-width="1.2" opacity=".6" vector-effect="non-scaling-stroke"/>`}).join('');
+document.querySelectorAll('.pl').forEach(e=>e.remove());
+$('map').insertAdjacentHTML('beforeend',S.map((s,i)=>{const [x,y,z,m,g]=pl(i);return `<a class="pl" href="#${esc(s.id)}" style="left:${x}%;top:${y}%;--s:${z}px;--m:${m}px;--g:${g}"><div class="ball"></div><span>${esc(s.nav)}<small></small></span></a>`}).join(''));
+$('date').textContent=E.date;$('w').textContent=E.word.w;$('say').textContent=E.word.say;$('mean').textContent=E.word.mean;
+const c=E.chess;$('chess').hidden=!c;
+$('chess').innerHTML=c?`<div class="in"${c.img?'':' style="display:block"'}>${c.img?`<figure><img src="${esc(c.img.src)}" alt="${esc(c.img.alt)}" style="object-position:${esc(c.img.pos||'50% 50%')}"><figcaption>${esc(c.img.cap)}</figcaption></figure>`:''}<div><p class="mono">Chess deck: did you know?</p><h2>${esc(c.h)}</h2>${c.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>`:'';
+$('stories').innerHTML=S.map((s,i)=>`<article class="site" id="${esc(s.id)}" style="--g:${pl(i)[4]}"><div class="ball"></div><div class="in">
+<header class="hd"><p class="mono">Now landing: ${esc(s.sec.replace(': ',', '))}</p><h2>${esc(s.h)}</h2></header>
+<figure>${s.img?`<img src="${esc(s.img.src)}" alt="${esc(s.img.alt)}" style="object-position:${esc(s.img.pos||'50% 50%')}"><figcaption>${esc(s.img.cap)}</figcaption>`:'<div class="nopic"><div class="ball"></div></div>'}</figure>
+<div class="txt"><div>${s.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div><dl>${s.scan.map(([v,l])=>`<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>
+<div class="fact"><div class="stripe" style="padding:0"></div><div><h3>Discovery</h3><p>${esc(s.fact)}</p></div></div>
+<div class="quiz" data-s="${esc(s.id)}"><h3>Survey question</h3><p>${esc(s.q)}</p>${s.a.map((a,j)=>`<button data-i="${j}">${esc(a)}</button>`).join('')}<output></output></div></div></article>`).join('');
+$('src').innerHTML=E.sources.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
+$('ph').innerHTML=[...(c?[c]:[]),...S].filter(s=>s.img).map(s=>`<li><a href="${esc(s.img.url)}">${esc(s.h)}</a>: ${esc(s.img.by)}</li>`).join('');
+key='corner-quiz-'+E.id;got={};
+try{got=JSON.parse(localStorage.getItem(key))||{}}catch{}
+
+};
+const rank=n=>n>=N?'Captain':n>=5?'Pilot':n>=3?'Navigator':'Cadet';
+const show=()=>{
+  let n=0,done=0;
+  S.forEach((s,i)=>{
+    const box=document.querySelector(`.quiz[data-s="${s.id}"]`),g=got[s.id],on=g!==undefined,dot=document.querySelectorAll('.pl')[i];
+    if(on){done++;if(g===s.k)n++}
+    dot.classList.toggle('done',on);dot.querySelector('small').textContent=on?'Surveyed':'';
+    box.querySelectorAll('button').forEach((b,j)=>{b.disabled=on;b.className=on?(j===s.k?'yes':j===g?'no':''):''});
+    box.querySelector('output').textContent=on?(g===s.k?'You got it! ':'Good try! ')+s.why:'';
+  });
+  $('n').textContent=`${n} / ${N}`;$('rk').textContent=rank(n);$('rb').style.width=n/N*100+'%';
+  $('msg').textContent=done<N?`Your rank is ${rank(n)}. ${N-done} ${N-done===1?'planet':'planets'} left to survey!`:n===N?'Every planet surveyed with a perfect score. Welcome aboard, Captain!':`Every planet surveyed! You finished as ${rank(n)}. Get all ${N} right to become Captain.`;
+  $('again').hidden=!done;
+};
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(got))}catch{}show()};
+document.addEventListener('click',e=>{const b=e.target.closest('.quiz button');if(b){got[b.closest('.quiz').dataset.s]=+b.dataset.i;save()}});
+$('again').onclick=()=>{got={};save();$('map').scrollIntoView()};
+const open=async d=>{
+  try{E=await load(d)}catch{$('date').textContent="These stories didn't load. Please try again.";return false}
+  S=E.stories;N=S.length;render();show();
+  const i=days.indexOf(d);$('day').value=d;$('older').disabled=i>=days.length-1;$('newer').disabled=i<=0;
+  return true;
+};
+const go=async d=>{if(await open(d)){try{history.replaceState(null,'',d===days[0]?location.pathname:'?date='+d)}catch{}scrollTo(0,0)}};
+try{days=(await load('index')).sort().reverse()}catch{$('date').textContent="Today's stories didn't load. Please refresh the page.";return}
+const nice=d=>{const [y,m,n]=d.split('-').map(Number);return new Date(y,m-1,n).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'})};
+$('day').innerHTML=days.map((d,i)=>`<option value="${esc(d)}">${i?esc(nice(d)):'Newest issue'}</option>`).join('');
+$('log').hidden=days.length<2;
+$('day').onchange=e=>go(e.target.value);
+$('older').onclick=()=>go(days[days.indexOf($('day').value)+1]);
+$('newer').onclick=()=>go(days[days.indexOf($('day').value)-1]);
+const want=new URLSearchParams(location.search).get('date');
+await open(days.includes(want)?want:days[0]);
+if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+})();
+</script>
+</body>
+</html>

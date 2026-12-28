@@ -1,0 +1,434 @@
+{
+ "id": "2026-12-28",
+ "date": "Monday, December 28, 2026",
+ "word": {
+  "w": "Sarcophagus",
+  "say": "Say it: sar-KOFF-uh-gus",
+  "mean": "A big stone coffin, often carved with names and pictures. If you have more than one, they are called sarcophagi (sar-KOFF-uh-guy). You'll find three of them in the World story."
+ },
+ "chess": {
+  "h": "Space once played Earth at chess",
+  "p": [
+   "On June 9, 1970, two cosmonauts circling Earth in the Soyuz 9 spacecraft took on two people on the ground. It was the first game of chess ever played in space!",
+   "The space team had the white pieces, and both sides sent their moves by radio. Their chess set had no magnets, because magnets could have upset the ship's instruments. Little grooves held the pieces so they couldn't float away.",
+   "The game lasted about six hours. Who won? Nobody! Space and Earth finished in a draw, which means a tie."
+  ],
+  "img": {
+   "src": "img/2026-12-28-chess.jpg",
+   "cap": "Not the 1970 set! This board was photographed on the International Space Station in 2023, in the middle of a game.",
+   "alt": "A red and cream folding chess board with a game in progress inside the space station",
+   "pos": "50% 50%",
+   "by": "NASA Johnson Space Center, public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Iss069e031967.jpg"
+  }
+ },
+ "stories": [
+  {
+   "id": "science",
+   "sec": "Science",
+   "h": "Astronauts swap a broken pump in space",
+   "p": [
+    "Two astronauts floated outside the International Space Station on Sunday to fix its cooling system. The job took 6 hours and 9 minutes.",
+    "Anil Menon from NASA and Joshua Kutryk from Canada took out a broken pump and bolted in a spare. The pump pushes cooling liquid through pipes, which keeps the station's computers and machines from getting too hot.",
+    "They first tried on Christmas Eve, but a clamp got stuck. On Sunday they got it loose! The new pump isn't running yet. One more spacewalk, on Tuesday or later, should finish the job."
+   ],
+   "fact": "The space station zooms around Earth about 16 times a day. The astronauts on board can see about 16 sunrises every day!",
+   "q": "Why does the space station need the pump?",
+   "a": [
+    "To make air to breathe",
+    "To steer around space rocks",
+    "To keep its machines cool"
+   ],
+   "k": 2,
+   "why": "The pump moves cooling liquid around so the machines don't overheat.",
+   "img": {
+    "src": "img/science.jpg",
+    "cap": "The space station's robot arm, high above Texas. It gives spacewalkers a lift.",
+    "alt": "Canadarm2, the space station's long white robot arm, above clouds and blue ocean",
+    "pos": "50% 50%",
+    "by": "NASA",
+    "url": "https://images.nasa.gov/details/iss069e090130"
+   },
+   "nav": "Science",
+   "scan": [
+    [
+     "6h 9m",
+     "spent outside"
+    ],
+    [
+     "260 miles",
+     "above Earth"
+    ],
+    [
+     "16",
+     "trips around Earth a day"
+    ]
+   ]
+  },
+  {
+   "id": "bignews",
+   "nav": "Big News",
+   "sec": "Big News: Cuba",
+   "h": "The U.S. military strikes a shipyard in Cuba",
+   "p": [
+    "Early Monday, U.S. military jets hit a shipyard in Havana, the capital of Cuba. Cuba is an island country south of Florida.",
+    "The two countries disagree about why it happened. President Trump said the goal was to destroy a program that was making drones and missiles that could threaten the U.S. Cuba's president, Miguel Díaz-Canel, said Cuba has not made weapons to attack the U.S. and that the strike was not justified. Reporters are still checking the facts.",
+    "Cuba's president said one person was hurt. He also said he wants to keep the conflict from getting bigger. Cuba asked the United Nations, where countries meet to work on problems, to hold an urgent meeting.",
+    "News like this can bring up big questions or worries, and that's okay. A grown-up you trust is a great person to talk to about it."
+   ],
+   "scan": [
+    [
+     "Monday",
+     "when it happened"
+    ],
+    [
+     "Havana",
+     "capital of Cuba"
+    ],
+    [
+     "1",
+     "person hurt, Cuba says"
+    ]
+   ],
+   "fact": "The United Nations started in 1945, right after World War II, so countries could solve problems by talking. Today it has 193 member countries.",
+   "q": "What is the United Nations for?",
+   "a": [
+    "Running the Olympics",
+    "Helping countries work on problems together",
+    "Building rockets"
+   ],
+   "k": 1,
+   "why": "Countries meet there to talk, solve problems and help people.",
+   "img": {
+    "src": "img/havana.jpg",
+    "cap": "Havana, the capital of Cuba, seen from across the water. This is an older photo.",
+    "alt": "Old buildings, domes and palm trees along the waterfront in Havana",
+    "pos": "50% 60%",
+    "by": "Herbert wie, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Skyline_Malecon_Havanna.jpg"
+   }
+  },
+  {
+   "id": "world",
+   "sec": "World: Egypt",
+   "h": "A prince's hidden tomb is found after 3,200 years",
+   "p": [
+    "Archaeologists in Egypt have found three giant stone coffins at the bottom of a shaft. The shaft goes down 11 meters, which is about as deep as a three-story building is tall.",
+    "The coffins are linked to Prince Khaemwaset (say it: KAM-wah-set) and Queen Isetnofret. They were the son and wife of Ramses II, one of Egypt's most famous pharaohs.",
+    "The prince loved history. He fixed up old monuments that were already ancient when he was alive, so some people call him the world's first Egyptologist. That's a person who studies ancient Egypt."
+   ],
+   "fact": "The tomb is at a place called Saqqara. Egypt's oldest pyramid, the Step Pyramid, is there too. It was already more than 1,000 years old when the prince was born.",
+   "q": "What was Prince Khaemwaset known for?",
+   "a": [
+    "Fixing up old monuments",
+    "Building the first boat",
+    "Racing chariots"
+   ],
+   "k": 0,
+   "why": "He repaired monuments that were very old even in his time.",
+   "img": {
+    "src": "img/world.jpg",
+    "cap": "Looking down a different, much older burial shaft at Saqqara, inside the Step Pyramid.",
+    "alt": "A deep square stone shaft with a lit burial vault at the bottom",
+    "pos": "50% 100%",
+    "by": "Leon petrosyan, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pyramid_in_Saqqara_2.jpg"
+   },
+   "nav": "World",
+   "scan": [
+    [
+     "3,200",
+     "years old"
+    ],
+    [
+     "36 feet",
+     "deep"
+    ],
+    [
+     "3",
+     "stone coffins"
+    ]
+   ]
+  },
+  {
+   "id": "austin",
+   "sec": "Austin",
+   "h": "Freezing Monday, then a warm New Year",
+   "p": [
+    "Grab a coat! Monday morning could drop to freezing or below in much of the Austin area. By the afternoon, it should be back in the 60s.",
+    "The cold won't stay long. Later in the week, sunny days in the 70s are expected, just in time for New Year's.",
+    "On Thursday night, Austin is throwing a free New Year's Eve party at Auditorium Shores, next to Lady Bird Lake. It starts at 6 p.m. with live music, and there will be fireworks over downtown at midnight."
+   ],
+   "fact": "Water gets bigger when it freezes, by about 9 percent. That's why a full water bottle can crack in the freezer, and why people protect their pipes on icy nights.",
+   "q": "What happens to water when it freezes?",
+   "a": [
+    "It shrinks",
+    "It takes up more space",
+    "It gets heavier"
+   ],
+   "k": 1,
+   "why": "Ice takes up more room than the water it came from, but it weighs the same.",
+   "img": {
+    "src": "img/austin.jpg",
+    "cap": "Downtown Austin on a sunny day.",
+    "alt": "Austin's skyscrapers behind a railroad bridge and Lady Bird Lake",
+    "pos": "50% 40%",
+    "by": "Ryan Friesen, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_Austin,_Texas_from_the_Colorado_River,_October_2022.jpg"
+   },
+   "nav": "Austin",
+   "scan": [
+    [
+     "Freezing",
+     "Monday morning"
+    ],
+    [
+     "60s",
+     "Monday afternoon"
+    ],
+    [
+     "70s",
+     "by New Year's"
+    ]
+   ]
+  },
+  {
+   "id": "tech",
+   "sec": "Tech",
+   "h": "Robots with legs AND wheels are delivering packages in Austin",
+   "p": [
+    "Some packages in Austin are arriving in a surprising way this month. Amazon is testing delivery robots with four legs and a wheel at the end of each one.",
+    "The robot rides in the delivery van. When it's time for a drop-off, it climbs out, rolls along the sidewalk, and uses its legs to go up curbs and porch steps.",
+    "It's still a small test, so people stay close by to watch the robots. Amazon says they are meant to work next to human drivers. Some people wonder if robots like these could take over drivers' jobs one day."
+   ],
+   "fact": "The word \"robot\" is about 100 years old. It comes from a play written in the Czech language, and it's based on a word for hard work.",
+   "q": "Why does this robot need legs as well as wheels?",
+   "a": [
+    "To climb curbs and steps",
+    "To dance at parties",
+    "To swim across rivers"
+   ],
+   "k": 0,
+   "why": "Wheels are great on flat ground, but steps are much easier with legs.",
+   "img": {
+    "src": "img/tech.jpg",
+    "cap": "A delivery robot in Tokyo, Japan. This one only has wheels. The ones in Austin have legs too!",
+    "alt": "A shiny delivery robot with round glowing eyes on a sidewalk",
+    "pos": "50% 50%",
+    "by": "電車(新幹線)でゴー！, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Food_delivery_robot_in_TAKANAWA_GATEWAY_CITY_Gateway_Park.jpg"
+   },
+   "nav": "Tech",
+   "scan": [
+    [
+     "4",
+     "legs"
+    ],
+    [
+     "4",
+     "wheels"
+    ],
+    [
+     "Small",
+     "test, for now"
+    ]
+   ]
+  },
+  {
+   "id": "animals",
+   "sec": "Animals and nature",
+   "h": "Rare birds fly free on a tiny island",
+   "p": [
+    "Five very rare birds called sihek (say it: SEE-heck) now live in the wild on Palmyra Atoll, a small island in the Pacific Ocean. That makes 14 sihek there, the only wild ones on Earth.",
+    "Sihek come from the island of Guam. In the 1940s, brown tree snakes got there by accident and ate the birds. By 1988, there were no sihek left in the wild. Zoos kept the last ones safe and raised more.",
+    "The new birds practiced in big outdoor cages for two weeks before they were let go. Scientists have already seen them catching their own food. There are fewer than 150 sihek in the whole world, so every bird counts."
+   ],
+   "fact": "To make a nest, sihek fly at a soft, rotting tree and peck out a hole with their strong beaks.",
+   "q": "Why did sihek disappear from the wild?",
+   "a": [
+    "It got too cold on Guam",
+    "They flew away to Texas",
+    "Snakes that didn't belong there ate them"
+   ],
+   "k": 2,
+   "why": "Brown tree snakes came to Guam by accident, and the birds had no defense against them.",
+   "img": {
+    "src": "img/animals.jpg",
+    "cap": "A sihek, also called a Guam kingfisher.",
+    "alt": "An orange bird with blue wings and a long dark beak on a branch",
+    "pos": "80% 50%",
+    "by": "MostlyDross, CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Micronesian_Kingfisher_1644.jpg"
+   },
+   "nav": "Animals",
+   "scan": [
+    [
+     "5",
+     "birds set free"
+    ],
+    [
+     "14",
+     "now in the wild"
+    ],
+    [
+     "Under 150",
+     "on all of Earth"
+    ]
+   ]
+  },
+  {
+   "id": "sports",
+   "sec": "Sports: Tennis",
+   "h": "Tennis stars team up for their countries",
+   "p": [
+    "Tennis players usually play for themselves. But starting on New Year's Day, 18 countries will send teams to the United Cup in Australia.",
+    "Women and men play on the same team. When two countries meet, there's a women's match, a men's match, and then mixed doubles, where a woman and a man play side by side.",
+    "Coco Gauff and Ben Shelton will lead Team USA. The team to beat is Poland, which won last time. The final is on January 10."
+   ],
+   "fact": "Tennis balls used to be white or black. They were changed to bright yellow in the 1970s because yellow was easier to see on TV.",
+   "q": "What makes the United Cup different?",
+   "a": [
+    "They play on ice",
+    "Women and men are on the same team",
+    "Nobody keeps score"
+   ],
+   "k": 1,
+   "why": "Each country sends one team with both women and men.",
+   "img": {
+    "src": "img/unitedcup.jpg",
+    "cap": "Getting ready for a United Cup match in Brisbane, Australia, in 2023.",
+    "alt": "A big indoor tennis stadium with a bright blue court and United Cup signs",
+    "pos": "45% 50%",
+    "by": "Chris Olszewski, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023_United_Cup,_Queensland_Tennis_Centre,_Brisbane,_2023,_03.jpg"
+   },
+   "nav": "Tennis",
+   "scan": [
+    [
+     "18",
+     "countries"
+    ],
+    [
+     "10",
+     "days"
+    ],
+    [
+     "Jan 1",
+     "first match"
+    ]
+   ]
+  },
+  {
+   "id": "moto",
+   "sec": "Sports: Motocross",
+   "h": "Supercross is less than two weeks away",
+   "p": [
+    "Get ready for dirt, jumps, and loud engines! The 2027 Supercross season starts on Saturday, January 9, in Anaheim, California. There are 17 races, and the last one is in May.",
+    "Ken Roczen is the champion everyone wants to beat. One rider to watch is Haiden Deegan, who is moving up to race the bigger 450 bikes full time.",
+    "Two races are in Texas. One is in San Antonio on January 30, and the other is in Arlington on February 27. The winner of each race gets 25 points, and the rider with the most points at the end is the champion."
+   ],
+   "fact": "Supercross tracks have rows of bumps called whoops. Fast riders don't go up and down each one. They skim across the tops!",
+   "q": "A rider wins two races. How many points is that?",
+   "a": [
+    "25",
+    "50",
+    "100"
+   ],
+   "k": 1,
+   "why": "Each win is worth 25 points, and 25 + 25 = 50.",
+   "img": {
+    "src": "img/supercross.jpg",
+    "cap": "Riders race around a stadium at a World Supercross event in Wales in 2022.",
+    "alt": "A pack of supercross riders on colorful bikes jumping and turning on an indoor dirt track",
+    "pos": "50% 60%",
+    "by": "Seth Whales, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2022_FIM_Supercross_World_Championship_-_British_GP_(3).jpg"
+   },
+   "nav": "Supercross",
+   "scan": [
+    [
+     "17",
+     "races"
+    ],
+    [
+     "25",
+     "points for a win"
+    ],
+    [
+     "Jan 9",
+     "first race"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "AP, via KSL: strikes on Cuba",
+   "https://www.ksl.com/article/51654964/us-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months"
+  ],
+  [
+   "Military.com: Havana shipyard strike",
+   "https://www.military.com/trump-orders-f-35-strike-on-havana-shipyard-warns-cuba-against-retaliation"
+  ],
+  [
+   "APA: Cuba asks for urgent UN meeting",
+   "https://en.apa.az/america/cuba-calls-for-emergency-un-security-council-meeting-545031"
+  ],
+  [
+   "Space.com: ISS spacewalk",
+   "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
+  ],
+  [
+   "NASA Watch: spare pump installed",
+   "https://nasawatch.com/2026/12/27/spare-iss-cooling-pump-installed-spacewalk/"
+  ],
+  [
+   "Arab News: Saqqara discovery",
+   "https://www.arabnews.com/middle-east/egyptian-archaeologists-find-sarcophagi-linked-to-prince-who-restored-ancient-monuments-3017295"
+  ],
+  [
+   "The Archaeologist: Khaemwaset sarcophagi",
+   "https://www.thearchaeologist.org/blog/khaemwaset-sarcophagi-saqqara-ramesses-ii-son"
+  ],
+  [
+   "FOX 7 Austin: weather",
+   "https://www.fox7austin.com/weather/austin-weather-bracing-freezing-monday-morning-ahead-sunny-70-degree-new-years-streak"
+  ],
+  [
+   "The Austinot: New Year's events",
+   "https://austinot.com/austin-picks-december-28-to-december-31-2026"
+  ],
+  [
+   "CNBC: Amazon robot test",
+   "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+  ],
+  [
+   "Saint Louis Zoo: sihek release",
+   "https://stlzoo.org/news/saint-louis-zoo-birds-released-into-the-wild-on-palmyra-atoll"
+  ],
+  [
+   "Marianas Press: sihek population",
+   "https://marianaspress.com/news/article/five-more-guam-sihek-living-in-the-wild-at-palmyra-atoll"
+  ],
+  [
+   "United Cup",
+   "https://www.unitedcup.com/en"
+  ],
+  [
+   "Motorsport Headlines: Supercross 2027",
+   "https://motorsportheadlines.com/guides/supercross-preview/"
+  ],
+  [
+   "ChessBase: the first Space vs. Earth chess game",
+   "https://en.chessbase.com/post/anniversary-chess-match-space-earth"
+  ],
+  [
+   "Guinness World Records: first board game in space",
+   "https://www.guinnessworldrecords.es/world-records/776333-first-board-game-in-space"
+  ],
+  [
+   "Wikipedia: Soyuz 9",
+   "https://en.wikipedia.org/wiki/Soyuz_9"
+  ]
+ ]
+}
