@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Corbin's Corner</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="claude:search" content="Corbin's Corner, a daily newspaper for kids styled like the computer of a spaceship. A sliding carousel shows the top stories of the day: real news from the world, Austin, tech, science, animals and sports in plain words, with a photo, quick scan numbers, a discovery fact and a quiz, plus a daily chess fact and a scout spotlight. Past issues can be opened by date. Right answers raise the reader's rank from Cadet 1 to Captain 3 over many days.">
+<meta name="claude:search" content="Corbin's Corner, a daily newspaper for kids styled like the computer of a spaceship. A sliding carousel shows the top stories of the day: real news from the world, Austin, tech, science, animals and sports in plain words, with a photo, quick scan numbers, a discovery fact and a quiz, plus a daily chess fact and a scout spotlight. Past issues can be opened by date. Right answers raise the reader's rank from Cadet 1 to Admiral 4 over many days.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=B612+Mono&family=Saira+Condensed:wght@600&display=swap">
 <style>
@@ -31,13 +31,13 @@ h1{font-size:clamp(40px,7vw,60px)}.top p{margin:0;color:var(--dim)}
 .rank .meter{order:1}.rank button{font:inherit;color:inherit;background:none;border:0;padding:8px 0;margin:-8px 0;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.rank button:hover{color:var(--ink)}
 .meter{grid-column:1/-1;position:relative;height:12px;margin:0 1px}
 .meter::before,.meter .fill{content:"";position:absolute;left:0;top:5px;height:2px;width:100%;background:#4b6272}.meter .fill{width:0;background:var(--ochre);transition:width .6s}
-.meter i{position:absolute;top:3px;width:2px;height:6px;margin-left:-1px;background:#4b6272}.meter i.big{top:0;height:12px}.meter i.got{background:var(--ochre)}
+.meter i{position:absolute;top:4px;width:1px;height:4px;background:#4b6272}.meter i.big{top:0;width:2px;height:12px;margin-left:-1px}.meter i.got{background:var(--ochre)}
 .meter u{position:absolute;top:1px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--ochre);box-shadow:0 0 0 2px var(--hull);transition:left .6s}
 .ladder{background:var(--deck);border-top:1px solid var(--line)}.ladder .in{padding-block:20px 22px}.ladder p{margin:0 0 16px;max-width:75ch}
 .ladder .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 28px}.ladder h3{margin-bottom:6px}.ladder ol{list-style:none;margin:0;padding:0;font-size:16px}
 .ladder small{font-size:inherit}.ladder li{white-space:nowrap;display:flex;justify-content:space-between;gap:10px;padding:5px 10px;border-top:1px solid var(--line);color:var(--dim)}.ladder li.got{color:var(--ink)}.ladder li.me{background:var(--ochre);color:var(--dark);font-weight:700}
 @media(max-width:600px){.rank{flex-basis:128px;grid-template-columns:1fr}.top{gap:16px;align-items:start}}
-@media(max-width:600px){.ladder .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder small{display:none}.rank button{order:2;padding:4px 0;margin:-4px 0}}
+@media(max-width:600px){.ladder .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder small{display:none}.meter i:not(.big){display:none}.rank button{order:2;padding:4px 0;margin:-4px 0}}
 .log:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-bottom:14px}.log label{font-weight:700;margin-right:6px}
 .log button,.log select{font:inherit;font-size:16px;min-height:44px;background:var(--deck);color:var(--ink);border:1px solid var(--line);padding:6px 14px;cursor:pointer}
 .log button:disabled{opacity:.4;cursor:default}
@@ -131,9 +131,8 @@ footer{padding-block:32px 44px;font-size:15px}footer ul{padding-left:20px;margin
 .ship .fl{transform-box:fill-box;transform-origin:50% 0;animation:flick .09s infinite alternate}.ship .f2{animation-duration:.13s}
 .medal{position:relative;z-index:1;width:min(100%,460px);background:var(--hull);border:1px solid var(--line);text-align:center;padding:0 28px 30px;opacity:0}
 .medal .stripe{margin:0 -28px 26px}.medal p{margin:0 auto;color:var(--dim)}.medal h2{color:var(--ochre);font-size:clamp(54px,11vw,84px);margin:4px 0 12px}
-.medal .step{display:flex;justify-content:center;gap:5px;margin:0 0 24px}.medal .step i{width:14px;height:14px;border-radius:50%;border:2px solid var(--line)}.medal .step i.on{background:var(--ochre);border-color:var(--ochre)}.medal .step i.gap{margin-left:9px}
+.medal .step{display:flex;justify-content:center;gap:9px;margin:0 0 24px}.medal .step i{width:14px;height:14px;border-radius:50%;border:2px solid var(--line)}.medal .step i.on{background:var(--ochre);border-color:var(--ochre)}
 .medal button{font:inherit;font-weight:700;background:var(--ochre);color:var(--dark);border:0;min-height:48px;padding:10px 28px;cursor:pointer}.medal button:hover{background:var(--bone)}
-@media(max-width:480px){.medal .step{gap:3px}.medal .step i{width:12px;height:12px}.medal .step i.gap{margin-left:6px}}
 @keyframes fade{from{opacity:0}}@keyframes flick{from{transform:scale(.9,.82)}to{transform:scale(1.06,1.16)}}
 </style>
 <div class="party" id="party" role="dialog" aria-modal="true" aria-labelledby="newrank" hidden><canvas id="cf" aria-hidden="true"></canvas>
@@ -200,19 +199,19 @@ const slide=i=>{const t=$('track'),n=t.children.length;t.scrollTo({left:(i+n)%n*
 let playing=!calm,hold=false;
 const icon=()=>{$('play').innerHTML=`<svg viewBox="0 0 24 24"><path d="${playing?'M8 5v14M16 5v14':'M8 5l11 7-11 7z'}"/></svg>`;$('play').setAttribute('aria-label',playing?'Pause the slideshow':'Play the slideshow')};
 const stop=()=>{playing=false;icon()};
-// 15 ranks. The number is how many first-try right answers, over all issues, each one takes.
-const R=[['Cadet',[0,4,8,14]],['Navigator',[22,30,40,50]],['Pilot',[62,76,90,106]],['Captain',[124,146,170]]].flatMap(([t,c],g)=>c.map((need,i)=>({t,name:t+' '+(i+1),need,big:!i})));
+// 32 ranks. The number is how many first-try right answers, over all issues, each one takes.
+const R=[['Cadet',[0,4,8,14]],['Navigator',[22,30,40,50]],['Pilot',[62,76,90,106]],['Commander',[124,142,160,180]],['Captain',[200,222,244,268]],['Commodore',[292,318,344,372]],['General',[400,430,460,490]],['Admiral',[520,550,580,620]]].flatMap(([t,c],g)=>c.map((need,i)=>({t,name:t+' '+(i+1),need,big:!i})));
 const RK='corner-first-tries';let first={};try{first=JSON.parse(localStorage.getItem(RK))||{}}catch{}
 const total=()=>Object.values(first).reduce((a,d)=>a+Object.values(d).filter(Boolean).length,0);
 const level=t=>R.findLastIndex(x=>t>=x.need);
 const record=(id,ok)=>{const d=first[E.id]??={};if(id in d)return false;d[id]=ok?1:0;try{localStorage.setItem(RK,JSON.stringify(first))}catch{}return ok};
-let up=false;
+let up=false;const an=x=>(/^A/.test(x.t)?'an ':'a ');
 // Rank-up party: a rocket flies up the screen, confetti bursts, and the new rank pops in.
 let endParty=()=>{};
 const party=L=>{
   endParty();const x=R[L],box=$('party'),cv=$('cf'),g=cv.getContext('2d'),back=document.activeElement;
-  $('newrank').textContent=x.name;$('cheer').textContent=L===R.length-1?'You reached the very top!':x.big?`A whole new level! You're a`:`You ranked up! You're a`;
-  $('steps').innerHTML=R.map((q,i)=>`<i class="${i<=L?'on ':''}${q.big&&i?'gap':''}"></i>`).join('');
+  $('newrank').textContent=x.name;$('cheer').textContent=L===R.length-1?'You reached the very top!':(x.big?'A whole new level!':'You ranked up!')+` You're ${an(x)}`;
+  $('steps').innerHTML=R.map((q,i)=>q.t===x.t?`<i class="${i<=L?'on':''}"></i>`:'').join('');
   box.hidden=false;box.classList.remove('out');document.documentElement.style.overflow='hidden';
   const W=innerWidth,H=innerHeight,d=Math.min(devicePixelRatio||1,2);cv.width=W*d;cv.height=H*d;g.scale(d,d);
   const ship=$('ship'),sh=ship.offsetHeight,fly=1700,anims=[];let live=true,raf=0;
@@ -257,7 +256,7 @@ const show=()=>{
   $('rb').firstChild.style.width=$('rb').lastChild.style.left=pos+'%';$('rb').querySelectorAll('i').forEach((e,i)=>e.classList.toggle('got',i<=L));
   $('rungs').innerHTML=[...new Set(R.map(x=>x.t))].map(g=>`<div><h3>${g}</h3><ol>${R.map((x,i)=>x.t===g?`<li class="${i===L?'me':i<L?'got':''}"><span>${x.name}</span><span>${x.need?x.need+'<small> right</small>':'Start'}</span></li>`:'').join('')}</ol></div>`).join('');
   if(tell&&up){const b=document.createElement('b');b.textContent=` Promoted to ${me.name}!`;tell.append(b)}
-  $('msg').textContent=done<N?`You're a ${me.name}. ${N-done} ${N-done===1?'quiz':'quizzes'} to go!`:(n===N?'A perfect score! ':'Every quiz done! ')+`You're a ${me.name}. Come back tomorrow to keep climbing.`;
+  $('msg').textContent=done<N?`You're ${an(me)}${me.name}. ${N-done} ${N-done===1?'quiz':'quizzes'} to go!`:(n===N?'A perfect score! ':'Every quiz done! ')+`You're ${an(me)}${me.name}. Come back tomorrow to keep climbing.`;
   $('again').hidden=!done;
 };
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(got))}catch{}show()};
