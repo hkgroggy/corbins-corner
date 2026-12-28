@@ -10,7 +10,7 @@
 <style>
 /* Retro space-program instruments: ink hull, bone plates, sky / ochre / flare stripes. One night palette. */
 :root{color-scheme:dark;--hull:#0d161e;--deck:#15222c;--line:#4b6272;--ink:#f1ece0;--dim:#b4c0c7;--bone:#ebe5d6;--dark:#13202a;--sky:#7cc0e4;--ochre:#eab54a;--flare:#f0683a}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;background:var(--hull)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;background:var(--hull)}
 body{margin:0;background:var(--hull);color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
 h2{font-size:clamp(34px,5vw,52px)}h3{font-size:24px}
@@ -26,8 +26,17 @@ p{margin:0 0 .8em;max-width:62ch}a{color:var(--sky)}
 <style>
 .top{display:flex;flex-wrap:wrap;gap:6px 32px;align-items:end;justify-content:space-between;padding-block:18px 14px}
 h1{font-size:clamp(40px,7vw,60px)}.top p{margin:0;color:var(--dim)}
-.rank{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;font-size:18px}.rank b{color:var(--ochre)}
-.rank button{font:inherit;font-size:16px;color:var(--ink);background:var(--deck);border:1px solid var(--line);min-height:44px;padding:6px 16px;cursor:pointer}.rank button:hover{background:var(--bone);color:var(--dark)}
+.rank{flex:0 1 580px;min-width:min(100%,340px)}
+.rank .r1{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:16px;color:var(--dim)}
+.rank button{font:inherit;font-size:15px;color:var(--dim);background:none;border:0;padding:8px 0;margin:-8px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.rank button:hover{color:var(--ink)}
+.meter{position:relative;height:56px;margin:14px 9px 0}
+.meter::before,.meter .fill{content:"";position:absolute;left:0;top:6px;height:6px;width:100%;background:#33464f}.meter .fill{width:0;background:var(--ochre);transition:width .6s}
+.meter i{position:absolute;top:3px;width:2px;height:12px;margin-left:-1px;background:var(--hull)}
+.meter span{position:absolute;top:0;width:0;color:var(--dim);font:600 20px/1 "Saira Condensed","Arial Narrow",sans-serif}
+.meter span::before{content:"";box-sizing:border-box;position:absolute;left:-10px;top:-1px;width:20px;height:20px;border-radius:50%;background:var(--hull);border:3px solid #6d8596}
+.meter span em{position:absolute;top:28px;left:0;transform:translateX(-50%);font-style:normal;white-space:nowrap}
+.meter span:first-of-type em{left:-9px;transform:none}.meter span:last-of-type em{left:auto;right:-9px;transform:none}
+.meter .got::before{background:var(--ochre);border-color:var(--ochre)}.meter .me{color:var(--ochre)}.meter .me::before{box-shadow:0 0 0 4px var(--hull),0 0 0 6px var(--ochre)}
 .ladder{background:var(--deck);border-top:1px solid var(--line)}.ladder .in{padding-block:20px 22px}.ladder ol{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .ladder li{border:1px solid var(--line);padding:12px 16px}.ladder li b{display:block;font:600 26px/1.1 "Saira Condensed","Arial Narrow",sans-serif}.ladder li.me{background:var(--ochre);border-color:var(--ochre);color:var(--dark)}.ladder p{margin:0;max-width:75ch}
 @media(max-width:600px){.ladder ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -36,7 +45,7 @@ h1{font-size:clamp(40px,7vw,60px)}.top p{margin:0;color:var(--dim)}
 .log button:disabled{opacity:.4;cursor:default}
 </style>
 <header><div class="in top"><div><h1>Corbin's Corner</h1><p id="date"></p></div>
-<div class="rank"><span aria-live="polite">Your rank: <b id="rk">Cadet</b></span><button id="how" aria-expanded="false" aria-controls="ladder">How to rank up</button></div></div>
+<div class="rank"><div class="r1"><span aria-live="polite">Your rank<b id="rk" class="sr"></b></span><button id="how" aria-expanded="false" aria-controls="ladder">How to rank up</button></div><div class="meter" id="rb" aria-hidden="true"></div></div></div>
 <div class="ladder" id="ladder" hidden><div class="in"><ol id="rungs"></ol><p>Answer the quiz question at the end of each story. The more you get right, the higher you rank. New quizzes every morning!</p></div></div>
 <div class="in log" id="log" hidden><label for="day">Past issues</label><button id="older">Older</button><select id="day"></select><button id="newer">Newer</button></div><div class="stripe"></div></header>
 
@@ -171,7 +180,9 @@ const show=()=>{
     box.querySelectorAll('button').forEach((b,j)=>{b.disabled=on;b.className=on?(j===s.k?'yes':j===g?'no':''):''});
     box.querySelector('output').textContent=on?(g===s.k?'You got it! ':'Good try! ')+s.why:'';if(last===s.id)tell=box.querySelector('output');
   });
-  $('n').textContent=`${n} / ${N}`;$('rk').textContent=rank(n);const won=tell&&got[last]===S.find(s=>s.id===last).k&&R().some(x=>x[1]===n);
+  $('n').textContent=`${n} / ${N}`;$('rk').textContent=': '+rank(n);const won=tell&&got[last]===S.find(s=>s.id===last).k&&R().some(x=>x[1]===n);
+  if(!$('rb').children.length)$('rb').innerHTML='<div class="fill"></div>'+S.slice(1).map((_,i)=>`<i style="left:${(i+1)/N*100}%"></i>`).join('')+R().map(([t,c])=>`<span style="left:${c/N*100}%"><em>${t}</em></span>`).join('');
+  $('rb').firstChild.style.width=n/N*100+'%';$('rb').querySelectorAll('span').forEach((e,i)=>{const [t,c]=R()[i];e.className=(n>=c?'got ':'')+(t===rank(n)?'me':'')});
   $('rungs').innerHTML=R().map(([t,c])=>`<li class="${t===rank(n)?'me':''}"><b>${t}</b>${c===0?'Where everyone starts':c===N?`All ${N} right`:`${c} right answers`}${t===rank(n)?' (you!)':''}</li>`).join('');
   if(won){const b=document.createElement('b');b.textContent=` Promoted to ${rank(n)}!`;tell.append(b)}
 
