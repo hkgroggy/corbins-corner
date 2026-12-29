@@ -1,0 +1,493 @@
+{
+ "id": "2026-12-29",
+ "date": "Tuesday, December 29, 2026",
+ "word": {
+  "w": "Diplomat",
+  "say": "Say it: DIP-luh-mat",
+  "mean": "A person whose job is to speak for their country in another country and help the two get along. You'll find diplomats in today's Big News."
+ },
+ "chess": {
+  "h": "Player number 45 just became a world champion",
+  "p": [
+   "On Monday, V. Pranav from India won the World Rapid Championship in Istanbul, Türkiye. Before it began, 44 players were ranked above him. He finished ahead of them all, even superstar Magnus Carlsen!",
+   "In rapid chess, you have to think fast. Each player gets just 15 minutes for the whole game, plus 10 extra seconds for every move.",
+   "Pranav, who is 20, played 13 games and didn't lose a single one. And the first cup he ever won as a kid? It was for coming in fourth."
+  ],
+  "img": {
+   "src": "img/2026-12-29-chess.jpg",
+   "cap": "A chess clock. It counts down each player's time. When you make your move, you press your side and the other player's time starts to run.",
+   "alt": "A dark red digital chess clock showing 2:00 on both sides",
+   "pos": "50% 45%",
+   "by": "Ajepbah, CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg"
+  }
+ },
+ "scout": {
+  "h": "A Scout builds a way around the mud",
+  "p": [
+   "One trail at a park in Washington state had a soggy problem. Part of it was often flooded and muddy, especially in the rainy season.",
+   "So a Scout named Charlie made fixing it his Eagle Scout project. That's a big job a Scout plans and leads to help the community. He worked with the city to choose a path on higher ground and to make sure no sensitive plants would be hurt.",
+   "About 30 people came to help. They dug out mud, set down big rocks so water could drain, and spread gravel on top. Now there's an 85-foot path that goes right around the swampy part!"
+  ],
+  "img": {
+   "src": "img/2026-12-29-scout.jpg",
+   "cap": "A different trail in Washington state, at Mount Rainier National Park.",
+   "alt": "A dirt trail curving through tall evergreen trees beside a rocky stream",
+   "pos": "80% 60%",
+   "by": "National Park Service, public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Loose_Gravel_Carbon_River_Trail_Section_(6b768f4b-226e-472b-9929-5149b285e1cb).jpg"
+  }
+ },
+ "lead": [
+  "bignews",
+  "science",
+  "world",
+  "animals",
+  "austin"
+ ],
+ "stories": [
+  {
+   "id": "bignews",
+   "sec": "Big News: Cuba",
+   "h": "Countries meet today about the U.S. and Cuba",
+   "p": [
+    "The United Nations Security Council is holding an emergency meeting this morning in New York. Countries will talk about Monday's U.S. military strike on a shipyard in Havana, Cuba. Cuba says one person was hurt.",
+    "After the strike, Cuba cut its official ties with the U.S. and told American diplomats to go home. Diplomats are people who speak for their country in another country.",
+    "The two sides still disagree. President Trump says the shipyard was part of a weapons program that threatened the U.S., and that there could be more strikes. Cuba's president, Miguel Díaz-Canel, says that isn't true and the strike was not justified. He also says he doesn't want the conflict to grow, and that Cuba would talk with the U.S. if both are treated as equals.",
+    "It's okay to have questions or worries about news like this. A grown-up you trust is a great person to talk to."
+   ],
+   "scan": [
+    [
+     "Today",
+     "the UN meets"
+    ],
+    [
+     "New York",
+     "where they meet"
+    ],
+    [
+     "2015",
+     "when ties last restarted"
+    ]
+   ],
+   "fact": "The U.S. and Cuba have cut ties before. They stopped in 1961 and started again in 2015. That was a 54-year break!",
+   "q": "What does a diplomat do?",
+   "a": [
+    "Speaks for their country in another country",
+    "Flies airplanes",
+    "Builds ships"
+   ],
+   "k": 0,
+   "why": "Diplomats help countries talk to each other and solve problems.",
+   "img": {
+    "src": "img/2026-12-29-bignews.jpg",
+    "cap": "The room in New York where the UN Security Council meets, seen in 2024.",
+    "alt": "A big round table with blue chairs in front of a huge colorful painting",
+    "pos": "50% 45%",
+    "by": "Jdforrester, CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg"
+   }
+  },
+  {
+   "id": "science",
+   "sec": "Science: Space",
+   "h": "A giant rocket takes a very slow ride",
+   "p": [
+    "Most of NASA's next big Artemis rocket rolled out to its launch pad in Florida on Monday. The trip was only about 4 miles, but it took 10 hours!",
+    "A huge machine called a crawler carried the rocket. Its top speed on the trip was 0.82 miles per hour, which is slower than you walk. The part it carried is 212 feet tall. The top of the rocket isn't on yet.",
+    "Next comes a big test, planned for January 6. Teams will fill the rocket with about 733,000 gallons of super-cold fuel to check for leaks. The mission, Artemis III, is planned for 2027. Four astronauts will circle Earth and practice linking up with Moon landers."
+   ],
+   "scan": [
+    [
+     "212 feet",
+     "tall"
+    ],
+    [
+     "10 hours",
+     "to go about 4 miles"
+    ],
+    [
+     "Jan 6",
+     "fuel test planned"
+    ]
+   ],
+   "fact": "The crawler is a real old-timer. It was built in the days of Apollo, the program that first landed people on the Moon, and it has been upgraded since.",
+   "q": "Why will NASA fill the rocket with fuel on January 6?",
+   "a": [
+    "To launch it to Mars",
+    "To make it heavier",
+    "To check for leaks"
+   ],
+   "k": 2,
+   "why": "Earlier Artemis rockets had fuel leaks, so NASA wants to test the new parts first.",
+   "img": {
+    "src": "img/2026-12-29-science.jpg",
+    "cap": "The rocket for the last mission, Artemis II, reaching the same launch pad in January 2026.",
+    "alt": "A tall orange and white rocket next to a gray tower under a blue sky",
+    "pos": "52% 60%",
+    "by": "NASA/Brandon Hancock, public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:NASA's_Artemis_II_SLS_Rocket_and_Orion_Spacecraft_Rollout_to_Launch_Pad_39B_(KSC-01172026-Artemis_II_Rollout-26).jpg"
+   }
+  },
+  {
+   "id": "world",
+   "sec": "World: Greece",
+   "h": "Thousands of wishes float over Athens",
+   "p": [
+    "On Monday night, the sky over Athens, the capital of Greece, filled with glowing paper lanterns. It was the city's yearly Night of Wishes.",
+    "More than 10,000 people came to a big square in front of City Hall. The city gave out lanterns for free. When the mayor gave the signal, everyone let go together!",
+    "Each lantern carried a hope for the new year. People wished for things like health, love and happiness. The lanterns were biodegradable, which means they are made to break down naturally over time."
+   ],
+   "scan": [
+    [
+     "10,000+",
+     "people"
+    ],
+    [
+     "Monday",
+     "the big night"
+    ],
+    [
+     "Free",
+     "for everyone"
+    ]
+   ],
+   "fact": "Taiwan has a famous lantern festival too, in a place called Pingxi. Visitors write their wishes right on the lanterns before they let them go.",
+   "q": "What does \"biodegradable\" mean?",
+   "a": [
+    "It glows in the dark",
+    "It breaks down naturally over time",
+    "It floats on water"
+   ],
+   "k": 1,
+   "why": "Biodegradable things slowly break down in nature.",
+   "img": {
+    "src": "img/2026-12-29-world.jpg",
+    "cap": "Sky lanterns at a different event, in Rijeka, Croatia, in 2016. A small flame warms the air inside so they float.",
+    "alt": "Glowing orange paper lanterns rising into a black night sky",
+    "pos": "50% 50%",
+    "by": "Maasaak, CC BY-SA 4.0 (cropped)",
+    "url": "https://commons.wikimedia.org/wiki/File:Rijeka_sky_lanterns_night.jpg"
+   }
+  },
+  {
+   "id": "austin",
+   "sec": "Local: Austin",
+   "h": "Your Christmas tree can have a second life",
+   "p": [
+    "What happens to a Christmas tree after the holidays? In Austin, it can help a garden grow!",
+    "This Sunday, January 3, people can bring real trees to Zilker Park from 10 a.m. to 4 p.m. It's free. Just take off all the ornaments, lights, tinsel and stands first.",
+    "The trees will be turned into mulch, which is chopped-up wood that people spread around their plants. Starting January 6, anyone can come and take some home for free until it runs out. The city has been recycling holiday trees for 40 years. Last time, about 1,500 trees were saved from the landfill."
+   ],
+   "scan": [
+    [
+     "Jan 3",
+     "bring your tree"
+    ],
+    [
+     "Jan 6",
+     "free mulch"
+    ],
+    [
+     "40",
+     "years of tree recycling"
+    ]
+   ],
+   "fact": "The famous Zilker Holiday Tree isn't a real tree at all. It's 39 long strings of lights hanging from a tower, and it stands 155 feet tall!",
+   "q": "What do the old Christmas trees turn into?",
+   "a": [
+    "Mulch for gardens",
+    "Pencils",
+    "Tree houses"
+   ],
+   "k": 0,
+   "why": "The trees are chopped up into mulch that people can use around plants.",
+   "img": {
+    "src": "img/2026-12-29-austin.jpg",
+    "cap": "Zilker Park on a sunny day in 2016.",
+    "alt": "Stone steps, grass and trees under a blue sky at Zilker Park",
+    "pos": "50% 40%",
+    "by": "Fredlyfish4, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Zilker_Park_March_2016_1.JPG"
+   }
+  },
+  {
+   "id": "tech",
+   "sec": "Tech",
+   "h": "He promised his best friend a robot arm, and he built it",
+   "p": [
+    "When they were kids in Mexico, Jorge Velazco and Alberto Orozco were best friends who loved movies like Star Wars. Alberto was born with a difference in one of his limbs. Jorge promised that one day he would build him a robotic one.",
+    "He kept his promise! Jorge designed a robotic arm called E-Redi at a university in the city of Guadalajara, and Alberto is the first person to use it.",
+    "Some robotic arms are so tricky to control that people stop wearing them. This one is made to be simpler: it uses just one sensor that picks up signals from a muscle. It's still being tested. Next, the team wants it to follow spoken commands."
+   ],
+   "scan": [
+    [
+     "1",
+     "muscle sensor"
+    ],
+    [
+     "2",
+     "best friends"
+    ],
+    [
+     "Next",
+     "voice commands"
+    ]
+   ],
+   "fact": "Engineers at MIT, a university near Boston, made a tiny swimming robot that is powered by muscle cells. Its soft skeleton is about as big as a stick of gum.",
+   "q": "How does Alberto control his robotic arm?",
+   "a": [
+    "With a video game controller",
+    "With his feet",
+    "With a muscle"
+   ],
+   "k": 2,
+   "why": "A sensor picks up signals from one muscle and tells the arm what to do.",
+   "img": {
+    "src": "img/2026-12-29-tech.jpg",
+    "cap": "A different robotic arm that also works with muscle signals, seen in 2008.",
+    "alt": "A person wearing an artificial arm with a black forearm and a light-colored hand",
+    "pos": "30% 50%",
+    "by": "Greg Mitchell, U.S. Navy, public domain (cropped)",
+    "url": "https://commons.wikimedia.org/wiki/File:Myoelectric_prosthetic_arm.jpg"
+   }
+  },
+  {
+   "id": "animals",
+   "sec": "Animals and nature",
+   "h": "A tiny hippo arrives just before Christmas",
+   "p": [
+    "A baby pygmy hippo was born on December 21 at the Metro Richmond Zoo in Virginia. He weighed only about 13 pounds!",
+    "He won't stay small forever. When he's grown up, he could weigh about 600 pounds. He doesn't have a name yet. For now, he's resting and cuddling with his mom, Iris, away from visitors.",
+    "Pygmy hippos live in forests and swamps in West Africa. The zoo says there are fewer than 2,500 grown-up ones left in the wild, so every baby is great news."
+   ],
+   "scan": [
+    [
+     "13 pounds",
+     "at birth"
+    ],
+    [
+     "600 pounds",
+     "when grown up"
+    ],
+    [
+     "Under 2,500",
+     "adults in the wild"
+    ]
+   ],
+   "fact": "A pygmy hippo's skin makes a pinkish goo. Scientists think it may work like sunscreen and help keep germs away.",
+   "q": "Where do wild pygmy hippos live?",
+   "a": [
+    "Icy mountains",
+    "Forests and swamps in West Africa",
+    "Deserts in Australia"
+   ],
+   "k": 1,
+   "why": "They like shady forests with rivers and swamps where they can stay wet.",
+   "img": {
+    "src": "img/2026-12-29-animals.jpg",
+    "cap": "A different baby pygmy hippo, named Hugo, taking a swim in 2025.",
+    "alt": "A baby pygmy hippo walking underwater, seen from the side",
+    "pos": "45% 35%",
+    "by": "Imper2um, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hugo_picture.jpg"
+   }
+  },
+  {
+   "id": "sports",
+   "sec": "Sports: Tennis",
+   "h": "Emma Raducanu is ready to play again",
+   "p": [
+    "British tennis star Emma Raducanu (say it: rad-uh-KAH-noo) hasn't played a match since June. She had a stress fracture, which is a tiny crack in a bone, and it needed time to heal.",
+    "She had to miss Wimbledon and the U.S. Open. Now she's in Australia and practicing again. She's set to play for Great Britain this weekend at the United Cup in Sydney.",
+    "After that comes the Australian Open, one of the four biggest tournaments in tennis. It starts on January 17."
+   ],
+   "scan": [
+    [
+     "June",
+     "her last match"
+    ],
+    [
+     "This weekend",
+     "her comeback"
+    ],
+    [
+     "Jan 17",
+     "Australian Open starts"
+    ]
+   ],
+   "fact": "In 2021, when she was 18, Emma had to win extra matches just to get into the U.S. Open. Then she won the whole thing without losing a single set!",
+   "q": "Why did Emma stop playing for a while?",
+   "a": [
+    "She lost her racket",
+    "She moved to the Moon",
+    "A bone needed time to heal"
+   ],
+   "k": 2,
+   "why": "A stress fracture is a tiny crack in a bone, and rest helps it heal.",
+   "img": {
+    "src": "img/2026-12-29-sports.jpg",
+    "cap": "The stadium in Sydney where Great Britain is due to play, seen during a tournament in 2019.",
+    "alt": "A bright blue tennis court inside a big round stadium with fans",
+    "pos": "40% 60%",
+    "by": "Rob Keating, CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sydney_International_Tennis_WTA_Premier_(46190445154).jpg"
+   }
+  },
+  {
+   "id": "moto",
+   "sec": "Sports: Supercross",
+   "h": "Two racing brothers will stay teammates until 2030",
+   "p": [
+    "Jett and Hunter Lawrence are brothers from Australia, and two of the fastest dirt bike racers in the world. Last week, their team, Honda, announced that both will keep riding for it through 2030.",
+    "Jett has already won six championships on the big 450 bikes. Hunter, his older brother, won his first one this year in motocross, which is raced outdoors.",
+    "Being teammates doesn't mean taking it easy. They still race against each other! The new Supercross season starts in 11 days, on January 9 in Anaheim, California."
+   ],
+   "scan": [
+    [
+     "2",
+     "brothers"
+    ],
+    [
+     "2030",
+     "when their new deals end"
+    ],
+    [
+     "11 days",
+     "until the first race"
+    ]
+   ],
+   "fact": "The Supercross champion gets to race with the number 1 on his bike. This season, number 1 belongs to Ken Roczen.",
+   "q": "Which country are the Lawrence brothers from?",
+   "a": [
+    "Canada",
+    "Australia",
+    "Japan"
+   ],
+   "k": 1,
+   "why": "Jett and Hunter Lawrence are both from Australia.",
+   "img": {
+    "src": "img/2026-12-29-moto.jpg",
+    "cap": "Riders fly out of a turn at a Supercross race in San Francisco in 2004.",
+    "alt": "A crowd of supercross riders in helmets leaning through a dirt turn",
+    "pos": "60% 50%",
+    "by": "Joe Hackman, CC BY 2.0 (cropped)",
+    "url": "https://commons.wikimedia.org/wiki/File:SF_Supercross_2004.jpg"
+   }
+  }
+ ],
+ "sources": [
+  [
+   "AP, via WRAL: UN emergency meeting on Cuba",
+   "https://www.wral.com/news/ap/96ddb-catch-up-on-the-ap-s-coverage-of-the-us-airstrikes-on-cuba/"
+  ],
+  [
+   "ABC7: UN Security Council to meet",
+   "https://abc7.com/post/security-council-meet-us-strikes-cuba/20204161/"
+  ],
+  [
+   "Axios: Cuba cuts ties with the U.S.",
+   "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+  ],
+  [
+   "WISN: Cuba says it would talk as equals",
+   "https://www.wisn.com/article/who-runs-cuba-explained/74805720"
+  ],
+  [
+   "CiberCuba: Díaz-Canel on talks",
+   "https://en.cibercuba.com/noticias/2026-12-28-u1-e208933-s27061-nid349407-diaz-canel-dice-estar-dispuesto-dialogar-eeuu-pese"
+  ],
+  [
+   "Seoul Economic Daily: ties cut 11 years after they were restored",
+   "https://en.sedaily.com/world/2026/12/29/cuba-cuts-ties-with-us-11-years-after-restoration"
+  ],
+  [
+   "Wikipedia: Jeffrey DeLaurentis (U.S.-Cuba ties in 1961 and 2015)",
+   "https://en.wikipedia.org/wiki/Jeffrey_DeLaurentis"
+  ],
+  [
+   "NASA: Artemis III rocket arrives at the pad",
+   "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
+  ],
+  [
+   "collectSPACE: Artemis III rollout",
+   "https://www.collectspace.com/news/news-122826a-artemis-iii-sls-short-stack-rollout.html"
+  ],
+  [
+   "Greek Reporter: Night of Wishes",
+   "https://greekreporter.com/2026/12/29/athens-night-wishes/"
+  ],
+  [
+   "Wikipedia: Pingxi Sky Lantern Festival",
+   "https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival"
+  ],
+  [
+   "City of Austin: Holiday Tree Recycling",
+   "https://www.austintexas.gov/resource-recovery/events/40th-annual-holiday-tree-recycling-event"
+  ],
+  [
+   "Community Impact: January events in Austin",
+   "https://communityimpact.com/central-austin/events/new-year-s-eve-celebrations-and-tree-recycling-9-austin-events-to-attend-in-january/"
+  ],
+  [
+   "Austin Parks and Recreation: 1,500 trees recycled",
+   "https://services.austintexas.gov/edims/document.cfm?id=466423"
+  ],
+  [
+   "Wikipedia: Zilker Holiday Tree",
+   "https://en.wikipedia.org/wiki/Zilker_Holiday_Tree"
+  ],
+  [
+   "Euronews: robotic arm from Mexico",
+   "https://www.euronews.com/2026/12/28/from-longevity-mirrors-to-robotic-surgeons-the-new-tech-changing-healthcare-in-2026"
+  ],
+  [
+   "Tech Briefs: MIT's muscle-powered swimming robot",
+   "https://www.techbriefs.com/component/content/article/56435-doc-10078"
+  ],
+  [
+   "FOX 5: baby pygmy hippo",
+   "https://fox5ny.com/news/newborn-pygmy-hippo-brings-early-christmas-cheer-virginia-zoo"
+  ],
+  [
+   "Wikipedia: Pygmy hippopotamus",
+   "https://en.wikipedia.org/wiki/Pygmy_hippopotamus"
+  ],
+  [
+   "Tennis Up To Date: Raducanu's comeback",
+   "https://tennisuptodate.com/wta/from-six-months-away-to-a-packed-australian-schedule-emma-raducanu-prepares-for-crucial-comeback"
+  ],
+  [
+   "Tennis Australia: where Australia's group plays",
+   "https://www.tennis.com.au/fan-zone/news/2026/12/24/aussie-watch-summer-of-tennis-2027"
+  ],
+  [
+   "Wikipedia: Emma Raducanu",
+   "https://en.wikipedia.org/wiki/Emma_Raducanu"
+  ],
+  [
+   "NBC Sports: Lawrence brothers and Honda",
+   "https://www.nbcsports.com/motor-sports/news/jett-and-hunter-lawrence-officially-announce-honda-hrc-contract-extension-through-2030"
+  ],
+  [
+   "Racer X: 2027 race numbers",
+   "https://racerxonline.com/ama-supercross-and-motocross-numbers"
+  ],
+  [
+   "Racer X: Anaheim 1 on January 9",
+   "https://racerxonline.com/2026/12/28/watch-full-2027-supercross-preview-show-replay"
+  ],
+  [
+   "Chess.com: World Rapid champions",
+   "https://www.chess.com/news/view/pranav-lei-tingjie-win-2026-fide-world-rapid-chess-championships"
+  ],
+  [
+   "ChessBase India: Pranav's journey",
+   "https://chessbase.in/news/life-story-of-pranav-v-in-pictures-and-videos"
+  ],
+  [
+   "My Edmonds News: Scout's trail project",
+   "https://myedmondsnews.com/2026/12/thanks-to-eagle-scout-project-local-trail-gets-an-upgrade/"
+  ]
+ ]
+}
