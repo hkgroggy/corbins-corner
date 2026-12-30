@@ -1,0 +1,453 @@
+{
+ "id": "2026-12-30",
+ "date": "Wednesday, December 30, 2026",
+ "word": {
+  "w": "Mosaic",
+  "say": "Say it: moh-ZAY-ik",
+  "mean": "A picture made by fitting together lots of small pieces, like pebbles, tiles or glass. You'll find a giant one in today's World story."
+ },
+ "chess": {
+  "h": "One chess game took more than 20 hours",
+  "p": [
+   "On February 17, 1989, Ivan Nikolić and Goran Arsović sat down to play in Belgrade, a city that was then in Yugoslavia. They played, and played, and played.",
+   "When they finally stopped, they had made 269 moves each. It had taken 20 hours and 15 minutes! It's known as one of the longest tournament games ever.",
+   "So who won after all that work? Nobody! The game was a draw, which means a tie."
+  ],
+  "img": {
+   "src": "img/2026-12-29-chess.jpg",
+   "cap": "A modern chess clock. This one is set to two hours for each player. The 1989 game went on for more than 20!",
+   "alt": "A dark red digital chess clock showing 2:00 on both sides",
+   "pos": "50% 45%",
+   "by": "Ajepbah, CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg"
+  }
+ },
+ "scout": {
+  "h": "The Eagle Scout who brought his crew home",
+  "p": [
+   "Jim Lovell grew up in Milwaukee, Wisconsin, where he built model rockets. He was a Scout, too, and he became an Eagle Scout in 1943. That's the highest rank a Scout can earn.",
+   "Later he became an astronaut. In 1968, he and two crewmates on Apollo 8 became the first people to fly around the Moon.",
+   "In 1970, he was the commander of Apollo 13. On the way to the Moon, a tank broke and the ship lost power. The crew used their Moon lander as a lifeboat. They even fixed their air cleaner with tape, plastic, cardboard and an old sock! All three got home safely."
+  ]
+ },
+ "lead": [
+  "bignews",
+  "austin",
+  "science",
+  "sports",
+  "world"
+ ],
+ "stories": [
+  {
+   "id": "bignews",
+   "sec": "Big News: Cuba",
+   "h": "The UN asks the U.S. and Cuba to step back",
+   "p": [
+    "On Tuesday, countries met at the United Nations in New York to talk about Monday's U.S. military strike on a shipyard in Havana, Cuba. Cuban officials say one person was hurt. The meeting lasted about three and a half hours and ended without a vote.",
+    "The leader of the UN, António Guterres, asked everyone to step back from more military action. Many countries, including China, Russia and France, criticized the strike.",
+    "The two sides still disagree. The U.S. says it struck because Cuba had weapons there that were a threat. Cuba says that isn't true. President Trump says the U.S. is now having \"extremely good talks\" with Cuba, but he hasn't ruled out more strikes. Most of the sky over Cuba is open to U.S. airlines again.",
+    "It's okay to have questions or worries about news like this. A grown-up you trust is a great person to talk to."
+   ],
+   "scan": [
+    [
+     "Tuesday",
+     "the UN met"
+    ],
+    [
+     "3½ hours",
+     "of talking"
+    ],
+    [
+     "New York",
+     "where they met"
+    ]
+   ],
+   "fact": "The UN gets a new leader this week. António Guterres finishes on Thursday, and Catherine Pollard will fill in while countries keep choosing the next one.",
+   "q": "What did the leader of the UN ask everyone to do?",
+   "a": [
+    "Build more ships",
+    "Step back from more military action",
+    "Move the UN to Havana"
+   ],
+   "k": 1,
+   "why": "António Guterres asked all sides to hold back so things don't get worse.",
+   "img": {
+    "src": "img/havana.jpg",
+    "cap": "Havana, the capital of Cuba, seen from across the water. This is an older photo.",
+    "alt": "Old buildings, domes and palm trees along the waterfront in Havana",
+    "pos": "50% 60%",
+    "by": "Herbert wie, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Skyline_Malecon_Havanna.jpg"
+   }
+  },
+  {
+   "id": "science",
+   "sec": "Science: Space",
+   "h": "Shooting stars are coming this weekend",
+   "p": [
+    "The first big meteor shower of 2027 is almost here! It's called the Quadrantids (say it: kwah-DRAN-tids), and it peaks in the night between Sunday, January 3, and Monday, January 4.",
+    "Meteors are often called shooting stars, but they aren't stars. They're bits of space rock and dust that glow as they zoom into Earth's air. Most of these bits seem to come from an asteroid called 2003 EH1, which may be an old, worn-out comet.",
+    "In a very dark place, this shower can make more than 100 meteors an hour for a short time. City lights hide many of them. The best time to look is the dark part of the morning, before sunrise. The Moon will be just a thin sliver, so it won't get in the way."
+   ],
+   "scan": [
+    [
+     "Jan 3–4",
+     "the big night"
+    ],
+    [
+     "100+",
+     "an hour in very dark places"
+    ],
+    [
+     "6 hours",
+     "how long the peak lasts"
+    ]
+   ],
+   "fact": "The Quadrantids are named after a group of stars that isn't on star maps anymore! It was called Quadrans Muralis, and it was made up in 1795.",
+   "q": "When is the best time to look for these meteors?",
+   "a": [
+    "At lunchtime",
+    "Right at sunset",
+    "In the dark before sunrise"
+   ],
+   "k": 2,
+   "why": "That's when the part of the sky the meteors seem to come from is highest.",
+   "img": {
+    "src": "img/science.jpg",
+    "cap": "Earth from the space station, with its robot arm in front. Meteors glow when they hit the thin layer of air around our planet.",
+    "alt": "Canadarm2, the space station's long white robot arm, above clouds and blue ocean",
+    "pos": "50% 50%",
+    "by": "NASA",
+    "url": "https://images.nasa.gov/details/iss069e090130"
+   }
+  },
+  {
+   "id": "world",
+   "sec": "World: Greece",
+   "h": "A giant picture made of pebbles is found at a famous school",
+   "p": [
+    "Archaeologists in northern Greece have found a huge floor picture made from thousands of tiny pebbles. A picture like this is called a mosaic. Greece told the world about it last week.",
+    "It's about 2,350 years old and covers about 1,600 square feet. It shows a big white flower with lilies, roses and irises around it. In the corners are four magical figures that are half woman and half flower!",
+    "The floor is at a place called Mieza. That's where a great thinker named Aristotle once taught a boy who grew up to be Alexander the Great. Only about half of the mosaic has been uncovered. The team plans to clean the rest next season."
+   ],
+   "scan": [
+    [
+     "2,350",
+     "years old, about"
+    ],
+    [
+     "1,600",
+     "square feet"
+    ],
+    [
+     "Half",
+     "still to uncover"
+    ]
+   ],
+   "fact": "The artists didn't need paint. They used gray, white, red, brick and yellow pebbles, and arranged them to make light and shadow.",
+   "q": "What is the mosaic made of?",
+   "a": [
+    "Tiny pebbles",
+    "Seashells",
+    "Colored glass"
+   ],
+   "k": 0,
+   "why": "Thousands of small pebbles were set into the floor to make the picture."
+  },
+  {
+   "id": "austin",
+   "sec": "Local: Austin",
+   "h": "Austin's New Year party has a show for early birds",
+   "p": [
+    "Tomorrow is New Year's Eve! Austin's big free party is at Auditorium Shores, next to Lady Bird Lake. The gates open at 6 p.m.",
+    "You don't have to stay up until midnight to see something cool. At 8 p.m. there's a family show with drones, which are small flying machines. They light up and make pictures in the sky.",
+    "Bands play all evening. A second drone show starts at 11:45 p.m., and then come the countdown and the fireworks. City buses and trains are free starting at 5 p.m."
+   ],
+   "scan": [
+    [
+     "8 p.m.",
+     "early drone show"
+    ],
+    [
+     "Midnight",
+     "fireworks"
+    ],
+    [
+     "Free",
+     "to get in"
+    ]
+   ],
+   "fact": "Part of Lady Bird Lake closes for the party, too. No boats are allowed near the show from 4 p.m. until 1 a.m.",
+   "q": "What happens at 8 p.m. on New Year's Eve?",
+   "a": [
+    "A boat race",
+    "A drone show",
+    "A snowball fight"
+   ],
+   "k": 1,
+   "why": "The first drone show is early so families can enjoy it.",
+   "img": {
+    "src": "img/austin.jpg",
+    "cap": "Downtown Austin and Lady Bird Lake on a sunny day in 2022.",
+    "alt": "Austin's skyscrapers behind a railroad bridge and Lady Bird Lake",
+    "pos": "50% 40%",
+    "by": "Ryan Friesen, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_Austin,_Texas_from_the_Colorado_River,_October_2022.jpg"
+   }
+  },
+  {
+   "id": "tech",
+   "sec": "Tech",
+   "h": "A robot snowman learned to walk by practicing",
+   "p": [
+    "This year, a walking, talking robot of Olaf, the snowman from the movie Frozen, started meeting visitors at Disneyland Paris. Later he went to Hong Kong Disneyland too. Building him took about four months.",
+    "How do you teach a snowman to walk? The team let a computer version of Olaf practice first. The computer tried again and again and learned which moves worked best. That's called reinforcement learning.",
+    "Practice also helped him take quieter steps. And because his big head is hard work for the motors in his neck, the robot keeps track of how hot they're getting and changes how he stands."
+   ],
+   "scan": [
+    [
+     "4 months",
+     "to build"
+    ],
+    [
+     "2",
+     "parks so far"
+    ],
+    [
+     "Quieter",
+     "steps after practice"
+    ]
+   ],
+   "fact": "Another Disney robot, H.E.R.B.I.E., balances on top of a ball. Sensors check how he's tilting 250 times every second!",
+   "q": "How did the Olaf robot learn to walk?",
+   "a": [
+    "By watching penguins",
+    "By reading a book",
+    "By practicing in a computer"
+   ],
+   "k": 2,
+   "why": "The computer version practiced many times and learned what worked.",
+   "img": {
+    "src": "img/tech.jpg",
+    "cap": "Not Olaf! This is a different robot, one that delivers things in Tokyo, Japan.",
+    "alt": "A shiny delivery robot with round glowing eyes on a sidewalk",
+    "pos": "50% 50%",
+    "by": "電車(新幹線)でゴー！, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Food_delivery_robot_in_TAKANAWA_GATEWAY_CITY_Gateway_Park.jpg"
+   }
+  },
+  {
+   "id": "animals",
+   "sec": "Animals and nature",
+   "h": "A stripy baby okapi joins the London Zoo",
+   "p": [
+    "Is it a zebra? Is it a horse? No, it's an okapi (say it: oh-KAH-pee)! A baby boy named Tai was born at the London Zoo on December 11.",
+    "Tai was standing up within minutes and soon took his first wobbly steps next to his mom, Oni. Zookeepers had waited more than 14 months for him, because okapis are pregnant much longer than people are. He's the first okapi born there since 2020.",
+    "Wild okapis live in the forests of just one country, the Democratic Republic of the Congo in Africa. They are endangered, which means they could disappear. Zoos work together to help keep the species going."
+   ],
+   "scan": [
+    [
+     "Dec 11",
+     "Tai's birthday"
+    ],
+    [
+     "14 months",
+     "to wait for him"
+    ],
+    [
+     "1",
+     "country with wild okapis"
+    ]
+   ],
+   "fact": "An okapi's tongue is about 14 inches long and purplish-black. It can even reach the okapi's own eyes and ears!",
+   "q": "Which animal is the okapi's closest relative?",
+   "a": [
+    "The giraffe",
+    "The zebra",
+    "The horse"
+   ],
+   "k": 0,
+   "why": "Okapis have zebra-like stripes, but they're in the giraffe family."
+  },
+  {
+   "id": "sports",
+   "sec": "Sports: Tennis",
+   "h": "Coco Gauff and Ben Shelton team up for the USA",
+   "p": [
+    "American tennis stars Coco Gauff and Ben Shelton will soon play on the same team! They lead the U.S. at the United Cup in Australia. It starts Friday, with 18 countries.",
+    "In this event, a man and a woman from each country play singles. Then there's mixed doubles, where a man and a woman play together against another pair. The U.S. has won the cup twice, in 2023 and 2025.",
+    "The first U.S. match is against Kazakhstan on Saturday in the city of Perth. It's set for 5 p.m. there, which is 3 a.m. in Austin! What does Coco want from the week? \"Some matches, some confidence, and hopefully a win,\" she said."
+   ],
+   "scan": [
+    [
+     "18",
+     "countries"
+    ],
+    [
+     "2",
+     "U.S. titles so far"
+    ],
+    [
+     "Saturday",
+     "first U.S. match"
+    ]
+   ],
+   "fact": "The final is on January 10 in Sydney. That's on the other side of Australia from Perth!",
+   "q": "What is mixed doubles?",
+   "a": [
+    "Playing with two rackets",
+    "A man and a woman playing as a pair",
+    "Playing two matches at once"
+   ],
+   "k": 1,
+   "why": "In mixed doubles, each side has one man and one woman.",
+   "img": {
+    "src": "img/unitedcup.jpg",
+    "cap": "Getting ready for a United Cup match in Brisbane, Australia, in 2023.",
+    "alt": "A big indoor tennis stadium with a bright blue court and United Cup signs",
+    "pos": "45% 50%",
+    "by": "Chris Olszewski, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023_United_Cup,_Queensland_Tennis_Centre,_Brisbane,_2023,_03.jpg"
+   }
+  },
+  {
+   "id": "moto",
+   "sec": "Sports: Supercross",
+   "h": "The champion who never gave up gets ready to race",
+   "p": [
+    "In 10 days, Ken Roczen (say it: ROCK-sen) will line up as the Supercross champion for the first time. It took him a very long time to get there.",
+    "Back in 2017, he won the first two races of the season. Then he crashed and badly hurt both arms, and he didn't race again that year. He had more tough crashes after that, but he kept coming back.",
+    "In 2026 he was 28 points behind with about half the season to go. He caught up and won his first Supercross title by just three points! He'll defend it on his Suzuki starting January 9 in Anaheim, California."
+   ],
+   "scan": [
+    [
+     "3 points",
+     "how close it was"
+    ],
+    [
+     "2026",
+     "his first title"
+    ],
+    [
+     "Jan 9",
+     "the new season starts"
+    ]
+   ],
+   "fact": "The first race is in Angel Stadium, which is a baseball park. For one night, it's all dirt and jumps!",
+   "q": "How many points did Ken Roczen win the title by?",
+   "a": [
+    "100",
+    "50",
+    "3"
+   ],
+   "k": 2,
+   "why": "He won by only three points after being far behind.",
+   "img": {
+    "src": "img/supercross.jpg",
+    "cap": "Riders race around a stadium at a World Supercross event in Wales in 2022.",
+    "alt": "A pack of supercross riders on colorful bikes jumping and turning on an indoor dirt track",
+    "pos": "50% 60%",
+    "by": "Seth Whales, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2022_FIM_Supercross_World_Championship_-_British_GP_(3).jpg"
+   }
+  }
+ ],
+ "sources": [
+  [
+   "AP, via 2 News: UN meeting on Cuba",
+   "https://www.2news.com/news/national/the-latest-us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no/article_bbb48757-7dd8-5bc6-be20-9580b4c3b7a8.html"
+  ],
+  [
+   "CBS News: Cuba live updates",
+   "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+  ],
+  [
+   "Dawn: talks between the U.S. and Cuba",
+   "https://www.dawn.com/news/2054744"
+  ],
+  [
+   "Euronews: talks between the U.S. and Cuba",
+   "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+  ],
+  [
+   "ABC7: UN Security Council meeting",
+   "https://abc7ny.com/post/security-council-meet-us-strikes-cuba/20204161/"
+  ],
+  [
+   "Al Jazeera: Catherine Pollard, interim UN chief",
+   "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+  ],
+  [
+   "EarthSky: Quadrantid meteor shower",
+   "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/"
+  ],
+  [
+   "PBS News: mosaic in Greece",
+   "https://www.pbs.org/newshour/arts/archaeologists-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great"
+  ],
+  [
+   "Archaeology News: pebble mosaic at Mieza",
+   "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+  ],
+  [
+   "CBS Austin: Austin's New Year",
+   "https://cbsaustin.com/news/local/austins-new-year-what-you-need-to-know-about-clear-bags-drone-shows-and-timing"
+  ],
+  [
+   "TechRadar: Disney's robots in 2026",
+   "https://www.techradar.com/science/robotics/from-h-e-r-b-i-e-to-olaf-disneys-robots-had-a-breakthrough-year-in-2026-and-a-new-patent-hints-at-whats-next"
+  ],
+  [
+   "Disney: Olaf robotic character",
+   "https://thewaltdisneycompany.com/news/olaf-robotic-character/"
+  ],
+  [
+   "London Zoo: okapi calf",
+   "https://www.londonzoo.org/zoo-stories/news/london-zoo-welcomes-endangered-okapi-calf-just-time-christmas"
+  ],
+  [
+   "Columbus Zoo: okapi",
+   "https://columbuszoo.org/animals/okapi"
+  ],
+  [
+   "Live Science: okapi facts",
+   "https://www.livescience.com/56233-okapi-facts.html"
+  ],
+  [
+   "Yahoo Sports: United Cup schedule",
+   "https://sports.yahoo.com/tennis/articles/united-cup-2027-schedule-matches-235029560.html"
+  ],
+  [
+   "NationPress: Coco Gauff's goals",
+   "https://www.nationpress.com/sports/gauff-eyes-united-cup-win-with-shelton"
+  ],
+  [
+   "Wikipedia: United Cup",
+   "https://en.wikipedia.org/wiki/United_Cup"
+  ],
+  [
+   "NBC Sports: Ken Roczen's comeback",
+   "https://www.nbcsports.com/motor-sports/news/ken-roczen-2026-supercross-championship-completed-a-comeback-for-the-ages"
+  ],
+  [
+   "Supercross.com: Anaheim 1 preview",
+   "https://www.supercross.com/blogs/news/anaheim-1-supercross-2027-season-opener-preview"
+  ],
+  [
+   "ChessBase: the 269-move game",
+   "https://en.chessbase.com/post/a-game-that-outlasted-the-day-5"
+  ],
+  [
+   "Chess.com blog: the 269-move game",
+   "https://www.chess.com/blog/JustElina777/20-hours-and-15-minutes-269-moves-the-longest-game-in-chess-history"
+  ],
+  [
+   "Scouting Alumni: James Lovell",
+   "https://scoutingalumni.org/about/notable-scouting-alumni/lovell-james/"
+  ],
+  [
+   "Astronomy: a farewell to Jim Lovell",
+   "https://www.astronomy.com/space-exploration/a-farewell-to-jim-lovell/"
+  ]
+ ]
+}
