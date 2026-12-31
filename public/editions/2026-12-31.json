@@ -1,0 +1,465 @@
+{
+ "id": "2026-12-31",
+ "date": "Thursday, December 31, 2026",
+ "word": {
+  "w": "Perihelion",
+  "say": "Say it: pair-uh-HEE-lee-un",
+  "mean": "The point where a planet is closest to the Sun. It comes from Greek words for \"near\" and \"Sun.\" Earth gets there on Saturday!"
+ },
+ "chess": {
+  "h": "An 11-year-old just came in second in the world",
+  "p": [
+   "On Wednesday, Bodhana Sivanandan from England played in the final of the Women's World Blitz Championship in Istanbul, Türkiye. She is only 11! No one that young had ever won a medal at the World Blitz.",
+   "Blitz is super-fast chess. Each player gets just 3 minutes for the whole game, plus 2 extra seconds for every move. Zhu Jiner of China won the final, 3 to 1.",
+   "How did Bodhana start? When she was 5, a friend of her dad's gave her family some toys, and there was a chess set with them. She wanted to use the pieces as toys. Her dad said she should learn the game instead!"
+  ],
+  "img": {
+   "src": "img/2026-12-28-chess.jpg",
+   "cap": "Not from the championship! This chess board was photographed on the International Space Station in 2023.",
+   "alt": "A red and cream folding chess board with a game in progress inside the space station",
+   "pos": "50% 50%",
+   "by": "NASA Johnson Space Center, public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Iss069e031967.jpg"
+  }
+ },
+ "scout": {
+  "h": "The Eagle Scout who talked to the Moon, then went there",
+  "p": [
+   "Charlie Duke became an Eagle Scout in 1946. That's the highest rank a Scout can earn. Later he became an astronaut.",
+   "In 1969, when Apollo 11 landed on the Moon for the first time, Charlie was back on Earth. His job was to talk with the crew by radio.",
+   "Three years later it was his turn. In April 1972 he flew on Apollo 16 and became the tenth person to walk on the Moon, and the youngest. He explored for more than 20 hours. Before he left, he put down a photo of his family. It has a note that says they are \"from Planet Earth.\""
+  ],
+  "img": {
+   "src": "img/2026-12-28-scout.jpg",
+   "cap": "A boot print left on the Moon in 1969 by Buzz Aldrin of Apollo 11, the crew Charlie Duke talked to by radio.",
+   "alt": "A single boot print with ridges pressed into gray Moon dust",
+   "pos": "50% 50%",
+   "by": "NASA, public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg"
+  }
+ },
+ "lead": [
+  "bignews",
+  "world",
+  "austin",
+  "science",
+  "sports"
+ ],
+ "stories": [
+  {
+   "id": "bignews",
+   "sec": "Big News: Ukraine and Russia",
+   "h": "A two-day truce, and hundreds of prisoners go home",
+   "p": [
+    "Russia and Ukraine have agreed to stop fighting for two days over New Year's. A stop like this is called a truce, or a ceasefire. It began Wednesday afternoon, Austin time. The United States helped set it up.",
+    "The two countries also traded prisoners. These are soldiers who were captured by the other side. On Wednesday, 350 went home to Ukraine and 350 went home to Russia. More were expected to go home today.",
+    "The war has lasted almost five years, and many people have died. This truce is short, and it may be shaky. There was one last week too, and each side said the other broke it. But another truce is planned for next week, around Orthodox Christmas, and more peace talks could happen in January.",
+    "It's okay to have questions or feelings about news like this. A grown-up you trust is a great person to talk to."
+   ],
+   "scan": [
+    [
+     "2 days",
+     "of truce"
+    ],
+    [
+     "700",
+     "prisoners freed Wednesday"
+    ],
+    [
+     "January",
+     "more talks possible"
+    ]
+   ],
+   "fact": "Many Orthodox Christians celebrate Christmas on January 7. Their churches use an older calendar that runs 13 days behind ours.",
+   "q": "What is a truce?",
+   "a": [
+    "A kind of parade",
+    "An agreement to stop fighting",
+    "A new country"
+   ],
+   "k": 1,
+   "why": "In a truce, both sides agree to stop fighting for a while."
+  },
+  {
+   "id": "science",
+   "sec": "Science: Space",
+   "h": "Earth is about to get its closest to the Sun",
+   "p": [
+    "On Saturday night, at about 8:30 in Austin, Earth will be at its closest point to the Sun for the whole year. This moment is called perihelion (say it: pair-uh-HEE-lee-un).",
+    "Why does the distance change? Earth's path around the Sun isn't a perfect circle. It's a tiny bit stretched, like an oval. On Saturday we'll be about 91.4 million miles away. That's about 1.5 million miles closer than in early July.",
+    "So why is it winter? Because distance doesn't make the seasons. Earth is tilted! Right now our half of the planet leans away from the Sun, so we get weaker sunlight."
+   ],
+   "scan": [
+    [
+     "Jan 2",
+     "closest day"
+    ],
+    [
+     "91.4 million",
+     "miles to the Sun"
+    ],
+    [
+     "3%",
+     "closer than in July"
+    ]
+   ],
+   "fact": "Earth speeds up when it's near the Sun. This week it's flying through space at about 19 miles every second!",
+   "q": "Why is it winter in Austin when Earth is closest to the Sun?",
+   "a": [
+    "Our half of Earth is tilted away from the Sun",
+    "The Sun turns itself down",
+    "Clouds cover the whole planet"
+   ],
+   "k": 0,
+   "why": "The tilt makes the seasons, not the distance.",
+   "img": {
+    "src": "img/science.jpg",
+    "cap": "Earth from the space station, with its robot arm in front. The bright spot is sunlight shining off our planet.",
+    "alt": "Canadarm2, the space station's long white robot arm, above clouds and blue ocean",
+    "pos": "50% 50%",
+    "by": "NASA",
+    "url": "https://images.nasa.gov/details/iss069e090130"
+   }
+  },
+  {
+   "id": "world",
+   "sec": "World: Kiribati",
+   "h": "Somewhere on Earth, it is already 2027",
+   "p": [
+    "Happy New Year... to some of us! At 4 o'clock this morning in Austin, it was already midnight on Kiritimati (say it: kih-RIS-mus), an island in the Pacific Ocean. It belongs to a country called Kiribati (say it: KIH-ruh-bus), the first in the world to reach 2027.",
+    "How can that be? Earth spins, so the day starts at different times in different places. The world is split into time zones, and Kiritimati is in the very earliest one.",
+    "An hour later it was Auckland's turn. That's a big city in New Zealand, and it lit up its tallest tower with fireworks. Sydney, Australia, planned its biggest show ever: 12 minutes of fireworks over the harbor, starting when it's 7 a.m. here. It takes about 26 hours for the whole world to get to the new year."
+   ],
+   "scan": [
+    [
+     "4 a.m.",
+     "in Austin when 2027 began"
+    ],
+    [
+     "26 hours",
+     "for the whole world"
+    ],
+    [
+     "33",
+     "islands in Kiribati"
+    ]
+   ],
+   "fact": "The islands of Kiribati used to be on two different days at the same time! In 1995, the country moved the date line on the map so everyone could share one calendar.",
+   "q": "Why does the new year start at different times around the world?",
+   "a": [
+    "Some clocks are broken",
+    "Countries take turns choosing",
+    "Earth spins, so places are in different time zones"
+   ],
+   "k": 2,
+   "why": "As Earth turns, midnight arrives in one place after another."
+  },
+  {
+   "id": "austin",
+   "sec": "Local: Austin",
+   "h": "Austin starts the year with a big splash",
+   "p": [
+    "Some people start the new year by sleeping in. Others jump into a pool! Tomorrow is the Polar Bear Splash at Barton Springs, and the big group jump is at about 10 a.m.",
+    "It's free. There are donuts while they last, free soup at noon, and a costume contest that's new this year. The group that runs it, Save Our Springs, works to keep Austin's water clean.",
+    "Would you rather stay dry? At McKinney Falls State Park, you can take a First Day Hike on any trail. When you're done, check in with a ranger to get a special sticker. Kids 12 and under get into the park free."
+   ],
+   "scan": [
+    [
+     "10 a.m.",
+     "the group jump"
+    ],
+    [
+     "68–70°F",
+     "the spring water"
+    ],
+    [
+     "Free",
+     "to splash"
+    ]
+   ],
+   "fact": "Barton Springs isn't really icy. Its water comes from underground, so it stays about 68 to 70 degrees all year, in summer and in winter.",
+   "q": "Why is Barton Springs about the same temperature all year?",
+   "a": [
+    "It has a giant heater",
+    "Its water comes from underground",
+    "It's covered with a roof"
+   ],
+   "k": 1,
+   "why": "Springs under the ground feed the pool.",
+   "img": {
+    "src": "img/2026-12-29-austin.jpg",
+    "cap": "Zilker Park, where Barton Springs Pool is, on a sunny day in 2016.",
+    "alt": "Stone steps, grass and trees under a blue sky at Zilker Park",
+    "pos": "50% 40%",
+    "by": "Fredlyfish4, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Zilker_Park_March_2016_1.JPG"
+   }
+  },
+  {
+   "id": "tech",
+   "sec": "Tech",
+   "h": "The giant glowing ball that drops at midnight",
+   "p": [
+    "Tonight, people in New York City will look up and count down as a huge, shiny ball slides down a pole in Times Square. When it reaches the bottom, it's 2027! New York is an hour ahead of us, so that's 11 p.m. in Austin.",
+    "The ball is 12.5 feet wide and weighs 12,350 pounds. It's covered with 5,280 round crystals in three sizes. Behind them are LEDs, which are small, bright lights.",
+    "The lights are programmable. That means people can write instructions that tell them what to do and when. That's how the ball can change colors and make patterns."
+   ],
+   "scan": [
+    [
+     "12,350",
+     "pounds"
+    ],
+    [
+     "5,280",
+     "crystals"
+    ],
+    [
+     "11 p.m.",
+     "Austin time"
+    ]
+   ],
+   "fact": "The first ball dropped in Times Square in 1907. This one is the ninth design.",
+   "q": "What does it mean that the ball's lights are programmable?",
+   "a": [
+    "They only work at night",
+    "They are made of ice",
+    "People can give them instructions"
+   ],
+   "k": 2,
+   "why": "A program is a list of instructions for a machine to follow."
+  },
+  {
+   "id": "animals",
+   "sec": "Animals and nature",
+   "h": "A bird missing for 94 years was hiding in plain sight",
+   "p": [
+    "Here's one of the best animal stories of 2026. Bird experts keep a list of \"lost\" birds, which nobody has recorded for at least 10 years. This year, 13 of them were found again!",
+    "The longest-lost was the rusty lark. The last sure record of it was in 1931. Then in February, a team in Chad, a country in Africa, was looking for a different bird. They spotted a small lark they couldn't name.",
+    "It kept hopping away. After about 20 minutes they got close enough to take a picture, the first one ever of this bird! They emailed experts, who said yes within hours: it was the rusty lark."
+   ],
+   "scan": [
+    [
+     "94 years",
+     "since the last sure record"
+    ],
+    [
+     "13",
+     "lost birds found in 2026"
+    ],
+    [
+     "6 inches",
+     "about how big it is"
+    ]
+   ],
+   "fact": "There's still a mystery left. Nobody has ever recorded the rusty lark's song!",
+   "q": "What was the team looking for when they found the rusty lark?",
+   "a": [
+    "A different bird",
+    "A lost camera",
+    "A lion"
+   ],
+   "k": 0,
+   "why": "They were searching for a kind of sparrow and got a big surprise."
+  },
+  {
+   "id": "sports",
+   "sec": "Sports: Tennis",
+   "h": "Seven of the top 10 women head to one tournament",
+   "p": [
+    "The new tennis season starts tomorrow with the United Cup. Then on Sunday, another big one begins: the Brisbane International, in Australia. Seven of the 10 best women in the world are signed up!",
+    "Elena Rybakina (say it: rih-BAH-kih-nuh) of Kazakhstan is number 1 in the world. She won two of the four biggest tournaments in 2026, the Australian Open and the U.S. Open.",
+    "But Aryna Sabalenka (say it: sah-buh-LEN-kuh) loves this place. She has won here two years in a row, and last time she didn't lose a single set. Can she make it three? The final is on January 10."
+   ],
+   "scan": [
+    [
+     "7",
+     "of the top 10 women"
+    ],
+    [
+     "48",
+     "players in singles"
+    ],
+    [
+     "Jan 10",
+     "the final"
+    ]
+   ],
+   "fact": "The top 16 players get a head start. They skip the first round, which is called getting a bye.",
+   "q": "What will Aryna Sabalenka try to do in Brisbane?",
+   "a": [
+    "Play with her left hand",
+    "Win for the third year in a row",
+    "Win her very first match"
+   ],
+   "k": 1,
+   "why": "She won the tournament in 2025 and 2026.",
+   "img": {
+    "src": "img/unitedcup.jpg",
+    "cap": "The tennis center in Brisbane where the tournament is played, seen before a United Cup match in 2023.",
+    "alt": "A big indoor tennis stadium with a bright blue court and United Cup signs",
+    "pos": "45% 50%",
+    "by": "Chris Olszewski, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023_United_Cup,_Queensland_Tennis_Centre,_Brisbane,_2023,_03.jpg"
+   }
+  },
+  {
+   "id": "moto",
+   "sec": "Sports: Supercross",
+   "h": "Supercross is coming to San Antonio for the first time",
+   "p": [
+    "Big news for Texas race fans! On January 30, Supercross will race in San Antonio for the first time ever. That's the big city just down the road from Austin.",
+    "The race is inside the Alamodome, a huge indoor stadium. Workers will build a whole dirt track across the floor, and it will be there for one night only. Racing starts at 6 p.m.",
+    "It's the fourth of 17 races this season. The first is on January 9 in California. Texas gets a second race too, on February 27 in Arlington, near Dallas."
+   ],
+   "scan": [
+    [
+     "Jan 30",
+     "the San Antonio race"
+    ],
+    [
+     "2",
+     "Texas races this season"
+    ],
+    [
+     "17",
+     "races in all"
+    ]
+   ],
+   "fact": "Jeremy McGrath won 72 races in the top class of Supercross. Nobody has ever won more!",
+   "q": "Where will the San Antonio race be?",
+   "a": [
+    "On a beach",
+    "On a city street",
+    "Inside the Alamodome"
+   ],
+   "k": 2,
+   "why": "The dirt track will be built inside the stadium.",
+   "img": {
+    "src": "img/2026-12-29-moto.jpg",
+    "cap": "Riders fly out of a turn at a Supercross race in San Francisco in 2004.",
+    "alt": "A crowd of supercross riders in helmets leaning through a dirt turn",
+    "pos": "60% 50%",
+    "by": "Joe Hackman, CC BY 2.0 (cropped)",
+    "url": "https://commons.wikimedia.org/wiki/File:SF_Supercross_2004.jpg"
+   }
+  }
+ ],
+ "sources": [
+  [
+   "AP, via KSAT: Russia and Ukraine begin two-day truce",
+   "https://www.ksat.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
+  ],
+  [
+   "CBS News: prisoner swap and New Year's ceasefire",
+   "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+  ],
+  [
+   "Euronews: 700 prisoners exchanged",
+   "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+  ],
+  [
+   "Al Jazeera: why some celebrate Christmas on January 7",
+   "https://www.aljazeera.com/news/2026/1/7/why-do-250-million-christians-celebrate-christmas-on-january-7"
+  ],
+  [
+   "EarthSky: Earth closest to the Sun",
+   "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/"
+  ],
+  [
+   "Popular Science: Earth's closest point to the Sun",
+   "https://www.popsci.com/science/earth-closest-point-to-sun-january-2027/"
+  ],
+  [
+   "ABC7: South Pacific islands first to welcome 2027",
+   "https://abc7.com/story/new-years-eve-south-pacific-islands-first-welcome-2027-fireworks-light-auckland/20212444/"
+  ],
+  [
+   "Citizen Digital: Kiribati first to enter 2027",
+   "https://citizen.digital/article/kiribati-becomes-first-country-in-the-world-to-enter-2027-as-millions-prepare-to-usher-in-new-year-n396379"
+  ],
+  [
+   "The Daily Jagran: Kiribati and New Zealand welcome 2027",
+   "https://www.thedailyjagran.com/world/news/kiribati-new-zealand-become-first-nations-to-celebrate-new-year-2027-watch-celebration-videos-10342045"
+  ],
+  [
+   "Save Our Springs Alliance: Polar Bear Splash",
+   "https://www.sosalliance.org/news/barton-springs-nyd-polar-bear-splash-rings-in-2027-with-soup-costumes-community"
+  ],
+  [
+   "City of Austin: Barton Springs Pool",
+   "https://austintexas.gov/department/barton-springs-pool"
+  ],
+  [
+   "Texas Parks & Wildlife: First Day Hike at McKinney Falls",
+   "https://tpwd.texas.gov/calendar/mckinney-falls/self-guided-first-day-hike-1"
+  ],
+  [
+   "One Times Square: ball facts",
+   "https://onetimessquare.com/new-years-eve-ball/facts"
+  ],
+  [
+   "Tomorrow's World Today: the ball's crystals and lights",
+   "https://www.tomorrowsworldtoday.com/art/times-square-constellation-ball-crystals/"
+  ],
+  [
+   "6sqft: the 2027 Times Square ball",
+   "https://www.6sqft.com/times-squares-2027-new-years-eve-ball-celebrates-the-endless-possibilities-ahead/"
+  ],
+  [
+   "BirdWatching: 13 lost species found in 2026",
+   "https://www.birdwatchingdaily.com/beginners/birding-faq/year-in-birds-2026/"
+  ],
+  [
+   "Mongabay: finding the rusty lark",
+   "https://news.mongabay.com/2026/07/how-birders-in-chad-found-the-rusty-lark-a-bird-lost-to-science-for-nearly-a-century/"
+  ],
+  [
+   "Search for Lost Birds: rusty lark",
+   "https://searchforlostbirds.org/birds/rusty-lark"
+  ],
+  [
+   "WTA: Brisbane International preview",
+   "https://wtatennis.com/news/4624459/brisbane-international-2027-preview-everything-you-need-to-know-dates-draws-prize-money"
+  ],
+  [
+   "AFP, via Citizen Digital: the new tennis season",
+   "https://citizen.digital/article/alcaraz-rybakina-eye-more-success-asew-tennis-season-begins-in-australia-n396322"
+  ],
+  [
+   "Supercross: San Antonio guide",
+   "https://www.supercross.com/blogs/news/san-antonio-supercross-2027-tickets-seating-guide"
+  ],
+  [
+   "Monster Energy: 2027 Supercross schedule",
+   "https://www.monsterenergy.com/en-us/events/monster-energy-supercross/"
+  ],
+  [
+   "Vurbmoto: all-time Supercross wins",
+   "https://www.vurbmoto.com/takes-all-time-supercross-premier-class-wins-list-prior-to-2027-season/"
+  ],
+  [
+   "IANS: Bodhana Sivanandan wins silver",
+   "https://ianslive.in/zhu-jiner-wins-world-blitz-championship-11-year-old-bodhana-sivanandan-makes-history-by-claiming-silver--20261230232807"
+  ],
+  [
+   "NationPress: Women's World Blitz final",
+   "https://www.nationpress.com/sports/bodhana-11-wins-historic-world-blitz-silver"
+  ],
+  [
+   "Chess.com: World Rapid and Blitz format",
+   "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields"
+  ],
+  [
+   "NBC News: how Bodhana began",
+   "https://www.nbcnews.com/sports/chess/10-year-old-prodigy-becomes-youngest-female-defeat-chess-grandmaster-rcna225009"
+  ],
+  [
+   "NASA: Charles Duke",
+   "https://www.nasa.gov/former-astronaut-charles-m-duke-jr/"
+  ],
+  [
+   "Scouting Alumni: Charles Duke",
+   "https://scoutingalumni.org/about/notable-scouting-alumni/duke-charles/"
+  ]
+ ]
+}
