@@ -1,0 +1,445 @@
+{
+ "id": "2027-01-01",
+ "date": "Friday, January 1, 2027",
+ "word": {
+  "w": "Tariff",
+  "say": "Say it: TAIR-if",
+  "mean": "A tax on things that are brought in from another country. You'll find one in today's Big News."
+ },
+ "chess": {
+  "h": "The queen used to be one of the weakest pieces",
+  "p": [
+   "Today the queen is the strongest piece in chess. She can go as far as she wants in a straight line: forward, backward, sideways or diagonally (that means corner to corner).",
+   "But long ago, there was no queen! In her spot stood a piece called the ferz, which was a king's adviser. It could move just one square at a time, and only diagonally.",
+   "Then, in Spain in the late 1400s, the rules changed and the queen got her superpowers. Games got so wild that people called it \"Mad Queen's Chess\"!"
+  ],
+  "img": {
+   "src": "img/2026-12-28-chess.jpg",
+   "cap": "A modern chess set in the middle of a game on the International Space Station in 2023.",
+   "alt": "A red and cream folding chess board with a game in progress inside the space station",
+   "pos": "50% 50%",
+   "by": "NASA Johnson Space Center, public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Iss069e031967.jpg"
+  }
+ },
+ "scout": {
+  "h": "The Eagle Scout who went to Antarctica",
+  "p": [
+   "Paul Siple became an Eagle Scout in 1923. Five years later, the explorer Richard Byrd took a Scout along on his trip to Antarctica, the icy land around the South Pole. Paul was 19, and he was picked!",
+   "He had plenty to do there. He helped study nature, and when a dog handler got hurt, Paul drove his own team of sled dogs.",
+   "Paul went on all five of Byrd's Antarctic expeditions, and he became a scientist. He and his partner, Charles Passel, worked out the wind chill index. It tells you how cold the wind makes the air feel."
+  ]
+ },
+ "lead": [
+  "bignews",
+  "world",
+  "austin",
+  "science",
+  "sports"
+ ],
+ "stories": [
+  {
+   "id": "bignews",
+   "sec": "Big News: U.S. and Canada",
+   "h": "The U.S. plans a bigger tax on cars from Canada",
+   "p": [
+    "On Thursday, the United States said it will raise its tariff on cars and car parts from Canada. A tariff is a tax on things that come in from another country. This one will go from 25 percent to 35 percent.",
+    "Here's how it works. If a car part from Canada costs $100, the American company bringing it in now pays $25 extra. With the new tariff, it would pay $35. Companies often raise their prices to cover that, so shoppers can end up paying more.",
+    "The two countries see it differently. President Trump says Canada has treated American companies and workers unfairly. Canada's leader, Prime Minister Mark Carney, says the tariff is unjustified and breaks a trade agreement between the countries.",
+    "It hasn't started yet. It begins about a week after the U.S. government posts an official notice. Canada says it may respond if that happens. The two neighbors have tried to make a new trade deal, but their talks have stalled."
+   ],
+   "scan": [
+    [
+     "35%",
+     "the new tariff"
+    ],
+    [
+     "25%",
+     "the tariff before"
+    ],
+    [
+     "1 week",
+     "after the official notice"
+    ]
+   ],
+   "fact": "Canada and the U.S. trade a lot! In 2025, they bought and sold about $872 billion worth of things with each other.",
+   "q": "What is a tariff?",
+   "a": [
+    "A tax on things from another country",
+    "A kind of car engine",
+    "A Canadian holiday"
+   ],
+   "k": 0,
+   "why": "A tariff is a tax paid when goods come in from another country."
+  },
+  {
+   "id": "science",
+   "sec": "Science: Ocean",
+   "h": "This little worm lives in a glass castle",
+   "p": [
+    "Scientists are looking back at the best ocean discoveries of 2026, and one sounds like a fairy tale. It's a worm that lives in a castle made of glass!",
+    "The \"castle\" is really an animal called a glass sponge. Its skeleton is made of silica, a hard, glassy material. The worm makes its home in the little rooms inside. It was found near Japan on an underwater volcano, almost half a mile down.",
+    "It has plenty of company. In one year, a project called the Ocean Census counted 1,121 sea creatures that scientists hadn't known about. One is a ghost shark, a relative of sharks and rays, from deep water near Australia."
+   ],
+   "scan": [
+    [
+     "1,121",
+     "newly found sea creatures"
+    ],
+    [
+     "791 meters",
+     "how deep the worm was"
+    ],
+    [
+     "13",
+     "ocean expeditions"
+    ]
+   ],
+   "fact": "There's a lot left to find. Scientists think up to 90 percent of the kinds of life in the ocean haven't been discovered yet!",
+   "q": "What is the worm's \"glass castle\" really?",
+   "a": [
+    "A sunken ship",
+    "A bottle",
+    "A sponge with a glassy skeleton"
+   ],
+   "k": 2,
+   "why": "It lives inside a glass sponge, which is an animal."
+  },
+  {
+   "id": "world",
+   "sec": "World: Latvia and Portugal",
+   "h": "Two cities get to be Europe's stars for a year",
+   "p": [
+    "Every year, a few cities in Europe get a special title: European Capital of Culture. That means a whole year of music, art, theater and festivals. For 2027, it's the turn of Liepāja (say it: LEE-eh-pah-yah) in Latvia and Évora (say it: EH-voo-rah) in Portugal.",
+    "Liepāja is a seaside city with a fun nickname: \"the city where the wind was born.\" Its big party starts on January 22. An orchestra will play a brand-new piece called Wind Symphony. Another show will take place in a parking lot, with more than 200 artists and helpers!",
+    "Évora is a very old city with a Roman temple. Its year opens on February 6, with a giant outdoor play. One of its projects is a \"nomad forest\" made of about 1,000 trees."
+   ],
+   "scan": [
+    [
+     "2",
+     "main cities"
+    ],
+    [
+     "500+",
+     "events around Liepāja"
+    ],
+    [
+     "Jan 22",
+     "Liepāja's party starts"
+    ]
+   ],
+   "fact": "This idea began in 1985. Since then, more than 80 cities have had a turn.",
+   "q": "What is Liepāja's nickname?",
+   "a": [
+    "The city of a thousand cats",
+    "The city where the wind was born",
+    "The city under the sea"
+   ],
+   "k": 1,
+   "why": "People in Latvia call it that, and a Wind Symphony will help open its big year."
+  },
+  {
+   "id": "austin",
+   "sec": "Local: Austin",
+   "h": "Last chance to see nine miles of lights",
+   "p": [
+    "The holidays aren't quite over! Tonight is the last night of Longhorn Lights at the University of Texas at Austin. Nine miles of burnt orange and white lights are glowing on campus.",
+    "They're on from 5 to 10 p.m., and looking is free.",
+    "Busy tonight? The Festival of Lights at Mozart's Coffee, next to Lake Austin, runs through Sunday. It has more than 2 million lights, but you need a ticket for that one. And Bee Cave's outdoor ice rink stays open until January 18."
+   ],
+   "scan": [
+    [
+     "9 miles",
+     "of lights"
+    ],
+    [
+     "5–10 p.m.",
+     "tonight"
+    ],
+    [
+     "Free",
+     "to visit"
+    ]
+   ],
+   "fact": "Nine miles is a long way. If you walked 3 miles every hour, it would take you 3 hours to go that far!",
+   "q": "What colors are the Longhorn Lights?",
+   "a": [
+    "Pink and green",
+    "Blue and silver",
+    "Burnt orange and white"
+   ],
+   "k": 2,
+   "why": "Nine miles of burnt orange and white lights are up at the university.",
+   "img": {
+    "src": "img/austin.jpg",
+    "cap": "Downtown Austin on a sunny day in 2022. The university is just north of here.",
+    "alt": "Austin's skyscrapers behind a railroad bridge and Lady Bird Lake",
+    "pos": "50% 40%",
+    "by": "Ryan Friesen, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_Austin,_Texas_from_the_Colorado_River,_October_2022.jpg"
+   }
+  },
+  {
+   "id": "tech",
+   "sec": "Tech",
+   "h": "A robot that had wheels is getting legs",
+   "p": [
+    "Next week, companies from all over will show off new inventions in Las Vegas at a giant tech show called CES. One of them is a robot helper named CLOiD, made by a company called LG.",
+    "Last year, CLOiD rolled around on wheels. It has two arms, and five fingers on each hand that can move one by one. LG showed it folding laundry and making breakfast.",
+    "On Tuesday, LG plans to show a new CLOiD that walks on two legs. Why bother? Wheels are steady, but legs could help a robot climb stairs. LG hasn't said yet exactly what the new robot can do, or if people will be able to buy it."
+   ],
+   "scan": [
+    [
+     "2",
+     "legs"
+    ],
+    [
+     "5",
+     "fingers on each hand"
+    ],
+    [
+     "Jan 5",
+     "the big reveal"
+    ]
+   ],
+   "fact": "LG picked wheels first partly for safety. A rolling robot is steadier around kids and pets.",
+   "q": "What could legs help a home robot do?",
+   "a": [
+    "Climb stairs",
+    "Swim faster",
+    "Sleep better"
+   ],
+   "k": 0,
+   "why": "Wheels get stuck at stairs. Legs could step up them.",
+   "img": {
+    "src": "img/tech.jpg",
+    "cap": "Not CLOiD! This is a different robot that rolls on wheels. It delivers things in Tokyo, Japan.",
+    "alt": "A shiny delivery robot with round glowing eyes on a sidewalk",
+    "pos": "50% 50%",
+    "by": "電車(新幹線)でゴー！, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Food_delivery_robot_in_TAKANAWA_GATEWAY_CITY_Gateway_Park.jpg"
+   }
+  },
+  {
+   "id": "animals",
+   "sec": "Animals and nature",
+   "h": "A baby gorilla is born two days before Christmas",
+   "p": [
+    "Zoo Atlanta, in Georgia, got a wonderful early present. On December 23, a gorilla named Lulu had a baby! It's the 27th gorilla born at the zoo.",
+    "The baby is drinking milk well and holding on tight to its mom. The zoo doesn't know yet if it's a boy or a girl. Newborn gorillas usually weigh just 3 to 5 pounds.",
+    "The little one has a big family to meet: a dad named Taz, a brother, a half-sister and two aunts. This kind, the western lowland gorilla, is critically endangered. That means very few are left in the wild, so each baby matters."
+   ],
+   "scan": [
+    [
+     "Dec 23",
+     "the baby's birthday"
+    ],
+    [
+     "27th",
+     "gorilla born at the zoo"
+    ],
+    [
+     "3–5 pounds",
+     "usual size at birth"
+    ]
+   ],
+   "fact": "A gorilla mom is pregnant for about eight and a half months. That's almost as long as a human mom!",
+   "q": "What is the baby gorilla doing now?",
+   "a": [
+    "Climbing tall trees",
+    "Holding on tight to its mom",
+    "Eating bananas"
+   ],
+   "k": 1,
+   "why": "Newborn gorillas cling to their moms and drink milk."
+  },
+  {
+   "id": "sports",
+   "sec": "Sports: Tennis",
+   "h": "He was losing badly. Then he won six games in a row",
+   "p": [
+    "The United Cup started today in Perth, Australia, and the very first match was a thriller. Dino Prizmic, who is 21 and from Croatia, played Aleksandr Shevchenko of Kazakhstan.",
+    "Prizmic lost the first set. Then he fell behind 3 games to 0 in the second. It looked almost over! But he won the next six games in a row, and then he won the third set too. The final score was 4-6, 6-3, 6-4.",
+    "In the United Cup, men and women play on the same team. Kazakhstan won the next match, so it came down to mixed doubles, with one man and one woman on each side. Croatia won it! Next, Croatia's Donna Vekic is set to play American star Coco Gauff on Saturday."
+   ],
+   "scan": [
+    [
+     "6",
+     "games in a row"
+    ],
+    [
+     "2–1",
+     "Croatia's win"
+    ],
+    [
+     "18",
+     "countries playing"
+    ]
+   ],
+   "fact": "It was about 100 degrees in Perth today. January is the middle of summer in Australia!",
+   "q": "What did Dino Prizmic do when he was down 3 games to 0?",
+   "a": [
+    "He went home",
+    "He switched to doubles",
+    "He won the next six games"
+   ],
+   "k": 2,
+   "why": "Six games in a row won him the second set, 6-3.",
+   "img": {
+    "src": "img/2026-12-29-sports.jpg",
+    "cap": "The tennis center in Sydney, the other United Cup city, during a tournament in 2019. The final will be played in Sydney on January 10.",
+    "alt": "A bright blue tennis court inside a big round stadium with fans",
+    "pos": "40% 60%",
+    "by": "Rob Keating, CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sydney_International_Tennis_WTA_Premier_(46190445154).jpg"
+   }
+  },
+  {
+   "id": "moto",
+   "sec": "Sports: Supercross",
+   "h": "Haiden Deegan moves up to the big bikes",
+   "p": [
+    "Supercross starts in eight days, and one of the riders to watch is number 38, Haiden Deegan. He won his 250 class title in both 2025 and 2026. Now he's moving up to the top class, called the 450s.",
+    "Those numbers tell you about the engine. A 450 bike has a much bigger engine than a 250, so it has more power to control.",
+    "His first 450 Supercross race is set for January 9 at Angel Stadium in California. That's one day before his 21st birthday! He has raced a 450 before, in outdoor motocross last summer, and finished third for the season."
+   ],
+   "scan": [
+    [
+     "38",
+     "his number"
+    ],
+    [
+     "Jan 9",
+     "the first race"
+    ],
+    [
+     "450",
+     "his new class"
+    ]
+   ],
+   "fact": "Racing runs in the family. Haiden's sister, Hailie Deegan, drives race cars!",
+   "q": "What is different about a 450 bike?",
+   "a": [
+    "It has three wheels",
+    "It has a bigger engine than a 250",
+    "It runs on batteries"
+   ],
+   "k": 1,
+   "why": "The number tells you the engine's size, and 450 is more than 250.",
+   "img": {
+    "src": "img/supercross.jpg",
+    "cap": "Riders race around a stadium at a World Supercross event in Wales in 2022.",
+    "alt": "A pack of supercross riders on colorful bikes jumping and turning on an indoor dirt track",
+    "pos": "50% 60%",
+    "by": "Seth Whales, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2022_FIM_Supercross_World_Championship_-_British_GP_(3).jpg"
+   }
+  }
+ ],
+ "sources": [
+  [
+   "AP, via KCRA: U.S. raises tariff on autos from Canada",
+   "https://www.kcra.com/article/trump-raises-canada-auto-tariffs-to-35-percent/74825162"
+  ],
+  [
+   "Al Jazeera: tariffs on Canadian autos go from 25 to 35 percent",
+   "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+  ],
+  [
+   "Fox Business: auto tariff and Canada's response",
+   "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+  ],
+  [
+   "PBS NewsHour: how tariffs work",
+   "https://www.pbs.org/newshour/economy/5-things-to-know-about-tariffs-and-how-they-work"
+  ],
+  [
+   "Geographical: seven ocean discoveries of 2026",
+   "https://geographical.co.uk/science-environment/seven-new-ocean-discoveries-made-in-2026"
+  ],
+  [
+   "Ocean Census: 1,121 new marine species",
+   "https://www.globenewswire.com/news-release/2026/05/18/3297089/0/en/scientists-discover-over-1-100-new-marine-species-in-landmark-ocean-census.html"
+  ],
+  [
+   "ZME Science: the worm in a glass castle",
+   "https://www.zmescience.com/science/news-science/1100-new-ocean-species/"
+  ],
+  [
+   "Travel Tomorrow: Évora and Liepāja, Capitals of Culture",
+   "https://traveltomorrow.com/evora-and-liepaja-prepare-to-become-european-capitals-of-culture-in-2027/"
+  ],
+  [
+   "Liepāja 2027: opening weekend",
+   "https://liepaja2027.lv/en/events/liepaja-2027-opening-weekend/"
+  ],
+  [
+   "News.at: Liepāja and Évora",
+   "https://www.news.at/technik/wald-und-wind-liepaja-und-evora-sind-die-kulturhauptstadte"
+  ],
+  [
+   "The Austinot: holiday lights in Austin",
+   "https://austinot.com/christmas-lights-austin"
+  ],
+  [
+   "The Austinot: this weekend in Austin",
+   "https://austinot.com/top-events-in-austin-january-1-january-3-2027"
+  ],
+  [
+   "Korea JoongAng Daily: LG's two-legged CLOiD",
+   "https://www.koreajoongangdaily.com/business/lg-to-unveil-twolegged-humanoid-cloid-at-ces-2027/12998994"
+  ],
+  [
+   "Android Authority: CLOiD at CES 2027",
+   "https://www.androidauthority.com/lg-ces-2027-bipedal-cloid-humanoid-robot-3741605/"
+  ],
+  [
+   "Rough Draft Atlanta: gorilla born at Zoo Atlanta",
+   "https://roughdraftatlanta.com/2026/12/29/zoo-atlanta-gorilla-birth/"
+  ],
+  [
+   "CBS Atlanta: baby gorilla at Zoo Atlanta",
+   "https://www.cbsnews.com/atlanta/news/adorable-baby-western-lowland-gorilla-born-at-zoo-atlanta-just-days-before-christmas/"
+  ],
+  [
+   "ATP Tour: Prizmic's comeback",
+   "https://www.atptour.com/en/news/croatia-kazakhstan-united-cup-2027-friday"
+  ],
+  [
+   "Yahoo News Australia: Croatia beats Kazakhstan",
+   "https://au.news.yahoo.com/croatia-beat-kazakhstan-kickstart-united-091152219.html"
+  ],
+  [
+   "Yahoo News Australia: United Cup schedule",
+   "https://au.news.yahoo.com/united-cup-2027-schedule-matches-235029677.html"
+  ],
+  [
+   "Racer X: Deegan's 2027 season",
+   "https://racerxonline.com/2026/12/21/haiden-deegan-and-justin-cooper-complete-2027-monster-energy-yamaha-star-racing-450smx-roster"
+  ],
+  [
+   "RACER: the Deegan family",
+   "https://racer.com/2026/11/14/deegan-s-kids-carry-on-the-family-business-in-supercross-and-stock-car-racing"
+  ],
+  [
+   "Wikipedia: Haiden Deegan",
+   "https://en.wikipedia.org/wiki/Haiden_Deegan"
+  ],
+  [
+   "Wikipedia: the queen in chess",
+   "https://en.wikipedia.org/wiki/Queen_(chess)"
+  ],
+  [
+   "Chess.com: when the queen went mad",
+   "https://www.chess.com/blog/JonnyHN/the-time-the-queen-went-mad-how-chesss-weakest-piece-became-the-strongest"
+  ],
+  [
+   "Scouting Alumni: Paul Siple",
+   "https://scoutingalumni.org/about/notable-bsa-alumni/paul-siple"
+  ],
+  [
+   "Ohio State University Libraries: Paul Siple",
+   "https://library.osu.edu/site/archives/2017/03/24/frozen-fridays-s-is-for-siple/"
+  ]
+ ]
+}
