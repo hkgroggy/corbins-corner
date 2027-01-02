@@ -275,7 +275,15 @@
     "He painted her shell"
    ],
    "k": 1,
-   "why": "The fishery team made sure Hanna was healthy, then let her go."
+   "why": "The fishery team made sure Hanna was healthy, then let her go.",
+   "img": {
+    "src": "img/2027-01-02-animals.jpg",
+    "cap": "Not Hanna, but the same kind of turtle! This green sea turtle is swimming over a coral reef in Hawaii.",
+    "alt": "A green sea turtle with a brown shell swimming over coral in clear blue water",
+    "pos": "40% 50%",
+    "by": "Brocken Inaglory, CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Green_turtle_swimming_over_coral_reefs_in_Kona.jpg"
+   }
   },
   {
    "id": "sports",
