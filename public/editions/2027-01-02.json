@@ -12,7 +12,15 @@
    "In 1770, an inventor named Wolfgang von Kempelen showed off an amazing machine. It was a life-size figure sitting at a big cabinet with a chess board on top. It could move the pieces, and it beat most people! It was known as the Turk.",
    "It even played famous people, like Benjamin Franklin and the French emperor Napoleon. Napoleon tried to cheat with moves that aren't allowed, and he still lost.",
    "The secret? There was no robot brain. A real chess player was hiding inside! When the doors were opened for the crowd, the player slid out of sight on a moving seat. Magnets under the board showed which pieces had moved."
-  ]
+  ],
+  "img": {
+   "src": "img/2026-12-28-chess.jpg",
+   "cap": "A modern chess set, with no one hiding underneath! This game was played on the International Space Station in 2023.",
+   "alt": "A red and cream folding chess board with a game in progress inside the space station",
+   "pos": "50% 50%",
+   "by": "NASA Johnson Space Center, public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Iss069e031967.jpg"
+  }
  },
  "scout": {
   "h": "The Scout who made a movie to earn a badge",
@@ -20,7 +28,15 @@
    "In 1958, a Boy Scout named Steven Spielberg wanted to earn his photography merit badge. A merit badge is a patch you get for learning a skill. His dad had an idea: why not make a movie?",
    "So Steven, who was about 12, made a nine-minute Western. His troop loved it! Soon he was filming their trips too.",
    "He became an Eagle Scout, the highest rank in Scouting. He also became one of the most famous movie directors in the world. Later, he helped create a badge for Scouts who want to make movies. Today it's called the Moviemaking merit badge."
-  ]
+  ],
+  "img": {
+   "src": "img/2026-12-29-scout.jpg",
+   "cap": "Scouts love the outdoors. This forest trail is at Mount Rainier National Park in Washington state, not where Steven made his movie.",
+   "alt": "A dirt trail curving through tall evergreen trees beside a rocky stream",
+   "pos": "80% 60%",
+   "by": "National Park Service, public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Loose_Gravel_Carbon_River_Trail_Section_(6b768f4b-226e-472b-9929-5149b285e1cb).jpg"
+  }
  },
  "lead": [
   "bignews",
@@ -103,7 +119,15 @@
     "It sits on the Moon"
    ],
    "k": 1,
-   "why": "The mirrors are the same size, but each Roman picture covers about 100 times more sky."
+   "why": "The mirrors are the same size, but each Roman picture covers about 100 times more sky.",
+   "img": {
+    "src": "img/2027-01-02-science.jpg",
+    "cap": "Galaxies far, far away! This older picture, shared in 2012, was taken by the Hubble telescope, not Roman.",
+    "alt": "Many small glowing galaxies in white, blue, orange and red on black space",
+    "pos": "60% 50%",
+    "by": "NASA/Hubble, public domain",
+    "url": "https://science.nasa.gov/asset/hubble/hubble-extreme-deep-field-xdf/"
+   }
   },
   {
    "id": "world",
@@ -210,7 +234,15 @@
     "It is filled with helium"
    ],
    "k": 2,
-   "why": "Helium holds Orbi up, and moving wings steer it."
+   "why": "Helium holds Orbi up, and moving wings steer it.",
+   "img": {
+    "src": "img/tech.jpg",
+    "cap": "Not Orbi! This robot stays on the ground. It delivers things in Tokyo, Japan, and has glowing eyes too.",
+    "alt": "A shiny delivery robot with round glowing eyes on a sidewalk",
+    "pos": "50% 50%",
+    "by": "電車(新幹線)でゴー！, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Food_delivery_robot_in_TAKANAWA_GATEWAY_CITY_Gateway_Park.jpg"
+   }
   },
   {
    "id": "animals",
