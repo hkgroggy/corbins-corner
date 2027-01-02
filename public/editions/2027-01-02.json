@@ -1,0 +1,457 @@
+{
+ "id": "2027-01-02",
+ "date": "Saturday, January 2, 2027",
+ "word": {
+  "w": "Mediator",
+  "say": "Say it: MEE-dee-ay-ter",
+  "mean": "Someone who helps two sides talk and work out a problem. You'll find it in today's Big News."
+ },
+ "chess": {
+  "h": "The chess robot that fooled the world",
+  "p": [
+   "In 1770, an inventor named Wolfgang von Kempelen showed off an amazing machine. It was a life-size figure sitting at a big cabinet with a chess board on top. It could move the pieces, and it beat most people! It was known as the Turk.",
+   "It even played famous people, like Benjamin Franklin and the French emperor Napoleon. Napoleon tried to cheat with moves that aren't allowed, and he still lost.",
+   "The secret? There was no robot brain. A real chess player was hiding inside! When the doors were opened for the crowd, the player slid out of sight on a moving seat. Magnets under the board showed which pieces had moved."
+  ]
+ },
+ "scout": {
+  "h": "The Scout who made a movie to earn a badge",
+  "p": [
+   "In 1958, a Boy Scout named Steven Spielberg wanted to earn his photography merit badge. A merit badge is a patch you get for learning a skill. His dad had an idea: why not make a movie?",
+   "So Steven, who was about 12, made a nine-minute Western. His troop loved it! Soon he was filming their trips too.",
+   "He became an Eagle Scout, the highest rank in Scouting. He also became one of the most famous movie directors in the world. Later, he helped create a badge for Scouts who want to make movies. Today it's called the Moviemaking merit badge."
+  ]
+ },
+ "lead": [
+  "bignews",
+  "science",
+  "sports",
+  "world",
+  "austin"
+ ],
+ "stories": [
+  {
+   "id": "bignews",
+   "sec": "Big News: Middle East",
+   "h": "Fighting starts again between the U.S., Israel and Iran",
+   "p": [
+    "On Friday evening, the United States and Israel launched a large new attack on Iran, a country in the Middle East. Iran then fired missiles at Israel and at U.S. bases in the region. Sadly, some people have been killed.",
+    "This war began last February, but the biggest attacks had stopped for months. Each side explains it differently. President Trump says the U.S. had to act because Iran was attacking ships and planning to harm Americans. Israel says Iran was rebuilding its nuclear program. Iran says it isn't trying to build a nuclear weapon and did nothing to cause this attack.",
+    "Other countries are working to calm things down. Pakistan and Qatar are mediators, which means they help two sides talk. They are trying to get the talks going again. Britain and Saudi Arabia have asked for calm too, and Iran has asked for an emergency meeting at the United Nations.",
+    "News like this can feel big, and grown-ups don't have all the answers yet. It's okay to have questions or feel worried. A parent or another grown-up you trust is a great person to talk to."
+   ],
+   "scan": [
+    [
+     "Friday",
+     "when the new attack began"
+    ],
+    [
+     "2",
+     "countries working as mediators"
+    ],
+    [
+     "February",
+     "when the war started in 2026"
+    ]
+   ],
+   "fact": "Pakistan has helped before. In April 2026, it hosted face-to-face talks between the United States and Iran.",
+   "q": "What are Pakistan and Qatar trying to do?",
+   "a": [
+    "Help the two sides talk again",
+    "Host a soccer tournament",
+    "Build a new airport"
+   ],
+   "k": 0,
+   "why": "They are mediators. Their job is to help the sides talk to each other.",
+   "img": {
+    "src": "img/2026-12-29-bignews.jpg",
+    "cap": "The room in New York where the UN Security Council meets, seen in 2024. Iran has asked for an emergency meeting here.",
+    "alt": "A big round table with blue chairs in front of a huge colorful painting",
+    "pos": "50% 45%",
+    "by": "Jdforrester, CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg"
+   }
+  },
+  {
+   "id": "science",
+   "sec": "Science: Space",
+   "h": "A new space telescope gets to work",
+   "p": [
+    "NASA has a new eye on the universe! The Nancy Grace Roman Space Telescope was launched on August 30. After months of testing, its main science work was planned to start right around New Year's Day.",
+    "Roman's mirror is the same size as the one on the famous Hubble telescope, almost 8 feet across. But Roman sees much more at once. Each picture covers about 100 times more sky!",
+    "Its first seven pictures came out in December. One shows the middle of our galaxy, the Milky Way, with about 300 million stars in it. Next, Roman will hunt for planets around other stars and study dark energy, one of the biggest mysteries in space."
+   ],
+   "scan": [
+    [
+     "100 times",
+     "more sky than Hubble sees"
+    ],
+    [
+     "300 million",
+     "stars in one picture"
+    ],
+    [
+     "1 million miles",
+     "from Earth"
+    ]
+   ],
+   "fact": "The telescope is named after Nancy Grace Roman, NASA's first chief astronomer. People call her the \"Mother of Hubble\"!",
+   "q": "What makes Roman special compared with Hubble?",
+   "a": [
+    "Its mirror is the size of a house",
+    "It sees much more sky at once",
+    "It sits on the Moon"
+   ],
+   "k": 1,
+   "why": "The mirrors are the same size, but each Roman picture covers about 100 times more sky."
+  },
+  {
+   "id": "world",
+   "sec": "World: Spain",
+   "h": "In Spain, three kings are about to throw candy",
+   "p": [
+    "Think the holidays are over? Not in Spain! On Tuesday evening, the Three Kings from the Christmas story will parade through cities and towns. Their names are Melchor, Gaspar and Baltasar.",
+    "In Madrid, the capital, the parade starts at 6 p.m. and rolls down one of the city's biggest streets. There's music, and candy flies through the air for the crowd to catch.",
+    "That night, children leave their shoes out for the Kings. Many leave water for the camels too! On January 6, they wake up to presents. Then families share a ring-shaped sweet bread called roscón (say it: ross-CONE)."
+   ],
+   "scan": [
+    [
+     "3",
+     "kings"
+    ],
+    [
+     "Jan 5",
+     "the big parades"
+    ],
+    [
+     "6 p.m.",
+     "start time in Madrid"
+    ]
+   ],
+   "fact": "There are surprises baked inside the roscón! Find the little figure and you're lucky. Find the dried bean and, by tradition, you pay for the bread.",
+   "q": "What do children in Spain leave out for the Kings?",
+   "a": [
+    "Their homework",
+    "Their pillows",
+    "Their shoes"
+   ],
+   "k": 2,
+   "why": "They leave their shoes out at night, and often water for the camels."
+  },
+  {
+   "id": "austin",
+   "sec": "Local: Austin",
+   "h": "All aboard! Tiny trains roll through Sunday",
+   "p": [
+    "Here's a fun way to spend the last weekend of the break. A club called the Tinplate Trackers of Austin is showing its model trains at the Hill Country Galleria in Bee Cave.",
+    "The trains run today and tomorrow from noon to 5 p.m. Then the show is over. It's free, and it's across from the Barnes & Noble bookstore.",
+    "What does \"tinplate\" mean? Long ago, toy trains were made from thin sheets of metal. That's how they got the name. Most toy trains today are plastic, but lots of collectors still love the old metal ones."
+   ],
+   "scan": [
+    [
+     "Free",
+     "to visit"
+    ],
+    [
+     "Noon–5 p.m.",
+     "today and Sunday"
+    ],
+    [
+     "Jan 3",
+     "the last day"
+    ]
+   ],
+   "fact": "The company Lionel made its first electric train in 1901. It wasn't for kids! It was made to sit in store windows and catch people's eyes.",
+   "q": "What were \"tinplate\" trains first made of?",
+   "a": [
+    "Thin metal",
+    "Chocolate",
+    "Glass"
+   ],
+   "k": 0,
+   "why": "They were built from thin sheets of metal, and the name stuck.",
+   "img": {
+    "src": "img/austin.jpg",
+    "cap": "Downtown Austin on a sunny day in 2022. The train show is west of here, in Bee Cave.",
+    "alt": "Austin's skyscrapers behind a railroad bridge and Lady Bird Lake",
+    "pos": "50% 40%",
+    "by": "Ryan Friesen, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_Austin,_Texas_from_the_Colorado_River,_October_2022.jpg"
+   }
+  },
+  {
+   "id": "tech",
+   "sec": "Tech",
+   "h": "Meet Orbi, a robot pet that floats",
+   "p": [
+    "Some pets walk, some swim, and this one flies! A company from China called Ulupia has made a robot pet named Orbi. It will show Orbi off at CES, the giant tech show that opens in Las Vegas on Wednesday.",
+    "Orbi is filled with helium, which keeps it up in the air. Moving wings steer it around the room. The company says it can follow you, blink its eyes and make pet sounds.",
+    "There are still questions. Orbi has a camera and a microphone, and the company is still working out the rules for what it records. That's a smart thing to ask about any robot at home. Ulupia hasn't shared the price either."
+   ],
+   "scan": [
+    [
+     "Helium",
+     "what keeps it up"
+    ],
+    [
+     "Jan 6",
+     "CES opens"
+    ],
+    [
+     "March",
+     "when sales should start"
+    ]
+   ],
+   "fact": "Orbi can't stay full forever. Its owner has to top up the helium by hand!",
+   "q": "How does Orbi stay in the air?",
+   "a": [
+    "It has a jet engine",
+    "It hangs from a string",
+    "It is filled with helium"
+   ],
+   "k": 2,
+   "why": "Helium holds Orbi up, and moving wings steer it."
+  },
+  {
+   "id": "animals",
+   "sec": "Animals and nature",
+   "h": "A giant sea turtle gets help and swims home",
+   "p": [
+    "Before sunrise on Tuesday, a fisherman in the Philippines found a surprise in his net. It was a big green sea turtle, caught by accident!",
+    "He took her to the city's fishery team in Tacloban. They measured her, checked that she was healthy and named her Hanna. She is 1 meter long, which is a little over 3 feet. The team says she's one of the biggest sea turtles ever recorded in their city.",
+    "Hanna didn't have to wait long. At 9:47 that same morning, she was back in the sea."
+   ],
+   "scan": [
+    [
+     "1 meter",
+     "how long Hanna is"
+    ],
+    [
+     "4:30 a.m.",
+     "when she was found"
+    ],
+    [
+     "9:47 a.m.",
+     "when she was set free"
+    ]
+   ],
+   "fact": "Green sea turtles aren't named for their shells. They're named for the greenish color of the fat inside their bodies!",
+   "q": "What did the fisherman do when he found the turtle?",
+   "a": [
+    "He took her home as a pet",
+    "He took her to people who could check her",
+    "He painted her shell"
+   ],
+   "k": 1,
+   "why": "The fishery team made sure Hanna was healthy, then let her go."
+  },
+  {
+   "id": "sports",
+   "sec": "Sports: Tennis",
+   "h": "Coco Gauff wins her first match in about an hour",
+   "p": [
+    "American star Coco Gauff got off to a super start at the United Cup today. In Perth, Australia, she beat Yulia Putintseva of Kazakhstan 6-1, 6-1. It took just 64 minutes!",
+    "The first set was over in 24 minutes. In the second, Putintseva had three chances in a row to win a game on Gauff's serve. Gauff saved them all. Then she won the last six games of the match.",
+    "That put the USA ahead 1-0. Her teammate Ben Shelton was up next, and his match wasn't finished when we wrote this. Gauff's next match is on Monday, against Donna Vekic of Croatia. (Yesterday we said that one was on Saturday. Oops!)"
+   ],
+   "scan": [
+    [
+     "6-1, 6-1",
+     "the score"
+    ],
+    [
+     "64 minutes",
+     "the whole match"
+    ],
+    [
+     "No. 4",
+     "Gauff's world ranking"
+    ]
+   ],
+   "fact": "Gauff loves this tournament. She has won 9 of her 10 singles matches at the United Cup!",
+   "q": "How did Gauff finish the match?",
+   "a": [
+    "She won the last six games",
+    "She lost the second set",
+    "She switched to her left hand"
+   ],
+   "k": 0,
+   "why": "She won six games in a row to end it.",
+   "img": {
+    "src": "img/unitedcup.jpg",
+    "cap": "A United Cup stadium in Brisbane, Australia, in 2023. The American team is playing in a different city, Perth.",
+    "alt": "A big indoor tennis stadium with a bright blue court and United Cup signs",
+    "pos": "45% 50%",
+    "by": "Chris Olszewski, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023_United_Cup,_Queensland_Tennis_Centre,_Brisbane,_2023,_03.jpg"
+   }
+  },
+  {
+   "id": "moto",
+   "sec": "Sports: Supercross",
+   "h": "How do you put a dirt track in a stadium?",
+   "p": [
+    "Supercross starts one week from today, at Angel Stadium in California. That's a baseball stadium! So where does all the dirt come from? Trucks. It takes about 500 truckloads to build a supercross track.",
+    "First, workers cover the field with thousands of sheets of plywood to protect it. Next comes a layer of dirt. Then big machines pile up and shape the jumps. The whole job takes less than a week.",
+    "Riders have to handle \"whoops,\" a row of bumps they skim across the top of. There are also triples. That's three jumps in a row, and riders often fly over all of them in one leap!"
+   ],
+   "scan": [
+    [
+     "500",
+     "truckloads of dirt"
+    ],
+    [
+     "Jan 9",
+     "the first race"
+    ],
+    [
+     "17",
+     "races this season"
+    ]
+   ],
+   "fact": "Clearing a triple jump can mean flying 70 feet or more through the air!",
+   "q": "Why do workers put plywood down first?",
+   "a": [
+    "To make the bikes louder",
+    "To protect the field",
+    "To keep the dirt warm"
+   ],
+   "k": 1,
+   "why": "The plywood keeps the stadium's field safe under all that dirt.",
+   "img": {
+    "src": "img/2026-12-29-moto.jpg",
+    "cap": "Riders fly out of a turn at a Supercross race in San Francisco in 2004.",
+    "alt": "A crowd of supercross riders in helmets leaning through a dirt turn",
+    "pos": "60% 50%",
+    "by": "Joe Hackman, CC BY 2.0 (cropped)",
+    "url": "https://commons.wikimedia.org/wiki/File:SF_Supercross_2004.jpg"
+   }
+  }
+ ],
+ "sources": [
+  [
+   "AP, via PBS NewsHour: U.S. and Israel launch strikes on Iran",
+   "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up"
+  ],
+  [
+   "PBS NewsHour: live updates on Iran",
+   "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+  ],
+  [
+   "CBS News: live updates on Iran",
+   "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+  ],
+  [
+   "Al Jazeera: Iran responds to the new attack",
+   "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+  ],
+  [
+   "Arab News: Saudi Arabia backs Pakistan and Qatar as mediators",
+   "https://www.arabnews.pk/pakistan/saudi-arabia-backs-resumption-of-pakistan-qatar-mediation-amid-us-israel-strikes-on-iran-3011713"
+  ],
+  [
+   "TRT World: Pakistan and Qatar try to restart talks",
+   "https://www.trtworld.com/article/ce95642bf2ec"
+  ],
+  [
+   "The Defense Post: U.S. and Israel resume strikes",
+   "https://thedefensepost.com/2027/01/01/us-israel-resume-major-strikes-on-iran-in-joint-operation-true-alliance/"
+  ],
+  [
+   "NASA: Roman Space Telescope",
+   "https://science.nasa.gov/roman-space-telescope/"
+  ],
+  [
+   "NASA: Hubble and Roman compared",
+   "https://science.nasa.gov/mission/hubble/observatory/hubble-vs-roman/"
+  ],
+  [
+   "Tech Briefs: Roman's first images",
+   "https://www.techbriefs.com/component/content/article/56451-nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+  ],
+  [
+   "The Planetary Society: space calendar for 2027",
+   "https://www.planetary.org/articles/calendar-of-space-events-2027"
+  ],
+  [
+   "CityLife Madrid: Three Kings parade",
+   "https://www.citylifemadrid.com/los-reyes-magos/"
+  ],
+  [
+   "La Maleta Inquieta: Three Kings in Madrid",
+   "https://lamaletainquieta.com/en/three-kings-parade-madrid/"
+  ],
+  [
+   "Spanish Express: Three Kings Day traditions",
+   "https://www.spanishexpress.co.uk/epiphany-in-spain-everything-you-need-to-know-about-three-kings-day/"
+  ],
+  [
+   "Hill Country Galleria: model train exhibit",
+   "https://www.hillcountrygalleria.com/event/47044-tinplate-trackers-model-train-show"
+  ],
+  [
+   "Salado Village Voice: what tinplate means",
+   "https://saladovillagevoice.com/austin-tinplate-trackers-return-to-salado"
+  ],
+  [
+   "Train Collectors Association: toy train history",
+   "https://www.tcatrains.org/model-toy-trains/toy-trains/"
+  ],
+  [
+   "Robotics & Automation News: Orbi at CES",
+   "https://roboticsandautomationnews.com/2026/12/20/ulupia-to-unveil-flying-robotic-companion-at-ces-2027/109102/"
+  ],
+  [
+   "Tech360: how Orbi flies",
+   "https://www.tech360.tv/flying-robot-pet-to-go-on-sale-next-year"
+  ],
+  [
+   "Daily Tribune: Tacloban releases a big sea turtle",
+   "https://tribune.net.ph/2027/01/02/tacloban-releases-one-of-its-largest-documented-sea-turtles"
+  ],
+  [
+   "NOAA Fisheries: green turtle",
+   "https://www.fisheries.noaa.gov/species/green-turtle"
+  ],
+  [
+   "ATP Tour: Gauff wins in Perth",
+   "https://www.atptour.com/en/news/usa-kazakhstan-united-cup-2027-saturday"
+  ],
+  [
+   "IANS: Gauff gives the USA the lead",
+   "https://ianslive.in/united-cup-2027-coco-gauff-brushes-aside-putintseva-to-give-usa-lead-over-kazakhstan--20270102175547"
+  ],
+  [
+   "Supercross: Anaheim 1 preview",
+   "https://www.supercross.com/blogs/news/anaheim-1-supercross-2027-season-opener-preview"
+  ],
+  [
+   "NBC Sports: the making of a supercross track",
+   "https://www.nbcsports.com/motor-sports/news/build-it-and-they-will-come-the-making-of-a-supercross-track"
+  ],
+  [
+   "Dirt Rider: building a supercross track",
+   "https://www.dirtrider.com/what-does-it-take-to-design-and-build-supercross-track/"
+  ],
+  [
+   "Racer X: 2027 supercross schedule",
+   "https://racerxonline.com/2026/10/07/2027-supercross-schedules-notes-and-track-maps"
+  ],
+  [
+   "History: the phony chess robot",
+   "https://www.history.com/articles/how-a-phony-18th-century-chess-robot-fooled-the-world"
+  ],
+  [
+   "Wikipedia: the Mechanical Turk",
+   "https://en.wikipedia.org/wiki/Mechanical_Turk"
+  ],
+  [
+   "Biography: Steven Spielberg's first films",
+   "https://www.biography.com/movies-tv/a94712528/steven-spielbergs-love-of-film-is-rooted-in-early-childhood-experiences/"
+  ],
+  [
+   "Scouting magazine: the Moviemaking merit badge",
+   "https://scoutingmagazine.org/2018/12/moviemaking-merit-badge-lets-scouts-be-the-stars/"
+  ]
+ ]
+}
